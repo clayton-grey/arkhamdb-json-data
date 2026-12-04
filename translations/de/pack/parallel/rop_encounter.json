@@ -1,0 +1,101 @@
+[
+    {
+        "code": "90065",
+        "name": "Relikte der Vergangenheit",
+        "text": "Einfach / Normal\n[skull]: -X. X ist die Anzahl an Orten mit 1 oder mehr Verderben darauf.\n[cultist]: -1. Falls du vergiftet bist, enthülle einen weiteren Marker.\n[tablet]: -3. Falls die Probe misslingt, platziere 1 Verderben auf deinem Ort.\n[elder_thing]: -3. Falls die Probe misslingt, bewegt sich der nächstgelegene spielbereite [[Schlange]]-Gegner, der nicht in einen Kampf verwickelt ist, ein Mal auf deinen Ort zu.",
+        "back_text": "Schwer / Experte\n[skull]: -X. X ist die Anzahl an Orten +1 mit 1 oder mehr Verderben darauf.\n[cultist]: -2. Falls du vergiftet bist, enthülle einen weiteren Marker.\n[tablet]: -4. Platziere 1 Verderben auf deinem Ort.\n[elder_thing]: -5. Nach dem Abhandeln dieser Probe bewegt sich der nächstgelegene spielbereite [[Schlange]]-Gegner, der nicht in einen Kampf verwickelt ist, ein Mal auf deinen Ort zu."
+    },
+    {
+        "code": "90066a",
+        "flavor": "Du hast es auf der Suche nach uralten Artefakten durch die Eztli-Ruinen geschafft.",
+        "name": "Etwas anderes rührt sich...",
+        "text": "*Diese Agenda bekommt +1 [per_investigator] auf den Verderbensschwellwert.\n<b>Erzwungen</b> - Sobald von dieser Agenda vorgerückt wird: Verderben wird nicht von Orten im Spiel entfernt.\n<b>Erzwungen</b> - Sobald ein Ermittler besiegt wird: Dieser Ermittler mischt jede [[Uralt]]-Storyvorteilskarte unter seiner Kontrolle in das Erkundungsdeck."
+    },
+    {
+        "code": "90066b",
+        "name": "Grubenbewohner",
+        "subname": "Wächter der Vergangenheit",
+        "text": "Jäger. Zurückschlagen. <b>Erscheinen</b> - Mit Monterey Jack in einen Kampf verwickelt.\nGrubenbewohner bekommt +1 [per_investigator] Ausdauer und bekommt +1 Kampf für jeden Vergeltungspunkt im Siegpunktestapel (max. +3 Kampf).\n<b>Erzwungen</b> - Nachdem Grubenbewohner dir Schaden zufügt, überprüfe deine Ausrüstung: Falls du den Tornister nicht hast, mische jede [[Uralt]]-Storyvorteilskarte, die du kontrollierst, in das Erkundungsdeck.",
+        "traits": "Kreatur. Elite."
+    },
+    {
+        "code": "90067",
+        "flavor": "Aus der Dunkelheit des vor dir liegenden Tunnels trottet die Kreatur mit einem reptilienartigen Zischeln.",
+        "name": "Hüter der Relikte",
+        "text": "*Diese Agenda bekommt +1 [per_investigator] auf den Verderbensschwellwert.\n<b>Erzwungen</b> - Sobald ein Ermittler besiegt wird: Dieser Ermittler mischt jede [[Uralt]]-Storyvorteilskarte unter seiner Kontrolle in das Erkundungsdeck.",
+        "back_name": "Verhängnisvolle Ruine",
+        "back_flavor": "Das andauernde Zischeln hallt durch die Ruine wider. Schlangen und schlangenähnliche Humanoide umzingeln dich, bewaffnet mit Fangzähnen und erhobenen Klingen. Es hat sich als zu gefährlich herausgestellt, weiter in diesen Ruinen zu graben. Das Wenige, das du bergen konntest, wirfst du deinen Verfolgern entgegen, machst auf dem Absatz kehrt, um auf demselben Weg zu fliehen, den du gekommen bist. Zumindest denkst du, dass es derselbe Weg ist...",
+        "back_text": "Jeder Ermittler, der nicht ausgeschieden ist, ist besiegt und erleidet 1 körperliches Trauma."
+    },
+    {
+        "code": "90068",
+        "flavor": "Als du durch die engen Gänge der Ruine gehst, spürst du ein tiefes Grollen unter deinen Füßen.",
+        "name": "Bröckelnde Ruine",
+        "text": "[action] Falls sich keine Hinweise auf deinem Ort befinden: <b>Erkunden.</b> Ziehe die oberste Karte des Erkundungsdecks. Falls es ein verbundener Ort ist, bringe ihn ins Spiel und bewege dich dorthin.\n<b>Ermittlungsziel</b> - Sobald sich jeder überlebende Ermittler in der Inneren Kammer befindet, dürfen die Ermittler als Gruppe die benötigte Anzahl Hinweise ausgeben, um vorzurücken.",
+        "back_name": "In den Gräbern gefangen",
+        "back_flavor": "Vorsichtig trittst du in die innere Kammer, einen Raum, der seit Jahrhunderten weggesperrt war. Als du dir die unzähligen Markierungen am Boden und an den Wänden ansiehst, hörst du das Mahlen von Steinen hinter dir. Du siehst, wie sich der Geheimgang schließt. Mit einem lauten Knall schlägt er zu und hinterlässt nur eine unmarkierte Wand. Du bist gefangen!",
+        "back_text": "Bewege jeden nicht in einen Kampf verwickelten [[Elite]]-Gegner direkt zur Inneren Kammer.\nMische jede der folgenden Karten in das Erkundungsdeck: Jede der beiseitegelegten [[Uralt]]-Storyvorteilskarten, die beiseitegelegte Begegnungskarte Rachsüchtige Vergangenheit, jeden einseitig bedruckten, im Spiel befindlichen Ort und je 1 Kopie des beiseitegelegten Gegners Brut von Yig für jeden Vergeltungspunkt im Siegpunktestapel.\nPlatziere 1 [per_investigator] Hinweis auf jedem enthüllten Ort (bis zum Maximum seines Hinweisschwellenwertes)."
+    },
+    {
+        "code": "90069",
+        "name": "Finde den Ausgang!",
+        "text": "[action] Falls sich keine Hinweise auf deinem Ort befinden: <b>Erkunden.</b> Ziehe die oberste Karte des Erkundungsdecks. Falls es ein verbundener Ort ist, bringe ihn ins Spiel und bewege dich dorthin.\n<b>Ermittlungsziel</b> - Finde so viele [[Uralt]]-Storyvorteilskarten, wie du kannst! Falls jeder überlebende Ermittler aufgegeben hat, rücke vor.",
+        "back_name": "Endlich entkommen",
+        "back_flavor": "Endlich hast du den Weg zurück zum Eingang des Grabes gefunden und die Kreaturen in der Dunkelheit zurück gelassen.",
+        "back_text": "<b>(→A1)</b>"
+    },
+    {
+        "code": "90070",
+        "name": "Geheimgang",
+        "text": "<b>Enthüllung</b> - Falls der Geheimgang mit deinem Ort verbunden ist, bringe den Geheimgang und die beiseitegelegte Innere Kammer ins Spiel. Ansonsten mische den Geheimgang zurück in das Erkundungsdeck.\n<b>Erzwungen</b> - Nachdem du den Geheimgang betreten hast: Überprüfe deine Ausrüstung. Falls du einen Kompass hast, entdeckst du 1 Hinweis vom Geheimgang.",
+        "traits": "Uralt. Ruinen."
+    },
+    {
+        "code": "90071",
+        "name": "Innere Kammer",
+        "text": "[action] Gib X Hinweise aus: Enthülle die obersten X Karten des Erkundungsdecks. Ziehe 1 Nicht-Ort-Karte, die so enthüllt worden ist und überprüfe deine Ausrüstung. Falls du Kreide besitzt, darfst du 1 zusätzliche Nicht-Ort-Karte wählen und ziehen. Mische die restlichen Karten zurück in das Erkundungsdeck.",
+        "traits": "Vergessen. Ruinen.",
+        "back_flavor": "Der Boden dieser zentralen Kammer ist kunstvoll verziert und glüht auf merkwürdige Weise. Die Wände und der Boden sind übersät mit den Spuren eines vergangenen Kampfes."
+    },
+    {
+        "code": "90072",
+        "flavor": "Die bröckelnde Halle fordert euch heraus, tiefer vorzudringen.",
+        "name": "Uralte Halle",
+        "text": "<b>Erzwungen</b> - Nachdem Verderben auf der Uralten Halle platziert worden ist: Mische die oberste Karte des Begegnungsdecks in das Erkundungsdeck. Ein Ermittler in der Uralten Halle kann 3 Ressourcen ausgeben, um diesen Effekt aufzuheben.",
+        "traits": "Uralt. Ruinen."
+    },
+    {
+        "code": "90073",
+        "name": "Jade-Krokodil",
+        "subname": "Bildnis des Wächters",
+        "text": "<b>Enthüllung</b> - Bringe Jade-Krokodil unter deiner Kontrolle ins Spiel. Du musst entweder 1 Verderben auf deinem Ort platzieren oder 2 Schaden nehmen.\n<b>Erzwungen</b> - Sobald du aufgibst: Füge Jade-Krokodil dem Siegpunktestapel hinzu.",
+        "traits": "Gegenstand. Relikt. Uralt."
+    },
+    {
+        "code": "90074",
+        "name": "Obsidian-Jaguar",
+        "subname": "Bildnis der Jägerin",
+        "text": "<b>Enthüllung</b> - Bringe Obsidian-Jaguar unter deiner Kontrolle ins Spiel. Du musst entweder 1 Verderben auf deinem Ort platzieren oder der nächstgelegene Gegner greift dich an.\n<b>Erzwungen</b> - Sobald du aufgibst: Füge Obsidian-Jaguar dem Siegpunktestapel hinzu.",
+        "traits": "Gegenstand. Relikt. Uralt."
+    },
+    {
+        "code": "90075",
+        "name": "Citrin-Schlange",
+        "subname": "Bildnis des Kindes",
+        "text": "<b>Enthüllung</b> - Bringe Citrin-Schlange unter deiner Kontrolle ins Spiel. Falls du vergiftet bist, nimm 1 direkten Schaden. Falls du nicht vergiftet bist, bringe die beiseitegelegte Vergiftet-Schwäche in deiner Bedrohungszone ins Spiel.\n<b>Erzwungen</b> - Sobald du aufgibst: Füge Citrin-Schlange dem Siegpunktestapel hinzu.",
+        "traits": "Gegenstand. Relikt. Uralt."
+    },
+    {
+        "code": "90076",
+        "name": "Türkis-Adler",
+        "subname": "Bildnis des Beobachters",
+        "text": "<b>Enthüllung</b> - Bringe Türkis-Adler unter deiner Kontrolle ins Spiel. Du musst entweder 1 Verderben auf deinem Ort platzieren oder 2 Horror nehmen.\n<b>Erzwungen</b> - Sobald du aufgibst: Füge Türkis-Adler dem Siegpunktestapel hinzu.",
+        "traits": "Gegenstand. Relikt. Uralt."
+    },
+    {
+        "code": "90077",
+        "name": "Rachsüchtige Vergangenheit",
+        "text": "Wagnis.\n<b>Enthüllung</b> - Für jede [[Uralt]]-Storyvorteilskarte, die von einem Ermittler kontrolliert wird, musst du <i>(wähle eins)</i>:\n- Füge dem Ermittler, der diese Vorteilskarte kontrolliert, 1 Schaden oder Horror zu.\n- Mische diese Vorteilskarte zurück in das Erkundungsdeck.\nNachdem dieser Effekt abgehandelt wurde, mische Rachsüchtige Vergangenheit zurück in das Erkundungsdeck.",
+        "traits": "Macht."
+    }
+]

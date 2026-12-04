@@ -42,5 +42,13 @@
     {
         "code": "treachery",
         "name": "Treachery"
+    },
+    {
+        "code": "key",
+        "name": "Key"
+    },
+    {
+        "code": "enemy_location",
+        "name": "Enemy-Location"
     }
 ]

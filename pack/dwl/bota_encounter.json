@@ -35,7 +35,7 @@
     {
         "back_flavor": "More whippoorwills flock to Dunwich village as the night progresses. The other townsfolk, notoriously superstitious, are terrified by the birds’ presence. With the doors around you shut and locked, you find yourself alone in the streets of Dunwich.",
         "back_name": "Abandoned Streets",
-        "back_text": "\nIf there are 2 or more potential sacrifices, choose one of them at random and place it underneath the agenda deck, without looking at it.",
+        "back_text": "If there are 2 or more potential sacrifices, choose one of them at random and place it underneath the agenda deck, without looking at it.",
         "code": "02197",
         "doom": 6,
         "double_sided": true,
@@ -73,7 +73,7 @@
     {
         "back_flavor": "You find your way into the hidden chamber where you believe the missing folk are being held, but the horrors that confront you there fray the edges of your sanity. Bound by chains in a secluded corner of the room is an unspeakable creature with the face of a man. It wheezes and wrestles to free itself as it notices your entrance. The many mouths covering the creature’s body are covered in blood and gristles of meat, as though it were feeding recently.\nWith a hideous croak, the creature speaks with seven mouths.\"Ss... se... eth...?\" Then it lurches forward as though to grab you, and several of its chains snap.",
         "back_name": "What Was Hidden",
-        "back_text": "Reveal each unrevealed location. \nMove all clues in play (including those on each investigator) to The Hidden Chamber.\nSpawn the set-aside Silas Bishop enemy in The Hidden Chamber.",
+        "back_text": "Reveal each unrevealed location.\nMove all clues in play (including those on each investigator) to The Hidden Chamber.\nSpawn the set-aside Silas Bishop enemy in The Hidden Chamber.",
         "clues": null,
         "code": "02199",
         "double_sided": true,
@@ -93,7 +93,7 @@
     {
         "back_flavor": "Despite the danger, you brave the beast's horrifying presence and investigate further before killing it. What you find confirms your worst suspicions. Several journal entries written by a \"Seth Bishop\" describe the process of feeding the creature in horrifying detail - tomatoes at first, then small game, then cattle, and then finally 'human sacrifices'. But the most disturbing part is that Seth calls the creature by name: 'Silas.'",
         "back_name": "Banishing the Creature",
-        "back_text": "If The Necronomicon is in play: <b>(→R2)\n</b>Otherwise: <b>(→R3)</b>",
+        "back_text": "If The Necronomicon <i>(Olaus Wormius Translation)</i> is in play: <b>(→R2)</b>\nOtherwise: <b>(→R3)</b>",
         "clues": null,
         "code": "02200",
         "double_sided": true,
@@ -107,7 +107,7 @@
         "position": 200,
         "quantity": 1,
         "stage": 2,
-        "text": "<b>Objective</b> - If Silas Bishop is defeated: <b>(→R1)\nObjective</b> - If there are no clues in the Hidden Chamber, advance.",
+        "text": "<b>Objective</b> - If Silas Bishop is defeated: <b>(→R1)</b>\n<b>Objective</b> - If there are no clues in the Hidden Chamber, advance.",
         "type_code": "act"
     },
     {
@@ -144,7 +144,7 @@
         "position": 202,
         "quantity": 1,
         "shroud": 3,
-        "text": "Each enemy at Bishop's Brook deals +1 horror while it is attacking.\n[free] If there are no clues here: Draw the encounter card underneath Bishop's Brook. (Group limit once per game).",
+        "text": "Each enemy at Bishop's Brook deals +1 horror while it is attacking.\n[fast] If there are no clues here: Draw the encounter card underneath Bishop's Brook. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -163,7 +163,7 @@
         "position": 203,
         "quantity": 1,
         "shroud": 3,
-        "text": "If there is an investigator at Bishop's Brook, other investigators cannot enter Bishop's Brook.\n[free] If there are no clues here: Draw the encounter card underneath Bishop's Brook. (Group limit once per game).",
+        "text": "If there is an investigator at Bishop's Brook, other investigators cannot enter Bishop's Brook.\n[fast] If there are no clues here: Draw the encounter card underneath Bishop's Brook. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -182,7 +182,7 @@
         "position": 204,
         "quantity": 1,
         "shroud": 3,
-        "text": "Each enemy in the Burned Ruins gets +1 evade.\n[free] If there are no clues here: Draw the encounter card underneath Burned Ruins. (Group limit once per game).",
+        "text": "Each enemy in the Burned Ruins gets +1 evade.\n[fast] If there are no clues here: Draw the encounter card underneath Burned Ruins. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -194,6 +194,7 @@
         "double_sided": true,
         "encounter_code": "blood_on_the_altar",
         "encounter_position": 11,
+        "errata_date": "2017-06-29",
         "faction_code": "mythos",
         "illustrator": "Mariusz Gandzel",
         "name": "Burned Ruins",
@@ -201,7 +202,7 @@
         "position": 205,
         "quantity": 1,
         "shroud": 2,
-        "text": "[reaction] After you fail a skill test while investigating the Burned Ruins: Flip 1 clue token on the Burned Ruins to its doom side.\n[free] If there are no clues here: Draw the encounter card underneath Burned Ruins. (Group limit once per game).",
+        "text": "<b>Forced</b> - After you fail a skill test while investigating the Burned Ruins: Flip 1 clue token on the Burned Ruins to its doom side.\n[fast] If there are no clues here: Draw the encounter card underneath Burned Ruins. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -219,7 +220,7 @@
         "position": 206,
         "quantity": 1,
         "shroud": 2,
-        "text": "You cannot gain resources while you are in Osborn's General Store.\n[free] If there are no clues here: Draw the encounter card underneath Osborn's General Store. (Group limit once per game).",
+        "text": "You cannot gain resources while you are in Osborn's General Store.\n[fast] If there are no clues here: Draw the encounter card underneath Osborn's General Store. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -237,7 +238,7 @@
         "position": 207,
         "quantity": 1,
         "shroud": 3,
-        "text": "[action]Spend 1 resource: Search the top 3 cards of your deck for an [[Item]] card and add it to your hand. Shuffle your deck.\n[free] If there are no clues here: Draw the encounter card underneath Osborn's General Store. (Group limit once per game).",
+        "text": "[action] Spend 1 resource: Search the top 3 cards of your deck for an [[Item]] card and add it to your hand. Shuffle your deck.\n[fast] If there are no clues here: Draw the encounter card underneath Osborn's General Store. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -255,7 +256,7 @@
         "position": 208,
         "quantity": 1,
         "shroud": 1,
-        "text": "<b>Forced</b> - After Congregational Church is revealed: Search the encounter deck for a [[Humanoid]] enemy and spawn it at the Village Commons. Shuffle the encounter deck.\n[free] If there are no clues here: Draw the encounter card underneath Congregational Church. (Group limit once per game).",
+        "text": "<b>Forced</b> - After Congregational Church is revealed: Search the encounter deck for a [[Humanoid]] enemy and spawn it at the Village Commons. Shuffle the encounter deck.\n[fast] If there are no clues here: Draw the encounter card underneath Congregational Church. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -273,7 +274,7 @@
         "position": 209,
         "quantity": 1,
         "shroud": 2,
-        "text": "[action] Choose and discard a card from your hand: Gain 2 resources.\n[free] If there are no clues here: Draw the encounter card underneath Congregational Church. (Group limit once per game).",
+        "text": "[action] Choose and discard a card from your hand: Gain 2 resources.\n[fast] If there are no clues here: Draw the encounter card underneath Congregational Church. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -291,7 +292,7 @@
         "position": 210,
         "quantity": 1,
         "shroud": 2,
-        "text": "While you are in the House in the Reeds, you cannot play events.\n[free] If there are no clues here: Draw the encounter card underneath House in the Reeds. (Group limit once per game).",
+        "text": "While you are in the House in the Reeds, you cannot play events.\n[fast] If there are no clues here: Draw the encounter card underneath House in the Reeds. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -309,7 +310,7 @@
         "position": 211,
         "quantity": 1,
         "shroud": 1,
-        "text": "<b>Forced</b> - After House in the Reeds is revealed: Search the encounter deck for a [[Nightgaunt]] enemy and spawn it in the Village Commons. Shuffle the encounter deck.\n[free] If there are no clues here: Draw the encounter card underneath House in the Reeds. (Group limit once per game).",
+        "text": "<b>Forced</b> - After House in the Reeds is revealed: Search the encounter deck for a [[Nightgaunt]] enemy and spawn it in the Village Commons. Shuffle the encounter deck.\n[fast] If there are no clues here: Draw the encounter card underneath House in the Reeds. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -328,7 +329,7 @@
         "position": 212,
         "quantity": 1,
         "shroud": 4,
-        "text": "While you are in the Schoolhouse, you cannot commit skill cards to skill tests.\n[free] If there are no clues here: Draw the encounter card underneath Schoolhouse. (Group limit once per game).",
+        "text": "While you are in the Schoolhouse, you cannot commit skill cards to skill tests.\n[fast] If there are no clues here: Draw the encounter card underneath Schoolhouse. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -347,7 +348,7 @@
         "position": 213,
         "quantity": 1,
         "shroud": 4,
-        "text": "You cannot discover clues here except by investigating.\n[free] If there are no clues here: Draw the encounter card underneath Schoolhouse. (Group limit once per game).",
+        "text": "You cannot discover clues here except by investigating.\n[fast] If there are no clues here: Draw the encounter card underneath Schoolhouse. (Group limit once per game).",
         "traits": "Dunwich.",
         "type_code": "location"
     },
@@ -382,7 +383,7 @@
         "pack_code": "bota",
         "position": 215,
         "quantity": 1,
-        "text": "<b>Revelation</b> - Take control of Key to the Chamber.\n[free] If The Hidden Chamber is connected to your location: Attach Key to the Chamber to The Hidden Chamber.",
+        "text": "<b>Revelation</b> - Take control of Key to the Chamber.\n[fast] If The Hidden Chamber is connected to your location: Attach Key to the Chamber to The Hidden Chamber.",
         "traits": "Item. Key.",
         "type_code": "asset"
     },
@@ -471,7 +472,7 @@
         "position": 219,
         "quantity": 1,
         "subname": "Seeing Things Unseen",
-        "text": "Powder of Ibn Ghazi enters play with X clues on it, where X is the number of characters who \"survived the Dunwich Legacy\" in your Campaign Log.\n[free]: Move 1 clue from Powder of Ibn Ghazi to an exhausted Brood of Yog-Sothoth at your location.",
+        "text": "Powder of Ibn Ghazi enters play with X clues on it, where X is the number of characters who \"survived the Dunwich Legacy\" in your Campaign Log.\n[fast]: Move 1 clue from Powder of Ibn Ghazi to an exhausted Brood of Yog-Sothoth at your location.",
         "traits": "Item.",
         "type_code": "asset"
     },
@@ -527,7 +528,7 @@
         "pack_code": "bota",
         "position": 223,
         "quantity": 3,
-        "text": "<b>Revelation</b> - Test [willpower] (3). For each point you fail by, take 1 horror.\n",
+        "text": "<b>Revelation</b> - Test [willpower] (3). For each point you fail by, take 1 horror.",
         "traits": "Terror.",
         "type_code": "treachery"
     },

@@ -8,6 +8,14 @@
         "name": "敦威治遺產"
     },
     {
+        "code": "eoe",
+        "name": "闇與地球之界"
+    },
+    {
+        "code": "fhv",
+        "name": "鐵杉谷盛宴"
+    },
+    {
         "code": "investigator",
         "name": "調查員擴充包"
     },
@@ -36,8 +44,12 @@
         "name": "萬象無終"
     },
     {
+        "code": "tdc",
+        "name": "The Drowned City"
+    },
+    {
         "code": "tde",
-        "name": "The Dream-Eaters"
+        "name": "食夢者"
     },
     {
         "code": "tfa",
@@ -45,10 +57,10 @@
     },
     {
         "code": "tic",
-        "name": "The Innsmouth Conspiracy"
+        "name": "印斯茅斯暗潮"
     },
     {
-        "code": "eoe",
-        "name": "闇與地球之界"
+        "code": "tsk",
+        "name": "緋紅密鑰"
     }
 ]

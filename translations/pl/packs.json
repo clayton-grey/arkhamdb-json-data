@@ -1,5 +1,13 @@
 [
     {
+        "code": "and",
+        "name": "André Patel"
+    },
+    {
+        "code": "aof",
+        "name": "Aura wiary"
+    },
+    {
         "code": "aon",
         "name": "Wszystko albo nic"
     },
@@ -16,28 +24,48 @@
         "name": "Przed Czarnym Tronem"
     },
     {
+        "code": "blbe",
+        "name": "The Blob That Ate Everything ELSE!"
+    },
+    {
         "code": "blob",
-        "name": "The Blob That Ate Everything"
+        "name": "Śluz, który pożarł wszystko"
+    },
+    {
+        "code": "bob",
+        "name": "Blood of Baalshandor"
     },
     {
         "code": "bota",
-        "name": "Krew na Ołtarzu"
+        "name": "Krew na ołtarzu"
     },
     {
         "code": "bsr",
-        "name": "Noc Czarnych Gwiazd"
+        "name": "Noc czarnych gwiazd"
     },
     {
         "code": "btb",
         "name": "W majestacie prawa"
     },
     {
+        "code": "car",
+        "name": "Carolyn Fern"
+    },
+    {
+        "code": "cob",
+        "name": "Dzieci krwi"
+    },
+    {
         "code": "coh",
-        "name": "Karnawał Koszmarów"
+        "name": "Karnawał koszmarów"
     },
     {
         "code": "core",
         "name": "Podstawka"
+    },
+    {
+        "code": "core_2026",
+        "name": "Podstawka 2026"
     },
     {
         "code": "cotr",
@@ -49,15 +77,31 @@
     },
     {
         "code": "def",
-        "name": "Devil Reef"
+        "name": "Diabelska rafa"
+    },
+    {
+        "code": "dre",
+        "name": "Dark Revelations"
     },
     {
         "code": "dsm",
-        "name": "Ciemna Strona Księżyca"
+        "name": "Ciemna strona Księżyca"
     },
     {
         "code": "dwl",
         "name": "Dziedzictwo Dunwich"
+    },
+    {
+        "code": "dwlc",
+        "name": "Dziedzictwo Dunwich - Rozszerzenie kampanijne"
+    },
+    {
+        "code": "dwlp",
+        "name": "Dziedzictwo Dunwich - Rozszerzenie badaczy"
+    },
+    {
+        "code": "enc",
+        "name": "Urzekający bis"
     },
     {
         "code": "eoec",
@@ -69,11 +113,27 @@
     },
     {
         "code": "eotp",
-        "name": "Echa Przeszłości"
+        "name": "Echa przeszłości"
     },
     {
         "code": "fgg",
-        "name": "Dla Większego Dobra"
+        "name": "Dla większego dobra"
+    },
+    {
+        "code": "fhvc",
+        "name": "Uczta w Dolinie Hemlock - Rozszerzenie kampanijne"
+    },
+    {
+        "code": "fhvp",
+        "name": "Uczta w Dolinie Hemlock - Rozszerzenie badaczy"
+    },
+    {
+        "code": "film_fatale",
+        "name": "Film Fatale"
+    },
+    {
+        "code": "fof",
+        "name": "Szczęście i szaleństwo"
     },
     {
         "code": "guardians",
@@ -84,28 +144,40 @@
         "name": "Harvey Walters"
     },
     {
+        "code": "hfa",
+        "name": "W poszukiwaniu odpowiedzi"
+    },
+    {
         "code": "hhg",
-        "name": "Horror in High Gear"
+        "name": "Na wysokich obrotach"
     },
     {
         "code": "hote",
-        "name": "Serce Starszych"
+        "name": "Serce starszych"
     },
     {
         "code": "hotel",
         "name": "Morderstwo w Hotelu Excelsior"
     },
     {
+        "code": "hoth",
+        "name": "Hour of the Huntress"
+    },
+    {
         "code": "icc",
-        "name": "W Szponach Chaosu"
+        "name": "W szponach chaosu"
+    },
+    {
+        "code": "iotv",
+        "name": "Ire of the Void"
     },
     {
         "code": "itd",
-        "name": "Zbyt Głęboko"
+        "name": "Zbyt głęboko"
     },
     {
         "code": "itm",
-        "name": "Into the Maelstrom"
+        "name": "W głąb wiru"
     },
     {
         "code": "jac",
@@ -113,27 +185,51 @@
     },
     {
         "code": "lif",
-        "name": "A Light in the Fog"
+        "name": "Światło pośród mgieł"
     },
     {
         "code": "litas",
-        "name": "Zagubieni w Czasie i Przestrzeni"
+        "name": "Zagubieni w czasie i przestrzeni"
     },
     {
         "code": "lod",
-        "name": "The Lair of Dagon"
+        "name": "Leże Dagona"
     },
     {
         "code": "lol",
-        "name": "Labirynty Obłędu"
+        "name": "Labirynty obłędu"
+    },
+    {
+        "code": "ltr",
+        "name": "Pochowany"
+    },
+    {
+        "code": "mar",
+        "name": "Marie Lambeau"
+    },
+    {
+        "code": "mig",
+        "name": "Miguel de la Cruz"
+    },
+    {
+        "code": "mtt",
+        "name": "Machinacje w czasie"
     },
     {
         "code": "nat",
         "name": "Nathaniel Cho"
     },
     {
+        "code": "otr",
+        "name": "Znów na szlaku"
+    },
+    {
+        "code": "pap",
+        "name": "Pistolety i perły"
+    },
+    {
         "code": "pnr",
-        "name": "Nie Ma Odwrotu"
+        "name": "Nie ma odwrotu"
     },
     {
         "code": "promo",
@@ -144,8 +240,28 @@
         "name": "Szlak do Carcosy"
     },
     {
+        "code": "ptcc",
+        "name": "Szlak do Carcosy - Rozszerzenie kampanijne"
+    },
+    {
+        "code": "ptcp",
+        "name": "Szlak do Carcosy - Rozszerzenie badaczy"
+    },
+    {
+        "code": "ptr",
+        "name": "Ścieżka sprawiedliwych"
+    },
+    {
+        "code": "rcore",
+        "name": "Nowa podstawka"
+    },
+    {
         "code": "rod",
-        "name": "Przeczytaj lub zgiń"
+        "name": "Przeczytaj lub zgiń"
+    },
+    {
+        "code": "rop",
+        "name": "Relikty przeszłości"
     },
     {
         "code": "rtdwl",
@@ -153,19 +269,23 @@
     },
     {
         "code": "rtnotz",
-        "name": "Powrót Nocy Fanatyka"
+        "name": "Powrót Nocy fanatyka"
     },
     {
         "code": "rtptc",
         "name": "Powrót Szlaku do Carcosy"
     },
     {
+        "code": "rtr",
+        "name": "Czerwony przypływ"
+    },
+    {
         "code": "rttcu",
-        "name": "Powrót Przerwanego Kręgu"
+        "name": "Powrót Przerwanego kręgu"
     },
     {
         "code": "rttfa",
-        "name": "Return to the Forgotten Age"
+        "name": "Powrót Zapomnianej ery"
     },
     {
         "code": "sfk",
@@ -173,7 +293,7 @@
     },
     {
         "code": "sha",
-        "name": "Rozbita Wieczność"
+        "name": "Rozbita wieczność"
     },
     {
         "code": "ste",
@@ -181,19 +301,51 @@
     },
     {
         "code": "tbb",
-        "name": "Poza Granicami Czasu"
+        "name": "Poza granicami czasu"
     },
     {
         "code": "tcoa",
-        "name": "Miasto Archiwów"
+        "name": "Miasto archiwów"
     },
     {
         "code": "tcu",
-        "name": "Przerwany Krąg"
+        "name": "Przerwany krąg"
+    },
+    {
+        "code": "tcuc",
+        "name": "Przerwany krąg - Rozszerzenie kampanijne"
+    },
+    {
+        "code": "tcup",
+        "name": "Przerwany krąg - Rozszerzenie badaczy"
+    },
+    {
+        "code": "tdcc",
+        "name": "Zatopione miasto - Rozszerzenie kampanijne"
+    },
+    {
+        "code": "tdcp",
+        "name": "Zatopione miasto - Rozszerzenie badaczy"
     },
     {
         "code": "tde",
-        "name": "Pożeracze Snów"
+        "name": "Pożeracze snów"
+    },
+    {
+        "code": "tdec",
+        "name": "Pożeracze snów - Rozszerzenie kampanijne"
+    },
+    {
+        "code": "tdep",
+        "name": "Pożeracze snów - Rozszerzenie badaczy"
+    },
+    {
+        "code": "tdg",
+        "name": "The Deep Gate"
+    },
+    {
+        "code": "tdor",
+        "name": "The Dirge of Reason"
     },
     {
         "code": "tdoy",
@@ -205,11 +357,35 @@
     },
     {
         "code": "tfa",
-        "name": "Zapomniana Era"
+        "name": "Zapomniana era"
+    },
+    {
+        "code": "tfac",
+        "name": "Zapomniana era - Rozszerzenie kampanijne"
+    },
+    {
+        "code": "tfap",
+        "name": "Zapomniana era - Rozszerzenie badaczy"
+    },
+    {
+        "code": "tftbw",
+        "name": "To Fight the Black Wind"
     },
     {
         "code": "tic",
         "name": "Zmowa nad Innsmouth"
+    },
+    {
+        "code": "ticc",
+        "name": "Zmowa nad Innsmouth - Rozszerzenie kampanijne"
+    },
+    {
+        "code": "ticp",
+        "name": "Zmowa nad Innsmouth - Rozszerzenie badaczy"
+    },
+    {
+        "code": "tmg",
+        "name": "Zimowa Gala"
     },
     {
         "code": "tmm",
@@ -217,43 +393,55 @@
     },
     {
         "code": "tof",
-        "name": "Nici Losu"
+        "name": "Nici losu"
+    },
+    {
+        "code": "tom",
+        "name": "Tommy Muldoon"
     },
     {
         "code": "tpm",
         "name": "Blada Maska"
     },
     {
-        "code": "promo",
-        "name": "Promocyjne"
+        "code": "traces_to_nowhere_pack",
+        "name": "Ślady donikąd"
     },
     {
         "code": "tsh",
-        "name": "Koszmar Tysiąca Wcieleń"
+        "name": "Koszmar tysiąca wcieleń"
+    },
+    {
+        "code": "tskc",
+        "name": "Szkarłatne klucze - Rozszerzenie kampanijne"
+    },
+    {
+        "code": "tskp",
+        "name": "Szkarłatne klucze - Rozszerzenie badaczy"
     },
     {
         "code": "tsn",
-        "name": "Sekretne Imię"
+        "name": "Sekretne imię"
     },
     {
         "code": "tuo",
-        "name": "Nieopisywalna Przysięga"
+        "name": "Nieopisywalna przysięga"
     },
     {
         "code": "uad",
-        "name": "Zjednoczenie i Zwątpienie"
+        "name": "Zjednoczenie i zwątpienie"
     },
     {
         "code": "uau",
-        "name": "Bezwymiarowe i Niewidzialne"
+        "name": "Bezwymiarowe i niewidzialne"
     },
     {
         "code": "wda",
-        "name": "Gdzie Czeka Zagłada"
+        "name": "Gdzie czeka zagłada"
     },
     {
         "code": "wgd",
-        "name": "Gdzie Mieszkają Bogowie"
+        "name": "Gdzie mieszkają bogowie"
     },
     {
         "code": "win",
@@ -261,10 +449,14 @@
     },
     {
         "code": "woc",
-        "name": "Tkaczka Kosmosu"
+        "name": "Tkaczka kosmosu"
+    },
+    {
+        "code": "wog",
+        "name": "Wojna Zewnętrznych Bogów"
     },
     {
         "code": "wos",
-        "name": "Zaplata za Grzechy"
+        "name": "Zapłata za grzechy"
     }
 ]

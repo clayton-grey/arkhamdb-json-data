@@ -16,7 +16,7 @@
     {
         "back_flavor": "The mist obscures the moon, plunging the woods into darkness. A flock of birds suddenly scatter from the treetops.",
         "back_name": "Stolen Souls",
-        "back_text": "Shuffle the encounter discard pile into the encounter deck.<hr>\n<b>Check the \"Missing Persons\" section of the Campaign Log. If at least 1 character was <i>\"taken by the watcher,\"</i> read the following:</b>\n<blockquote><i>Beyond the spectral mist, an awful scream resounds through the woods. It is distant, as though heard through a pane of glass, but distinct enough for you to know it is real.</i></blockquote>\nFor each character who was <i>taken by the watcher,</i> place 1 resource on The Spectral Watcher, as a stolen soul (even if The Spectral Watcher is currently out of play).\nUntil the end of the scenario, The Spectral Watcher gains the following text: \"For each stolen soul on The Spectral Watcher, it gets +1 fight and +1 [per_investigator] health.\" Keep this card next to the agenda deck as a reminder, and advance to agenda 2a.",
+        "back_text": "Shuffle the encounter discard pile into the encounter deck.\n<hr><b>Check the \"Missing Persons\" section of the Campaign Log. If at least 1 character was <i>\"taken by the watcher,\"</i> read the following:</b>\n<blockquote><i>Beyond the spectral mist, an awful scream resounds through the woods. It is distant, as though heard through a pane of glass, but distinct enough for you to know it is real.</i></blockquote>\nFor each character who was <i>taken by the watcher,</i> place 1 resource on The Spectral Watcher, as a stolen soul (even if The Spectral Watcher is currently out of play).\nUntil the end of the scenario, The Spectral Watcher gains the following text: \"For each stolen soul on The Spectral Watcher, it gets +1 fight and +1 [per_investigator] health.\" Keep this card next to the agenda deck as a reminder, and advance to agenda 2a.",
         "code": "05239",
         "doom": 8,
         "double_sided": true,
@@ -107,7 +107,7 @@
         "position": 243,
         "quantity": 1,
         "stage": 3,
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is lit, advance.",
+        "text": "[fast] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is lit, advance.",
         "type_code": "act"
     },
     {
@@ -127,13 +127,13 @@
         "position": 244,
         "quantity": 1,
         "stage": 3,
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is unlit, advance.",
+        "text": "[fast] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is unlit, advance.",
         "type_code": "act"
     },
     {
         "back_flavor": "After nearly an hour spent searching through the dense mist, you finally arrive at the site of the Lodge's ritual, only to find it in chaos. Members of the Silver Twilight Lodge, each wearing robes of blue and silver, are embroiled in battle with the witches. \"The ritual has neared completion!\" Carl Sanford yells to you from across the clearing. \"Bring the revenant here and end this!\" Glaring at the man, you refuse. \"So, at last you show your true colors. I thought that might be the case.\" The Lodge's enforcers turn on you without hesitation.",
         "back_name": "True Colors",
-        "back_text": "\nReveal The Geist-Trap location. Move each investigator at an Unvisited Isle location to The Geist-Trap.\nSpawn 1 set-aside Lodge Neophyte enemy at The Geist-Trap (2 instead if there are 3 or 4 investigators in the game). Shuffle the remainder of the set-aside <i>Silver Twilight Lodge</i> encounter set into the encounter deck, along with the encounter discard pile.\nCheck Campaign Log. <i>If Josef is alive and well</i>, spawn the set-aside Josef Meiger enemy at The Geist-Trap. Investigators cannot <b>parley</b> with Josef Meiger for the remainder of the game.",
+        "back_text": "Reveal The Geist-Trap location. Move each investigator at an Unvisited Isle location to The Geist-Trap.\nSpawn 1 set-aside Lodge Neophyte enemy at The Geist-Trap (2 instead if there are 3 or 4 investigators in the game). Shuffle the remainder of the set-aside <i>Silver Twilight Lodge</i> encounter set into the encounter deck, along with the encounter discard pile.\nCheck Campaign Log. <i>If Josef is alive and well</i>, spawn the set-aside Josef Meiger enemy at The Geist-Trap. Investigators cannot <b>parley</b> with Josef Meiger for the remainder of the game.",
         "clues": null,
         "code": "05245",
         "double_sided": true,
@@ -147,11 +147,11 @@
         "position": 245,
         "quantity": 1,
         "stage": 3,
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is unlit, advance.",
+        "text": "[fast] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is unlit, advance.",
         "type_code": "act"
     },
     {
-        "back_flavor": "After nearly an hour spent searching through the dense mist, you finally arrive at the site of the Lodge's ritual, only to find it in chaos. Members of the Silver Twilight Lodge, each wearing robes of blue and silver, are embroiled in battle with the witches. \"The ritual has neared completion!\" Carl Sanford yells to you from across the clearing. \"Bring the revenant here and end this!\" Glaring at the man, you refuse. He looks surprised for a moment, then growls, \"So, you are on <u>their</u> side after all. How disappointing.\" He turns to his inner circle and commands, \"Kill them! Do not let them interfere!\"",
+        "back_flavor": "After nearly an hour spent searching through the dense mist, you finally arrive at the site of the Lodge's ritual, only to find it in chaos. Members of the Silver Twilight Lodge, each wearing robes of blue and silver, are embroiled in battle with the witches. \"The ritual has neared completion!\" Carl Sanford yells to you from across the clearing. \"Bring the revenant here and end this!\" Glaring at the man, you refuse. He looks surprised for a moment, then growls, \"So, you are on <i>their</i> side after all. How disappointing.\" He turns to his inner circle and commands, \"Kill them! Do not let them interfere!\"",
         "back_name": "Against the Lodge",
         "back_text": "Reveal The Geist-Trap location. Move each investigator at an Unvisited Isle location to The Geist-Trap.\nShuffle the set-aside <i>Silver Twilight Lodge</i> encounter set into the encounter deck, along with the encounter discard pile.\nCheck Campaign Log. <i>If Josef is alive and well</i>, spawn the set-aside Josef Meiger enemy at The Geist-Trap. Investigators cannot <b>parley</b> with Josef Meiger for the remainder of the game.",
         "clues": null,
@@ -167,11 +167,12 @@
         "position": 246,
         "quantity": 1,
         "stage": 3,
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is unlit, advance.",
+        "text": "[fast] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If each Unvisited Isle location in play is revealed and the brazier on each of them is unlit, advance.",
         "type_code": "act"
     },
     {
         "back_flavor": "The watcher wails in agony as the shadow-wreath around its form is pulled away, exposing its true form. You and the members of the Lodge surround the shattered soul to prevent it from escaping.",
+        "back_illustrator": "Andreas Zafiratos",
         "back_name": "Disillusion",
         "back_text": "<b>(→R1)</b>",
         "clues": null,
@@ -187,11 +188,12 @@
         "position": 247,
         "quantity": 1,
         "stage": 4,
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If The Spectral Watcher is defeated at The Geist-Trap while the brazier there is lit, advance.",
+        "text": "[fast] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If The Spectral Watcher is defeated at The Geist-Trap while the brazier there is lit, advance.",
         "type_code": "act"
     },
     {
         "back_flavor": "As the blue flame of the brazier is snuffed out, the energy around the circle disperses. The shadow-wreath around the watcher's form is released, and the creature's true form surrounds the central pillar.",
+        "back_illustrator": "Andreas Zafiratos",
         "back_name": "Union",
         "back_text": "<b>(→R4)</b>",
         "clues": null,
@@ -207,7 +209,7 @@
         "position": 248,
         "quantity": 1,
         "stage": 4,
-        "text": "[free] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If The Spectral Watcher is defeated at The Geist-Trap while the brazier there is unlit, advance.",
+        "text": "[fast] During a <b>circle</b> action, spend 1 clue: Reduce the difficulty of this skill test by 2.\n<b>Objective</b> - If The Spectral Watcher is defeated at The Geist-Trap while the brazier there is unlit, advance.",
         "type_code": "act"
     },
     {
@@ -481,7 +483,7 @@
         "skill_wild": 1,
         "slot": "Ally",
         "subname": "Took You Long Enough",
-        "text": "You get +1 [agility].\n[free] During a skill test you are performing, spend 2 resources and exhaust Valentino Rivas: Reduce the difficulty of this test by 1.",
+        "text": "You get +1 [agility].\n[fast] During a skill test you are performing, spend 2 resources and exhaust Valentino Rivas: Reduce the difficulty of this test by 1.",
         "traits": "Ally. Socialite.",
         "type_code": "asset"
     },
@@ -495,7 +497,7 @@
         "pack_code": "uad",
         "position": 262,
         "quantity": 1,
-        "text": "<b>Check the \"Missing Persons\" section of the Campaign Log. <i>If Gavriella disappeared into the mist</i> and <i>you are on Gavriella's trail:</i></b>\n<blockquote><i>Gavriella stumbles out of the mist, her eyes bloodshot and her voice strained. \"Where am I?… Who are you?\"</i></blockquote>\nTake control of the set-aside Gavriella Mizrah story asset. For the remainder of this scenario, she does not take up an ally slot. Next to Gavriella Mizrah's profile, record <i>Gavriella is alive</i>.<hr><b><i>If Gavriella was claimed by specters:</i></b>\nFlip this card to its enemy side and spawn it at your location. <i>If you are on Gavriella's trail</i>, it spawns exhausted and unengaged. Otherwise, it spawns engaged with you.<hr><b>Otherwise:</b>\n<blockquote><i>You find Gavriella's weapon lying in the grass, decayed and broken. No other sign of her can be seen.</i></blockquote>",
+        "text": "<b>Check the \"Missing Persons\" section of the Campaign Log. <i>If Gavriella disappeared into the mist</i> and <i>you are on Gavriella's trail:</i></b>\n<blockquote><i>Gavriella stumbles out of the mist, her eyes bloodshot and her voice strained. \"Where am I?… Who are you?\"</i></blockquote>\nTake control of the set-aside Gavriella Mizrah story asset. For the remainder of this scenario, she does not take up an ally slot. Next to Gavriella Mizrah's profile, record <i>Gavriella is alive</i>.\n<hr><b><i>If Gavriella was claimed by specters:</i></b>\nFlip this card to its enemy side and spawn it at your location. <i>If you are on Gavriella's trail</i>, it spawns exhausted and unengaged. Otherwise, it spawns engaged with you.\n<hr><b>Otherwise:</b>\n<blockquote><i>You find Gavriella's weapon lying in the grass, decayed and broken. No other sign of her can be seen.</i></blockquote>",
         "type_code": "story"
     },
     {
@@ -530,7 +532,7 @@
         "pack_code": "uad",
         "position": 263,
         "quantity": 1,
-        "text": "<b>Check the \"Missing Persons\" section of the Campaign Log. <i>If Jerome disappeared into the mist</i> and <i>you are on Jerome's trail:</i></b>\n<blockquote><i>Jerome crawls out of the mist, and you help him to his feet. \"Oh god… the mist…\" he whispers. \"It's all connected… It's all connected…\"</i></blockquote>\nTake control of the set-aside Jerome Davids story asset. For the remainder of this scenario, he does not take up an ally slot. Next to Jerome Davids's profile, record <i>Jerome is alive</i>.<hr><b><i>If Jerome was claimed by specters:</i></b>\nFlip this card to its enemy side and spawn it at your location. <i>If you are on Jerome's trail</i>, it spawns exhausted and unengaged. Otherwise, it spawns engaged with you.<hr><b>Otherwise:</b>\n<blockquote><i>You find a scrap of paper from Jerome's pocket notebook on the ground. It simply reads: \"HELP\"</i></blockquote>",
+        "text": "<b>Check the \"Missing Persons\" section of the Campaign Log. <i>If Jerome disappeared into the mist</i> and <i>you are on Jerome's trail:</i></b>\n<blockquote><i>Jerome crawls out of the mist, and you help him to his feet. \"My god… the mist…\" he whispers. \"It's all connected… It's all connected…\"</i></blockquote>\nTake control of the set-aside Jerome Davids story asset. For the remainder of this scenario, he does not take up an ally slot. Next to Jerome Davids's profile, record <i>Jerome is alive</i>.\n<hr><b><i>If Jerome was claimed by specters:</i></b>\nFlip this card to its enemy side and spawn it at your location. <i>If you are on Jerome's trail</i>, it spawns exhausted and unengaged. Otherwise, it spawns engaged with you.\n<hr><b>Otherwise:</b>\n<blockquote><i>You find a scrap of paper from Jerome's pocket notebook on the ground. It simply reads: \"HELP\"</i></blockquote>",
         "type_code": "story"
     },
     {
@@ -540,6 +542,7 @@
         "enemy_damage": 1,
         "enemy_evade": 4,
         "enemy_fight": 4,
+        "enemy_horror": 1,
         "faction_code": "mythos",
         "health": 4,
         "hidden": true,
@@ -558,7 +561,6 @@
     {
         "back_link": "05264b",
         "code": "05264",
-        "double_sided": true,
         "encounter_code": "union_and_disillusion",
         "encounter_position": 27,
         "faction_code": "mythos",
@@ -566,7 +568,7 @@
         "pack_code": "uad",
         "position": 264,
         "quantity": 1,
-        "text": "<b>Check the \"Missing Persons\" section of the Campaign Log. <i>If Penny disappeared into the mist</i> and <i>you are on Penny's trail:</i></b>\n<blockquote><i>Penny nearly runs directly into you. Her whole body shakes with panic as you hold her safe. \"A-are you alive?\" she cries. \"Is this nightmare finally over?\"</i></blockquote>\nTake control of the set-aside Penny White story asset. For the remainder of this scenario, she does not take up an ally slot. Next to Penny White's profile, record <i>Penny is alive</i>.<hr><b><i>If Penny was claimed by specters:</i></b>\nFlip this card to its enemy side and spawn it at your location. <i>If you are on Penny's trail</i>, it spawns exhausted and unengaged. Otherwise, it spawns engaged with you.<hr><b>Otherwise:</b>\n<blockquote><i>You find Penny's apron lying on the ground, covered in blood. There is no other sign of her.</i></blockquote>",
+        "text": "<b>Check the \"Missing Persons\" section of the Campaign Log. <i>If Penny disappeared into the mist</i> and <i>you are on Penny's trail:</i></b>\n<blockquote><i>Penny nearly runs directly into you. Her whole body shakes with panic as you hold her safe. \"A-are you alive?\" she cries. \"Is this nightmare finally over?\"</i></blockquote>\nTake control of the set-aside Penny White story asset. For the remainder of this scenario, she does not take up an ally slot. Next to Penny White's profile, record <i>Penny is alive</i>.\n<hr><b><i>If Penny was claimed by specters:</i></b>\nFlip this card to its enemy side and spawn it at your location. <i>If you are on Penny's trail</i>, it spawns exhausted and unengaged. Otherwise, it spawns engaged with you.\n<hr><b>Otherwise:</b>\n<blockquote><i>You find Penny's apron lying on the ground, covered in blood. There is no other sign of her.</i></blockquote>",
         "type_code": "story"
     },
     {
@@ -575,6 +577,7 @@
         "encounter_position": 27,
         "enemy_evade": 3,
         "enemy_fight": 4,
+        "enemy_horror": 2,
         "faction_code": "mythos",
         "health": 5,
         "hidden": true,
@@ -600,7 +603,7 @@
         "pack_code": "uad",
         "position": 265,
         "quantity": 1,
-        "text": "<b>Check the \"Missing Persons\" section of the Campaign Log. <i>If Valentino disappeared into the mist</i> and <i>you are on Valentino's trail:</i></b>\n<blockquote><i>Valentino limps out of the mist, leaning on a nearby tree. He chuckles morbidly as he spots you. \"Cavalry's finally here, eh?\"</i></blockquote>\nTake control of the set-aside Valentino Rivas story asset. For the remainder of this scenario, he does not take up an ally slot. Next to Valentino Rivas's profile, record <i>Valentino is alive</i>.<hr><b><i>If Valentino was claimed by specters:</i></b>\nFlip this card to its enemy side and spawn it at your location. <i>If you are on Valentino's trail</i>, it spawns exhausted and unengaged. Otherwise, it spawns engaged with you.<hr><b>Otherwise:</b>\n<blockquote><i>Valentino's cane lies in the mud, cracked nearly in half. Its handle is stained with old blood.</i></blockquote>",
+        "text": "<b>Check the \"Missing Persons\" section of the Campaign Log. <i>If Valentino disappeared into the mist</i> and <i>you are on Valentino's trail:</i></b>\n<blockquote><i>Valentino limps out of the mist, leaning on a nearby tree. He chuckles morbidly as he spots you. \"Cavalry's finally here, eh?\"</i></blockquote>\nTake control of the set-aside Valentino Rivas story asset. For the remainder of this scenario, he does not take up an ally slot. Next to Valentino Rivas's profile, record <i>Valentino is alive</i>.\n<hr><b><i>If Valentino was claimed by specters:</i></b>\nFlip this card to its enemy side and spawn it at your location. <i>If you are on Valentino's trail</i>, it spawns exhausted and unengaged. Otherwise, it spawns engaged with you.\n<hr><b>Otherwise:</b>\n<blockquote><i>Valentino's cane lies in the mud, cracked nearly in half. Its handle is stained with old blood.</i></blockquote>",
         "type_code": "story"
     },
     {
@@ -610,6 +613,7 @@
         "enemy_damage": 1,
         "enemy_evade": 4,
         "enemy_fight": 3,
+        "enemy_horror": 1,
         "faction_code": "mythos",
         "health": 5,
         "hidden": true,
@@ -633,7 +637,7 @@
         "enemy_fight": 2,
         "enemy_horror": 1,
         "faction_code": "mythos",
-        "flavor": "\"It is vowed that the birds are psychopomps lying in wait for the souls of the dying…\"\n - H. P. Lovecraft, \"The Dunwich Horror\"",
+        "flavor": "\"It is vowed that the birds are psychopomps lying in wait for the souls of the dying…\"\n- H. P. Lovecraft, \"The Dunwich Horror\"",
         "health": 1,
         "illustrator": "Maggie Ivy",
         "name": "Whippoorwill",
@@ -668,7 +672,7 @@
         "encounter_code": "union_and_disillusion",
         "encounter_position": 34,
         "faction_code": "mythos",
-        "flavor": "If they can catch the fleeing soul when it leaves the body, they instantly flutter away chittering in daemonic laughter…\n - H. P. Lovecraft, \"The Dunwich Horror\"",
+        "flavor": "If they can catch the fleeing soul when it leaves the body, they instantly flutter away chittering in daemonic laughter…\n- H. P. Lovecraft, \"The Dunwich Horror\"",
         "illustrator": "Frej Agelii",
         "name": "Eager for Death",
         "pack_code": "uad",

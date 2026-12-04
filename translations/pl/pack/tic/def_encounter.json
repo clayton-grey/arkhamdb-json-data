@@ -1,0 +1,232 @@
+[
+    {
+        "code": "07163",
+        "name": "Diabelska rafa",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to liczba kluczy kontrolowanych przez badaczy.\n[cultist]: –2. Jeśli twój test zakończy się porażką i ten test jest próbą ataku lub wymknięcia się przeciwko wrogowi z cechą [[Istota z Głębin]], wchodzi on z tobą w zwarcie. (Jeśli jest już z tobą w zwarciu, najpierw uwalnia się ze zwarcia, a następnie ponownie wchodzi z tobą w zwarcie).\n[tablet]: –3. Jeśli ten test zakończy się porażką i nie znajdujesz się w pojeździe, otrzymujesz 1 obrażenie.\n[elder_thing]: –4. Jeśli test zakończy się porażką i na twojej lokalizacji znajduje się klucz, otrzymujesz 1 punkt przerażenia.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to o 1 więcej niż liczba kluczy kontrolowanych przez badaczy.\n[cultist]: –3. Jeśli ten test jest próbą ataku lub wymknięcia się przeciwko wrogowi z cechą [[Istota z Głębin]], wchodzi on z tobą w zwarcie. (Jeśli jest już z tobą w zwarciu, najpierw uwalnia się ze zwarcia, a następnie ponownie wchodzi z tobą w zwarcie).\n[tablet]: –4. Jeśli nie znajdujesz się w pojeździe, otrzymujesz 1 obrażenie.\n[elder_thing]: –5. Jeśli na twojej lokalizacji znajduje się klucz, otrzymujesz 1 punkt przerażenia."
+    },
+    {
+        "code": "07164",
+        "flavor": "Żeglarze w dokach Innsmouth obserwują was podejrzliwie, gdy się oddalacie. Jedyne światło pośród otaczających was mgieł zapewnia latarnia morska stojąca na szczycie pobliskiego klifu.",
+        "name": "Sekrety morza (w. I)",
+        "text": "Jako dodatkowy koszt twojego poruszenia się z jednej lokalizacji z cechą [[Ocean]] do drugiej, jeżeli nie znajdujesz się w pojeździe, musisz wydać 2 akcje.\n<b>Wymuszony</b> – Kiedy rozpoczyna się twoja tura, jeśli znajdujesz się w całkowicie zalanej lokalizacji, walczysz o każdy oddech: kiedy twoja tura się kończy, jeśli podczas twojej tury nie wszedłeś do niezalanej lokalizacji, częściowo zalanej lokalizacji lub pojazdu, otrzymujesz 5 bezpośrednich obrażeń."
+    },
+    {
+        "code": "07164b",
+        "flavor": "„To coś nas trzyma! I nigdzie się nie wybiera. Teraz masz szansę!”",
+        "name": "Koszmar z Diabelskiej rafy",
+        "subname": "Chwytające wynaturzenie",
+        "text": "<b>Rozstawienie</b> – Lokalizacja Statku rybackiego.\nŁowca. Masywny. Mściwy.\nKoszmar z Diabelskiej rafy nie może wejść do lokalizacji z cechą [[Jaskinia]].\nKoszmar z Diabelskiej rafy dostaje +3 [per_investigator] do wytrzymałości.",
+        "traits": "Potwór. Elitarny."
+    },
+    {
+        "code": "07165",
+        "flavor": "Żeglarze w dokach Innsmouth obserwują was podejrzliwie, gdy się oddalacie. Jedyne światło pośród otaczających was mgieł zapewnia latarnia morska stojąca na szczycie pobliskiego klifu.",
+        "name": "Sekrety morza (w. II)",
+        "text": "Jako dodatkowy koszt twojego poruszenia się z jednej lokalizacji z cechą [[Ocean]] do drugiej, jeżeli nie znajdujesz się w pojeździe, musisz wydać 2 akcje.\n<b>Wymuszony</b> – Kiedy rozpoczyna się twoja tura, jeśli znajdujesz się w całkowicie zalanej lokalizacji, walczysz o każdy oddech: kiedy twoja tura się kończy, jeśli podczas twojej tury nie wszedłeś do niezalanej lokalizacji, częściowo zalanej lokalizacji lub pojazdu, otrzymujesz 5 bezpośrednich obrażeń."
+    },
+    {
+        "code": "07165b",
+        "name": "Koszmar z Diabelskiej rafy",
+        "subname": "Wijący się w głębinach",
+        "text": "<b>Rozstawienie</b> – Lokalizacja Statku rybackiego.\nŁowca. Masywny. Mściwy.\nKoszmar z Diabelskiej rafy nie może wejść do lokalizacji z cechą [[Jaskinia]].\n<b>Wymuszony</b> – Kiedy Koszmar z Diabelskiej rafy miałby zostać pokonany: zamiast tego usuń z niego wszystkie obrażenia i wyczerp go. Do końca rundy nie może zostać przygotowany <i>(włącznie z fazą utrzymania)</i>.",
+        "traits": "Potwór. Elitarny."
+    },
+    {
+        "code": "07166",
+        "flavor": "Teraz już wiesz, czemu nikt nie zapuszcza się w pobliże czarnych raf. Nie chodzi tylko o zaobserwowane na wyspach dziwne zjawiska – pod falami kryje się coś znacznie starszego i bardziej przerażającego...",
+        "name": "Diabeł z głębin",
+        "text": "Jako dodatkowy koszt twojego poruszenia się z jednej lokalizacji z cechą [[Ocean]] do drugiej, jeżeli nie znajdujesz się w pojeździe, musisz wydać 2 akcje.\n<b>Wymuszony</b> – Kiedy rozpoczyna się twoja tura, jeśli znajdujesz się w całkowicie zalanej lokalizacji, walczysz o każdy oddech: kiedy twoja tura się kończy, jeśli podczas twojej tury nie wszedłeś do niezalanej lokalizacji, częściowo zalanej lokalizacji lub pojazdu, otrzymujesz 5 bezpośrednich obrażeń.",
+        "back_name": "Zwycięstwo fal",
+        "back_flavor": "„Musimy się wycofać!” – pan Moore próbuje przekrzyczeć fale. – „Morze jest zbyt wzburzone, a fale z każdą chwilą stają się coraz groźniejsze! Jeszcze chwila i na pewno nas przewróci!”\nPróbujecie protestować, ale kapitan ma rację. Pogoda pogorszyła się tak bardzo, że pan Moore z trudem utrzymuje kontrolę nad statkiem. Co gorsza, w ciągu zaledwie kilku godzin przypływ zaczął pochłaniać przybrzeżne wyspy, pozostawiając wam niewiele do zbadania. Sfrustrowani, kiwacie głowami. Na razie nie ma innego wyjścia.",
+        "back_text": "Zanotuj w Dzienniku kampanii, że <i>fale stają się coraz silniejsze</i>.\n<b>(→Z1)</b>"
+    },
+    {
+        "code": "07167",
+        "flavor": "Gdzieś pośród tych przeklętych raf Ezoteryczny Zakon Dagona ukrywa coś ważnego... ale co?",
+        "name": "Rafa tajemnic",
+        "text": "Klucze znajdujące się na lokalizacjach z cechą [[Y’ha-nthlei]] mogą zostać pozyskane jedynie w wyniku użycia zdolności [fast] danych lokalizacji.\n<b>Cel</b> – Znajdźcie i pozyskajcie z lokalizacji z cechą [[Y’ha-nthlei]] jak najwięcej następujących kluczy: fioletowy, biały i czarny. Jeśli kontrolujecie wszystkie 3 klucze, talia postępuje.",
+        "back_name": "Odkryte sekrety",
+        "back_flavor": "Przekonani, że znaleźliście wystarczająco dużo dowodów działania Zakonu, wracacie na brzeg. Zdecydowanie wolicie kontynuować śledztwo na suchym lądzie.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "07168",
+        "name": "Wzburzone wody",
+        "text": "[action] Jeśli znajdujesz się na Statku rybackim: <b>Rezygnacja.</b> Każdy badacz znajdujący się na Statku rybackim rezygnuje. Usuń Statek rybacki z gry. Każdy badacz, który zrezygnował, umieszcza każdy swój fioletowy, czarny lub biały klucz na obecnym akcie. Wszyscy pozostali badacze muszą sobie poradzić sami.",
+        "traits": "Ocean.",
+        "back_flavor": "„Mimo że akurat trwał przypływ, na pełnym morzu udało mi się też dostrzec długą czarną krechę – ledwie wystawała nad wodę, lecz emanowała z niej aura osobliwej, uśpionej nikczemności”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "back_text": "Wzburzone wody wchodzą do gry całkowicie zalane <i>(nawet jeśli są nieodkryte)</i>."
+    },
+    {
+        "code": "07169",
+        "name": "Samotna wyspa",
+        "text": "<b>Wymuszony</b> – Po tym, jak Samotna wyspa zostanie odkryta: umieść 2 losowe odłożone na bok Podmokłe tunele w grze tak, by każdy sąsiadował z Samotną wyspą (ale nie ze sobą nawzajem).",
+        "traits": "Ocean. Wyspa.",
+        "back_name": "Diabelska rafa",
+        "back_flavor": "„Na jej widok przypomniały mi się wszystkie odrażające legendy, jakie słyszałem w ciągu ostatnich dwudziestu czterech godzin – postrzępiona skała jawiła się w nich jako brama do królestwa niezgłębionej grozy i niepojętego zwyrodnienia”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07170",
+        "name": "Ukryta zatoka",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz Ukrytą zatokę: umieść 1 odłożony na bok Podmokły tunel w grze, sąsiadująco z Ukrytą zatoką, a następnie umieść 1 odłożone na bok Niezbadane głębiny w grze, sąsiadująco z danym Podmokłym tunelem.",
+        "traits": "Ocean. Wyspa.",
+        "back_name": "Diabelska rafa",
+        "back_flavor": "„Na jej widok przypomniały mi się wszystkie odrażające legendy, jakie słyszałem w ciągu ostatnich dwudziestu czterech godzin – postrzępiona skała jawiła się w nich jako brama do królestwa niezgłębionej grozy i niepojętego zwyrodnienia”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07171",
+        "name": "Zniszczona przez fale wyspa",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz Zniszczoną przez fale wyspę: podnieś jej poziom zalania. Umieść 1 losowe odłożone na bok Niezbadane głębiny i 2 losowe odłożone na bok Podmokłe tunele w grze tak, by każda z danych lokalizacji sąsiadowała ze Zniszczoną przez fale wyspą (ale nie ze sobą nawzajem).",
+        "traits": "Ocean. Wyspa.",
+        "back_name": "Diabelska rafa",
+        "back_flavor": "„Na jej widok przypomniały mi się wszystkie odrażające legendy, jakie słyszałem w ciągu ostatnich dwudziestu czterech godzin – postrzępiona skała jawiła się w nich jako brama do królestwa niezgłębionej grozy i niepojętego zwyrodnienia”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07172",
+        "name": "Słone moczary",
+        "text": "[action] Jeśli kontrolujesz fioletowy klucz: podejrzyj odkrytą stronę dowolnej lokalizacji Podmokły tunel lub Niezbadane głębiny w grze. (Limit grupowy raz na grę).\n<b>Wymuszony</b> – Po tym, jak odkryjesz Słone moczary: podnieś ich poziom zalania. Umieść 1 losowy odłożony na bok Podmokły tunel w grze, sąsiadująco ze Słonymi moczarami.",
+        "traits": "Ocean. Wyspa.",
+        "back_name": "Diabelska rafa",
+        "back_flavor": "„Na jej widok przypomniały mi się wszystkie odrażające legendy, jakie słyszałem w ciągu ostatnich dwudziestu czterech godzin – postrzępiona skała jawiła się w nich jako brama do królestwa niezgłębionej grozy i niepojętego zwyrodnienia”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07173",
+        "name": "Czarna rafa",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz Czarną rafę: podnieś jej poziom zalania. Umieść 2 losowe odłożone na bok Podmokłe tunele w grze tak, by każdy sąsiadował z Czarną rafą (ale nie ze sobą nawzajem). Następnie umieść 1 losowe odłożone na bok Niezbadane głębiny w grze, sąsiadująco z obydwoma danymi Podmokłymi tunelami.",
+        "traits": "Ocean. Wyspa.",
+        "back_name": "Diabelska rafa",
+        "back_flavor": "„Na jej widok przypomniały mi się wszystkie odrażające legendy, jakie słyszałem w ciągu ostatnich dwudziestu czterech godzin – postrzępiona skała jawiła się w nich jako brama do królestwa niezgłębionej grozy i niepojętego zwyrodnienia”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07174a",
+        "name": "Kryjówka bimbrownika",
+        "text": "<b>Wymuszony</b> – Po tym, jak zostanie odkryta Kryjówka bimbrownika: wylosuj 1 z odłożonych na bok zakrytych kluczy i umieść go bez podglądania na Kryjówce bimbrownika.\n[action] Jeśli kontrolujesz biały klucz: dobierz 3 karty. (Limit grupowy raz na grę).",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07174b",
+        "name": "Kryjówka bimbrownika",
+        "text": "<b>Wymuszony</b> – Po tym, jak zostanie odkryta Kryjówka bimbrownika: wylosuj 1 z odłożonych na bok zakrytych kluczy i umieść go bez podglądania na Kryjówce bimbrownika.\n[action] Jeśli kontrolujesz czarny klucz: zyskujesz 5 żetonów zasobów. (Limit grupowy raz na grę).",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07175a",
+        "name": "Pieczara Istot z Głębin",
+        "text": "<b>Wymuszony</b> – Po tym, jak ta lokalizacja zostanie odkryta: podnieś jej poziom zalania. Umieść na niej odłożony na bok fioletowy klucz.\n[fast] Jeśli znajdujący się w tej lokalizacji badacze kontrolują czerwony i niebieski klucz oraz wydadzą, jako grupa, 2 [per_investigator] żetonów wskazówek: przejmij kontrolę nad fioletowym kluczem i przeczytaj <b>Wspomnienie IX</b> z Księgi kampanii.",
+        "traits": "Jaskinia. Y’ha-nthlei.",
+        "back_name": "Niezbadane głębiny",
+        "back_flavor": "„Na dnie morza miały najróżniejsze miasta, a ta wysepka to się dopiero co wydźwignęła z dna”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07175b",
+        "name": "Pieczara Istot z Głębin",
+        "text": "<b>Wymuszony</b> – Po tym, jak ta lokalizacja zostanie odkryta: podnieś jej poziom zalania. Umieść na niej odłożony na bok fioletowy klucz.\n[fast] Jeśli znajdujący się w tej lokalizacji badacze kontrolują zielony i żółty klucz oraz wydadzą, jako grupa, 3 [per_investigator] żetonów wskazówek: przejmij kontrolę nad fioletowym kluczem i przeczytaj <b>Wspomnienie IX</b> z Księgi kampanii.",
+        "traits": "Jaskinia. Y’ha-nthlei.",
+        "back_name": "Niezbadane głębiny",
+        "back_flavor": "„Na dnie morza miały najróżniejsze miasta, a ta wysepka to się dopiero co wydźwignęła z dna”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07176a",
+        "name": "Cyklopowe ruiny",
+        "text": "<b>Wymuszony</b> – Po tym, jak ta lokalizacja zostanie odkryta: zostaje całkowicie zalana. Umieść na niej odłożony na bok biały klucz.\n[fast] Jeśli znajdujący się w tej lokalizacji badacze kontrolują czerwony i żółty klucz oraz wydadzą, jako grupa, 2 [per_investigator] żetonów wskazówek: przejmij kontrolę nad białym kluczem i przeczytaj <b>Wspomnienie X</b> z Księgi kampanii.",
+        "traits": "Jaskinia. Y’ha-nthlei.",
+        "back_name": "Niezbadane głębiny",
+        "back_flavor": "„Na dnie morza miały najróżniejsze miasta, a ta wysepka to się dopiero co wydźwignęła z dna”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07176b",
+        "name": "Cyklopowe ruiny",
+        "text": "<b>Wymuszony</b> – Po tym, jak ta lokalizacja zostanie odkryta: zostaje całkowicie zalana. Umieść na niej odłożony na bok biały klucz.\n[fast] Jeśli znajdujący się w tej lokalizacji badacze kontrolują niebieski i zielony klucz oraz wydadzą, jako grupa, 3 [per_investigator] żetonów wskazówek: przejmij kontrolę nad białym kluczem i przeczytaj <b>Wspomnienie X</b> z Księgi kampanii.",
+        "traits": "Jaskinia. Y’ha-nthlei.",
+        "back_name": "Niezbadane głębiny",
+        "back_flavor": "„Na dnie morza miały najróżniejsze miasta, a ta wysepka to się dopiero co wydźwignęła z dna”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07177a",
+        "name": "Świątynia Zjednoczenia",
+        "text": "<b>Wymuszony</b> – Po tym, jak ta lokalizacja zostanie odkryta: umieść na niej odłożony na bok czarny klucz.\n[fast] Jeśli znajdujący się w tej lokalizacji badacze kontrolują czerwony i zielony klucz oraz wydadzą, jako grupa, 2 [per_investigator] żetonów wskazówek: przejmij kontrolę nad czarnym kluczem i przeczytaj <b>Wspomnienie XI</b> z Księgi kampanii.",
+        "traits": "Jaskinia. Y’ha-nthlei.",
+        "back_name": "Niezbadane głębiny",
+        "back_flavor": "„Na dnie morza miały najróżniejsze miasta, a ta wysepka to się dopiero co wydźwignęła z dna”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07177b",
+        "name": "Świątynia Zjednoczenia",
+        "text": "<b>Wymuszony</b> – Po tym, jak ta lokalizacja zostanie odkryta: umieść na niej odłożony na bok czarny klucz.\n[fast] Jeśli znajdujący się w tej lokalizacji badacze kontrolują niebieski i żółty klucz oraz wydadzą, jako grupa, 3 [per_investigator] żetonów wskazówek: przejmij kontrolę nad czarnym kluczem i przeczytaj <b>Wspomnienie XI</b> z Księgi kampanii.",
+        "traits": "Jaskinia. Y’ha-nthlei.",
+        "back_name": "Niezbadane głębiny",
+        "back_flavor": "„Na dnie morza miały najróżniejsze miasta, a ta wysepka to się dopiero co wydźwignęła z dna”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07178",
+        "name": "Statek rybacki",
+        "text": "Pojazd.\nDopóki znajdujesz się w tym pojeździe, traktuj twoją lokalizację tak, jakby była niezalana.\n[action]: porusz Statek rybacki do połączonej lokalizacji z cechą [[Ocean]].",
+        "traits": "Pojazd."
+    },
+    {
+        "code": "07179",
+        "name": "Zniszczony przez fale posążek",
+        "text": "[reaction] Po tym, jak zmieni się poziom zalania twojej lokalizacji lub w twojej lokalizacji zostanie rozstawiony wróg z cechą [[Istota z Głębin]], wyczerp Zniszczony przez fale posążek: natychmiast wykonaj akcję tak, jakby była twoja tura (ta akcja nie wlicza się do liczby akcji, które możesz wykonać w każdej turze).",
+        "traits": "Przedmiot. Relikwia."
+    },
+    {
+        "code": "07180",
+        "name": "Opończa przebudzenia",
+        "text": "[fast] Jeśli twoja lokalizacja jest zalana, wyczerp Opończę przebudzenia: porusz się do połączonej lokalizacji, która również jest zalana.",
+        "traits": "Przedmiot. Relikwia. Ubranie."
+    },
+    {
+        "code": "07181",
+        "name": "Korona z Y’ha-nthlei",
+        "text": "Dostajesz +1 do wartości umiejętności podczas badania zalanej lokalizacji lub atakowania bądź wymykania się wrogowi w zalanej lokalizacji.",
+        "traits": "Przedmiot. Relikwia."
+    },
+    {
+        "code": "07182",
+        "name": "Drapieżnik z Głębin",
+        "text": "Łowca.\n<b>Wymuszony</b> – Po tym, jak Drapieżnik z Głębin wejdzie z tobą w zwarcie: porusz 1 z twoich żetonów wskazówek lub kluczy na Drapieżnika z Głębin.\n<b>Wymuszony</b> – Kiedy pokonasz Drapieżnika z Głębin lub mu się wymkniesz: przejmij kontrolę nad wszystkimi znajdującymi się na nim żetonami wskazówek i kluczami.",
+        "traits": "Humanoid. Potwór. Istota z Głębin."
+    },
+    {
+        "code": "07183",
+        "name": "Polująca Istota z Głębin",
+        "text": "Łowca.\nDopóki Polująca Istota z Głębin jest z tobą w zwarciu, nie możesz wchodzić do pojazdów ani zyskiwać żetonów zasobów.\n<b>Wymuszony</b> – Po tym, jak Polująca Istota z Głębin wejdzie z tobą w zwarcie: jeśli nie znajdujesz się w pojeździe, tracisz 2 żetony zasobów. Jeśli znajdujesz się w pojeździe, opuść twój pojazd.",
+        "traits": "Humanoid. Potwór. Istota z Głębin."
+    },
+    {
+        "code": "07184",
+        "flavor": "„Widziałeś to?”",
+        "name": "Kształty pośród wody",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (2). Jeśli test zakończy się porażką, otrzymujesz 2 punkty przerażenia. Ten test dostaje +1 do trudności, jeśli twoja lokalizacja jest zalana (zamiast tego +2 do trudności, jeśli jest całkowicie zalana).",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "07185",
+        "name": "Wodna zasadzka",
+        "text": "<b>Odkrycie</b> – Umieść Wodną zasadzkę w grze, obok talii tajemnic.\n<b>Wymuszony</b> – Kiedy odkryjesz żeton chaosu podczas atakowania wroga w zalanej lokalizacji: odkryj dodatkowy żeton chaosu. (Maksymalnie raz na test).\n<b>Wymuszony</b> – Koniec rundy: odrzuć 1 kopię Wodnej zasadzki z gry. (Maksymalnie raz na rundę).",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "07186",
+        "name": "Groza z Głębin",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (2). Jeśli test zakończy się porażką, otrzymujesz 2 obrażenia. Ten test dostaje +1 do trudności, jeśli twoja lokalizacja jest zalana (zamiast tego +2 do trudności, jeśli jest całkowicie zalana).",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "07187",
+        "name": "Pasażer na gapę",
+        "text": "<b>Odkrycie</b> – Jeśli żaden badacz nie znajduje się w pojeździe, Pasażer na gapę zyskuje słowo kluczowe Mroczna fala. W przeciwnym razie każdy badacz znajdujący się w pojeździe musi otrzymać 1 obrażenie i 1 punkt przerażenia albo opuścić dany pojazd. Każdy badacz, który opuścił pojazd, do końca rundy nie może wejść do danego pojazdu.",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "07188",
+        "name": "Wciągnięty pod powierzchnię",
+        "text": "<b>Odkrycie</b> – Umieść Wciągniętego pod powierzchnię w grze, w twoim obszarze zagrożenia. Jeśli znajdujesz się w pojeździe, opuść go.\nNie możesz wchodzić do pojazdów.\n[action]: wykonaj test [combat] (3) lub [agility] (3). Jeśli test zakończy się sukcesem, odrzuć Wciągniętego pod powierzchnię.",
+        "traits": "Zamiar. Koszmar."
+    }
+]

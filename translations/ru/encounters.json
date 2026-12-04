@@ -1,11 +1,15 @@
 [
     {
+        "code": "a_light_in_the_fog",
+        "name": "Свет в тумане"
+    },
+    {
         "code": "a_phantom_of_truth",
         "name": "Призрак Истины"
     },
     {
         "code": "a_thousand_shapes_of_horror",
-        "name": "A Thousand Shapes of Horror"
+        "name": "Тысяча кошмарных форм"
     },
     {
         "code": "abyssal_gifts",
@@ -17,7 +21,7 @@
     },
     {
         "code": "agents_of_atlach_nacha",
-        "name": "Agents of Atlach-Nacha"
+        "name": "Агенты Атлач-Начи"
     },
     {
         "code": "agents_of_azathoth",
@@ -29,7 +33,7 @@
     },
     {
         "code": "agents_of_dagon",
-        "name": "Agents of Dagon"
+        "name": "Агенты Дагона"
     },
     {
         "code": "agents_of_hastur",
@@ -37,15 +41,27 @@
     },
     {
         "code": "agents_of_hydra",
-        "name": "Agents of Hydra"
+        "name": "Агенты Гидры"
     },
     {
         "code": "agents_of_nyarlathotep",
-        "name": "Agents of Nyarlathotep"
+        "name": "Агенты Ньярлатхотепа"
     },
     {
         "code": "agents_of_shub",
         "name": "Агенты Шуб-Ниггурат"
+    },
+    {
+        "code": "agents_of_the_colour",
+        "name": "Агенты Цвета"
+    },
+    {
+        "code": "agents_of_the_outside",
+        "name": "Агенты Внешних"
+    },
+    {
+        "code": "agents_of_the_unknown",
+        "name": "Агенты неизведанного"
     },
     {
         "code": "agents_of_yig",
@@ -56,12 +72,16 @@
         "name": "Агенты Йог-Сотота"
     },
     {
+        "code": "agents_of_yuggoth",
+        "name": "Агенты Юггота"
+    },
+    {
         "code": "alien_interference",
-        "name": "Alien Interference"
+        "name": "Инопланетное вмешательство"
     },
     {
         "code": "all_or_nothing",
-        "name": "All or Nothing"
+        "name": "Всё или ничего"
     },
     {
         "code": "ancient_evils",
@@ -85,7 +105,7 @@
     },
     {
         "code": "bad_blood",
-        "name": "Bad Blood"
+        "name": "Кровная вражда"
     },
     {
         "code": "bad_luck",
@@ -104,12 +124,16 @@
         "name": "Перед Чёрным престолом"
     },
     {
+        "code": "beyond_the_beyond",
+        "name": "За пределами пределов"
+    },
+    {
         "code": "beyond_the_gates_of_sleep",
-        "name": "Beyond the Gates of Sleep"
+        "name": "За вратами сна"
     },
     {
         "code": "beyond_the_threshold",
-        "name": "Beyond the threshold"
+        "name": "За порогом"
     },
     {
         "code": "bishops_thralls",
@@ -120,24 +144,40 @@
         "name": "Восход чёрных звёзд"
     },
     {
+        "code": "blight",
+        "name": "Хворь"
+    },
+    {
         "code": "blob",
-        "name": "The Blob That Ate Everything"
+        "name": "Капля, поглотившая всё"
     },
     {
         "code": "blob_epic_multiplayer",
-        "name": "Epic Multiplayer"
+        "name": "Эпическая игра"
     },
     {
         "code": "blob_single_group",
-        "name": "Single Group"
+        "name": "Отдельная группа"
+    },
+    {
+        "code": "blob_that_ate_everything_else",
+        "name": "The Blob That Ate Everything Else"
     },
     {
         "code": "blood_on_the_altar",
         "name": "Кровь на алтаре"
     },
     {
+        "code": "bloodthirsty_spirits",
+        "name": "Кровожадные духи"
+    },
+    {
         "code": "brotherhood_of_the_beast",
         "name": "Братство Зверя"
+    },
+    {
+        "code": "by_the_book",
+        "name": "По букве закона"
     },
     {
         "code": "byakhee",
@@ -145,35 +185,63 @@
     },
     {
         "code": "children_of_paradise",
-        "name": "Children of Paradise"
+        "name": "Дети Рая"
     },
     {
         "code": "chilling_cold",
         "name": "Пронизывающий холод"
     },
     {
+        "code": "chilling_mists",
+        "name": "Пронизывающая мгла"
+    },
+    {
         "code": "city_of_sins",
         "name": "Город грехов"
     },
     {
+        "code": "city_of_the_damned",
+        "name": "Город проклятых"
+    },
+    {
+        "code": "city_of_the_elder_things",
+        "name": "Город Старцев"
+    },
+    {
+        "code": "cleanup_crew",
+        "name": "Команда зачистки"
+    },
+    {
+        "code": "congress_of_the_keys",
+        "name": "Конгресс ключей"
+    },
+    {
         "code": "corsairs",
-        "name": "Corsairs"
+        "name": "Корсары"
+    },
+    {
+        "code": "creatures_in_the_ice",
+        "name": "Твари во льду"
     },
     {
         "code": "creatures_of_the_deep",
-        "name": "Creatures of the Deep"
+        "name": "Создания из пучины"
     },
     {
         "code": "creatures_of_the_underworld",
-        "name": "Creatures of the Underworld"
+        "name": "Жители Подземного мира"
     },
     {
         "code": "creeping_cold",
-        "name": "Creeping Cold"
+        "name": "Ползучий холод"
+    },
+    {
+        "code": "crimson_conspiracy",
+        "name": "Багряный заговор"
     },
     {
         "code": "cult_of_pnakotus",
-        "name": "Cult of Pnakotus"
+        "name": "Культ Пнакота"
     },
     {
         "code": "cult_of_the_yellow_sign",
@@ -188,16 +256,48 @@
         "name": "Дайте занавес"
     },
     {
+        "code": "dancing_mad",
+        "name": "Безумные танцы"
+    },
+    {
         "code": "dark_rituals",
-        "name": "Dark Rituals"
+        "name": "Тёмные ритуалы"
     },
     {
         "code": "dark_side_of_the_moon",
-        "name": "Dark Side of the Moon"
+        "name": "Тёмная сторона Луны"
+    },
+    {
+        "code": "dark_veiling",
+        "name": "Тёмная вуаль"
+    },
+    {
+        "code": "day_of_rain",
+        "name": "День дождя"
+    },
+    {
+        "code": "day_of_rest",
+        "name": "День отдыха"
+    },
+    {
+        "code": "day_of_the_feast",
+        "name": "День пиршества"
+    },
+    {
+        "code": "dead_heat",
+        "name": "Смертельная жара"
+    },
+    {
+        "code": "deadly_weather",
+        "name": "Убийственная погода"
+    },
+    {
+        "code": "dealings_in_the_dark",
+        "name": "Сделки во мраке"
     },
     {
         "code": "death_of_stars",
-        "name": "Death of Stars"
+        "name": "Смерть звёзд"
     },
     {
         "code": "decay",
@@ -205,7 +305,7 @@
     },
     {
         "code": "decaying_reality",
-        "name": "Decaying Reality"
+        "name": "Разлагающаяся реальность"
     },
     {
         "code": "delusions",
@@ -213,15 +313,15 @@
     },
     {
         "code": "delusory_evils",
-        "name": "Delusory Evils"
+        "name": "Иллюзорное зло"
     },
     {
         "code": "descent_into_the_pitch",
-        "name": "Descent into the Pitch"
+        "name": "Опускаясь в смолу"
     },
     {
         "code": "devil_reef",
-        "name": "Devil Reef"
+        "name": "Риф Дьявола"
     },
     {
         "code": "dim_carcosa",
@@ -232,16 +332,20 @@
         "name": "Исчезновение в поместье Сумерек"
     },
     {
+        "code": "dogs_of_war",
+        "name": "Псы войны"
+    },
+    {
         "code": "doomed_expedition",
-        "name": "Doomed Expedition"
+        "name": "Обречённая экспедиция"
     },
     {
         "code": "dreamers_curse",
-        "name": "Dreamer's Curse"
+        "name": "Проклятие сновидца"
     },
     {
         "code": "dreamlands",
-        "name": "Dreamlands"
+        "name": "Мир грёз"
     },
     {
         "code": "dunwich",
@@ -252,12 +356,16 @@
         "name": "Отголоски прошлого"
     },
     {
+        "code": "elder_things",
+        "name": "Старцы"
+    },
+    {
         "code": "epic_multiplayer",
         "name": "Эпическая игра"
     },
     {
         "code": "erratic_fear",
-        "name": "Erratic Fear"
+        "name": "Неуправляемый страх"
     },
     {
         "code": "essex_county_express",
@@ -269,11 +377,15 @@
     },
     {
         "code": "excelsior_management",
-        "name": "Excelsior Management"
+        "name": "Сотрудники отеля"
     },
     {
         "code": "expedition",
         "name": "Экспедиция"
+    },
+    {
+        "code": "expedition_team",
+        "name": "Члены экспедиции"
     },
     {
         "code": "extracurricular_activity",
@@ -284,12 +396,24 @@
         "name": "Погибель Эцтли"
     },
     {
+        "code": "fatal_mirage",
+        "name": "Роковой мираж"
+    },
+    {
+        "code": "fate_of_the_vale",
+        "name": "Участь Хемлок-Вейл"
+    },
+    {
+        "code": "fire",
+        "name": "Пожар!"
+    },
+    {
         "code": "flood",
         "name": "Морской потоп"
     },
     {
         "code": "flooded_caverns",
-        "name": "Flooded Caverns"
+        "name": "Затопленные пещеры"
     },
     {
         "code": "flux",
@@ -297,11 +421,19 @@
     },
     {
         "code": "fog_over_innsmouth",
-        "name": "Fog over Innsmouth"
+        "name": "Туман над Инсмутом"
     },
     {
         "code": "for_the_greater_good",
         "name": "Ради высшего блага"
+    },
+    {
+        "code": "fortune_and_folly",
+        "name": "Фортуна и безрассудство"
+    },
+    {
+        "code": "fortunes_chosen",
+        "name": "Избранные Фортуной"
     },
     {
         "code": "ghouls",
@@ -309,7 +441,11 @@
     },
     {
         "code": "ghouls_of_umôrdhoth",
-        "name": "Ghouls of Umôrdhoth"
+        "name": "Упыри Умордхота"
+    },
+    {
+        "code": "globetrotting",
+        "name": "Вокруг света"
     },
     {
         "code": "guardians_of_time",
@@ -317,7 +453,7 @@
     },
     {
         "code": "hasturs_envoys",
-        "name": "Hastur's Envoys"
+        "name": "Посланники Хастура"
     },
     {
         "code": "hasturs_gift",
@@ -328,12 +464,44 @@
         "name": "Призраки"
     },
     {
+        "code": "hazards_of_antarctica",
+        "name": "Антарктические опасности"
+    },
+    {
         "code": "heart_of_the_elders",
         "name": "Сердце древних"
     },
     {
+        "code": "heirlooms",
+        "name": "Памятные безделушки"
+    },
+    {
+        "code": "hemlock_house",
+        "name": "Дом Хемлоков"
+    },
+    {
+        "code": "hexcraft",
+        "name": "Порча"
+    },
+    {
         "code": "hideous_abominations",
         "name": "Мерзкие чудовища"
+    },
+    {
+        "code": "horror_in_high_gear",
+        "name": "Кошмар на полном ходу"
+    },
+    {
+        "code": "horrors_in_the_rock",
+        "name": "Ужасы в камне"
+    },
+    {
+        "code": "ice_and_death",
+        "name": "Лёд и смерть"
+    },
+    {
+        "code": "impending_evils",
+        "name": "Неминуемое зло"
     },
     {
         "code": "in_the_clutches_of_chaos",
@@ -345,7 +513,7 @@
     },
     {
         "code": "in_too_deep",
-        "name": "In Too Deep"
+        "name": "В пучину"
     },
     {
         "code": "inexorable_fate",
@@ -356,40 +524,96 @@
         "name": "Обитатели Каркозы"
     },
     {
+        "code": "into_the_maelstrom",
+        "name": "Сквозь водоворот"
+    },
+    {
         "code": "knyan",
         "name": "К'ньян"
+    },
+    {
+        "code": "laid_to_rest",
+        "name": "Упокоение"
+    },
+    {
+        "code": "left_behind",
+        "name": "Оставленные"
     },
     {
         "code": "locked_doors",
         "name": "Запертые двери"
     },
     {
+        "code": "lost_in_the_night",
+        "name": "Пропавшие в ночи"
+    },
+    {
         "code": "lost_in_time_and_space",
         "name": "Потерянные во времени и пространстве"
     },
     {
+        "code": "machinations_through_time",
+        "name": "Махинации сквозь время"
+    },
+    {
+        "code": "machinations_through_time_epic_multiplayer",
+        "name": "Эпическая игра"
+    },
+    {
+        "code": "machinations_through_time_single_group",
+        "name": "Отдельная группа"
+    },
+    {
         "code": "maddening_delusions",
-        "name": "Maddening Delusions"
+        "name": "Невыносимые галлюцинации"
     },
     {
         "code": "malfunction",
-        "name": "Malfunction"
+        "name": "Поломка"
+    },
+    {
+        "code": "memorials_of_the_lost",
+        "name": "Память об ушедших"
     },
     {
         "code": "merging_realities",
-        "name": "Merging Realities"
+        "name": "Сливающиеся реальности"
+    },
+    {
+        "code": "miasma",
+        "name": "Скверна"
     },
     {
         "code": "migo_incursion",
-        "name": "Mi-Go Incursion"
+        "name": "Вторжение ми-го"
+    },
+    {
+        "code": "migo_incursion_2",
+        "name": "Mi-Go Incursion II"
     },
     {
         "code": "murder_at_the_excelsior_hotel",
-        "name": "Murder at the Excelsior Hotel"
+        "name": "Убийство в отеле «Эксельсиор»"
     },
     {
         "code": "music_of_the_damned",
         "name": "Музыка проклятых"
+    },
+    {
+        "code": "mutations",
+        "name": "Мутации"
+    },
+    {
+        "code": "myconids",
+        "name": "Микониды"
+    },
+    {
+        "code": "mysteries_abound",
+        "name": "Тайны в изобилии"
+    },
+    {
+        "code": "nameless_horrors",
+        "name": "Безымянные ужасы"
     },
     {
         "code": "naomis_crew",
@@ -397,11 +621,23 @@
     },
     {
         "code": "neurotic_fear",
-        "name": "Neurotic Fear"
+        "name": "Невротический страх"
     },
     {
         "code": "nightgaunts",
         "name": "Ночные призраки"
+    },
+    {
+        "code": "on_thin_ice",
+        "name": "По тонкому льду"
+    },
+    {
+        "code": "outsiders",
+        "name": "Внешние"
+    },
+    {
+        "code": "penguins",
+        "name": "Пингвины"
     },
     {
         "code": "pentagram",
@@ -412,12 +648,16 @@
         "name": "Столпы судьбы"
     },
     {
+        "code": "plan_in_shambles",
+        "name": "План рухнул"
+    },
+    {
         "code": "pnakotic_brotherhood",
         "name": "Пнакотикское братство"
     },
     {
         "code": "point_of_no_return",
-        "name": "Point of No Return"
+        "name": "Точка невозврата"
     },
     {
         "code": "poison",
@@ -440,140 +680,200 @@
         "name": "Царство смерти"
     },
     {
+        "code": "red_coterie",
+        "name": "Красная Клика"
+    },
+    {
+        "code": "red_tide_rising",
+        "name": "Алый прилив"
+    },
+    {
+        "code": "refractions",
+        "name": "Преломления"
+    },
+    {
+        "code": "relics_of_the_past",
+        "name": "Реликвии прошлого"
+    },
+    {
+        "code": "residents",
+        "name": "Жители"
+    },
+    {
         "code": "resurgent_evils",
-        "name": "Resurgent Evils"
+        "name": "Восставшее зло"
     },
     {
         "code": "return_cult",
-        "name": "Return Cult of Umôrdhoth"
+        "name": "Культ Умордхота. Возвращение"
     },
     {
         "code": "return_to_a_phantom_of_truth",
-        "name": "Return to A Phantom of Truth"
+        "name": "Призрак истины. Возвращение"
+    },
+    {
+        "code": "return_to_at_deaths_doorstep",
+        "name": "На пороге смерти. Возвращение"
+    },
+    {
+        "code": "return_to_before_the_black_throne",
+        "name": "Перед Чёрным престолом. Возвращение"
     },
     {
         "code": "return_to_black_stars_rise",
-        "name": "Return to Black Stars Rise"
+        "name": "Восход чёрных звёзд. Возвращение"
     },
     {
         "code": "return_to_blood_on_the_altar",
-        "name": "Return to Blood on the Altar"
+        "name": "Кровь на алтаре. Возвращение"
     },
     {
         "code": "return_to_curtain_call",
-        "name": "Return to Curtain Call"
+        "name": "Дайте занавес. Возвращение"
     },
     {
         "code": "return_to_dim_carcosa",
-        "name": "Return to Dim Carcosa"
+        "name": "Туманная Каркоза. Возвращение"
+    },
+    {
+        "code": "return_to_disappearance_at_the_twilight_estate",
+        "name": "Исчезновение в поместье Сумерек. Возвращение"
     },
     {
         "code": "return_to_echoes_of_the_past",
-        "name": "Return to Echoes of the Past"
+        "name": "Отголоски прошлого. Возвращение"
     },
     {
         "code": "return_to_extracurricular_activities",
-        "name": "Return to Extracurricular Activities"
+        "name": "Факультативные занятия. Возвращение"
+    },
+    {
+        "code": "return_to_for_the_greater_good",
+        "name": "Ради высшего блага. Возвращение"
     },
     {
         "code": "return_to_heart_of_the_elders",
-        "name": "Return to Heart of the Elders"
+        "name": "Сердце древних. Возвращение"
+    },
+    {
+        "code": "return_to_in_the_clutches_of_chaos",
+        "name": "В когтях Хаоса. Возвращение"
     },
     {
         "code": "return_to_knyan",
-        "name": "Return to K'n-yan"
+        "name": "К'ньян. Возвращение"
     },
     {
         "code": "return_to_lost_in_time_and_space",
-        "name": "Return to Lost in Time and Space"
+        "name": "Потерянные во времени и пространстве. Возвращение"
     },
     {
         "code": "return_to_pillars_of_judgment",
-        "name": "Return to Pillars of Judgment"
+        "name": "Столпы судьбы. Возвращение"
     },
     {
         "code": "return_to_shattered_aeons",
-        "name": "Return to Shattered Aeons"
+        "name": "Расколотая вечность. Возвращение"
     },
     {
         "code": "return_to_the_boundary_beyond",
-        "name": "Return to the Boundary Beyond"
+        "name": "Потусторонний предел. Возвращение"
     },
     {
         "code": "return_to_the_city_of_archives",
-        "name": "Return to the City of Archives"
+        "name": "Город архивов. Возвращение"
     },
     {
         "code": "return_to_the_depths_of_yoth",
-        "name": "Return to the Depths of Yoth"
+        "name": "Глубины Йота. Возвращение"
     },
     {
         "code": "return_to_the_devourer_below",
-        "name": "Return to the Devourer Below"
+        "name": "Пожиратель из глубин. Возвращение"
     },
     {
         "code": "return_to_the_doom_of_eztli",
-        "name": "Return to the Doom of Eztli"
+        "name": "Погибель Эцтли. Возвращение"
     },
     {
         "code": "return_to_the_essex_county_express",
-        "name": "Return to The Essex County Express"
+        "name": "Экспресс округа Эссекс. Возвращение"
     },
     {
         "code": "return_to_the_gathering",
-        "name": "Return to the Gathering"
+        "name": "Встреча. Возвращение"
     },
     {
         "code": "return_to_the_house_always_wins",
-        "name": "Return to The House Always Wins"
+        "name": "Казино всегда в выигрыше. Возвращение"
     },
     {
         "code": "return_to_the_last_king",
-        "name": "Return to The Last King"
+        "name": "Последний король. Возвращение"
     },
     {
         "code": "return_to_the_midnight_masks",
-        "name": "Return to the Midnight Masks"
+        "name": "Полуночные маски. Возвращение"
     },
     {
         "code": "return_to_the_miskatonic_museum",
-        "name": "Return to The Miskatonic Museum"
+        "name": "Мискатоникский музей. Возвращение"
     },
     {
         "code": "return_to_the_pallid_mask",
-        "name": "Return to The Pallid Mask"
+        "name": "Бледная маска. Возвращение"
     },
     {
         "code": "return_to_the_rainforest",
-        "name": "Return to the Rainforest"
+        "name": "Тропический лес. Возвращение"
+    },
+    {
+        "code": "return_to_the_secret_name",
+        "name": "Тайное имя. Возвращение"
     },
     {
         "code": "return_to_the_unspeakable_oath",
-        "name": "Return to The Unspeakable Oath"
+        "name": "Невыразимая клятва. Возвращение"
     },
     {
         "code": "return_to_the_untamed_wilds",
-        "name": "Return to the Untamed Wilds"
+        "name": "Дремучие джунгли. Возвращение"
+    },
+    {
+        "code": "return_to_the_wages_of_sin",
+        "name": "Расплата за грехи. Возвращение"
+    },
+    {
+        "code": "return_to_the_witching_hour",
+        "name": "Час ведьмовства. Возвращение"
     },
     {
         "code": "return_to_threads_of_fate",
-        "name": "Return to Threads of Fate"
+        "name": "Нити судьбы. Возвращение"
     },
     {
         "code": "return_to_turn_back_time",
-        "name": "Return to Turn Back Time"
+        "name": "Обратить время вспять. Возвращение"
     },
     {
         "code": "return_to_undimensioned_and_unseen",
-        "name": "Return to Undimensioned and Unseen"
+        "name": "Неизмеримые и невидимые. Возвращение"
+    },
+    {
+        "code": "return_to_union_and_disillusion",
+        "name": "Единство и разочарование. Возвращение"
     },
     {
         "code": "return_to_where_doom_awaits",
-        "name": "Return to Where Doom Awaits"
+        "name": "Там, где ждёт погибель. Возвращение"
+    },
+    {
+        "code": "riddles_and_rain",
+        "name": "Загадки и дождь"
     },
     {
         "code": "rising_tide",
-        "name": "Rising Tide"
+        "name": "Прилив"
     },
     {
         "code": "rougarou",
@@ -588,16 +888,40 @@
         "name": "Пески Египта"
     },
     {
+        "code": "sanguine_shadows",
+        "name": "Кровавые тени"
+    },
+    {
+        "code": "scarlet_sorcery",
+        "name": "Алая ворожба"
+    },
+    {
         "code": "secret_doors",
-        "name": "Secret Doors"
+        "name": "Тайные двери"
+    },
+    {
+        "code": "secret_war",
+        "name": "Тайная война"
     },
     {
         "code": "secrets_of_the_universe",
         "name": "Тайны Вселенной"
     },
     {
+        "code": "seeping_nightmares",
+        "name": "Сочащиеся кошмары"
+    },
+    {
         "code": "serpents",
         "name": "Змеи"
+    },
+    {
+        "code": "shades_of_suffering",
+        "name": "Оттенки страдания"
+    },
+    {
+        "code": "shadow_of_a_doubt",
+        "name": "Тень сомнения"
     },
     {
         "code": "shattered_aeons",
@@ -605,7 +929,15 @@
     },
     {
         "code": "shattered_memories",
-        "name": "Shattered Memories"
+        "name": "Расколотые воспоминания"
+    },
+    {
+        "code": "shoggoths",
+        "name": "Шогготы"
+    },
+    {
+        "code": "silence_and_mystery",
+        "name": "Безмолвие и тайны"
     },
     {
         "code": "silver_twilight_lodge",
@@ -617,11 +949,15 @@
     },
     {
         "code": "sins_of_the_past",
-        "name": "Sins of the Past"
+        "name": "Грехи прошлого"
     },
     {
         "code": "sorcery",
         "name": "Чародейство"
+    },
+    {
+        "code": "spatial_anomaly",
+        "name": "Пространственная аномалия"
     },
     {
         "code": "spectral_predators",
@@ -629,7 +965,19 @@
     },
     {
         "code": "spiders",
-        "name": "Spiders"
+        "name": "Пауки"
+    },
+    {
+        "code": "spreading_corruption",
+        "name": "Растекающаяся порча"
+    },
+    {
+        "code": "stirring_in_the_deep",
+        "name": "Смятение в глубинах"
+    },
+    {
+        "code": "strange_happenings",
+        "name": "Странные происшествия"
     },
     {
         "code": "stranger",
@@ -641,15 +989,19 @@
     },
     {
         "code": "swarm_of_assimilation",
-        "name": "Swarm of Assimilation"
+        "name": "Поглощающий рой"
     },
     {
         "code": "syzygy",
-        "name": "Syzygy"
+        "name": "Сизигия"
+    },
+    {
+        "code": "tekelili",
+        "name": "Текели-ли"
     },
     {
         "code": "temporal_hunters",
-        "name": "Temporal Hunters"
+        "name": "Вневременные охотники"
     },
     {
         "code": "tentacles",
@@ -657,7 +1009,7 @@
     },
     {
         "code": "terror_of_the_vale",
-        "name": "Terror of the Vale"
+        "name": "Ужасы долины"
     },
     {
         "code": "the_beyond",
@@ -672,20 +1024,48 @@
         "name": "Город архивов"
     },
     {
+        "code": "the_crash",
+        "name": "Крушение"
+    },
+    {
         "code": "the_depths_of_yoth",
         "name": "Глубины Йота"
     },
     {
         "code": "the_devourers_cult",
-        "name": "The Devourers Cult"
+        "name": "Культ Пожирателя"
     },
     {
         "code": "the_eternal_slumber",
         "name": "Беспробудный сон"
     },
     {
+        "code": "the_final_day",
+        "name": "Последний день"
+    },
+    {
+        "code": "the_first_day",
+        "name": "Первый день"
+    },
+    {
+        "code": "the_forest",
+        "name": "Чаща"
+    },
+    {
+        "code": "the_great_seal",
+        "name": "Великая печать"
+    },
+    {
+        "code": "the_heart_of_madness",
+        "name": "Сердце безумия"
+    },
+    {
         "code": "the_house_always_wins",
         "name": "Казино всегда в выигрыше"
+    },
+    {
+        "code": "the_lair_of_dagon",
+        "name": "Обитель Дагона"
     },
     {
         "code": "the_last_king",
@@ -693,7 +1073,19 @@
     },
     {
         "code": "the_locals",
-        "name": "The Locals"
+        "name": "Местные"
+    },
+    {
+        "code": "the_longest_night",
+        "name": "Самая долгая ночь"
+    },
+    {
+        "code": "the_lost_sister",
+        "name": "Пропавшая сестра"
+    },
+    {
+        "code": "the_midwinter_gala",
+        "name": "Йольский бал"
     },
     {
         "code": "the_miskatonic_museum",
@@ -709,23 +1101,43 @@
     },
     {
         "code": "the_pit_of_despair",
-        "name": "The Pit of Despair"
+        "name": "Яма отчаяния"
     },
     {
         "code": "the_search_for_kadath",
-        "name": "The Search for Kadath"
+        "name": "В поисках Кадата"
+    },
+    {
+        "code": "the_second_day",
+        "name": "Второй день"
     },
     {
         "code": "the_secret_name",
         "name": "Тайное имя"
     },
     {
+        "code": "the_silent_heath",
+        "name": "Тихая пустошь"
+    },
+    {
+        "code": "the_thing_in_the_depths",
+        "name": "Тварь в глубине"
+    },
+    {
+        "code": "the_twisted_hollow",
+        "name": "Чудовищная лощина"
+    },
+    {
         "code": "the_unspeakable_oath",
         "name": "Невыразимая клятва"
     },
     {
+        "code": "the_vale",
+        "name": "Хемлок-Вейл"
+    },
+    {
         "code": "the_vanishing_of_elina_harper",
-        "name": "The Vanishing of Elina Harper"
+        "name": "Исчезновение Элины Харпер"
     },
     {
         "code": "the_wages_of_sin",
@@ -744,8 +1156,16 @@
         "name": "Нити Судьбы"
     },
     {
+        "code": "to_the_forbidden_peaks",
+        "name": "К запретным вершинам"
+    },
+    {
         "code": "torch",
         "name": "Встреча"
+    },
+    {
+        "code": "transfiguration",
+        "name": "Преображение"
     },
     {
         "code": "trapped_spirits",
@@ -772,6 +1192,14 @@
         "name": "Неизвестно"
     },
     {
+        "code": "unspeakable_fate",
+        "name": "Невыразимый рок"
+    },
+    {
+        "code": "unstable_realm",
+        "name": "Изменчивое царство"
+    },
+    {
         "code": "venice",
         "name": "Карнавал ужасов"
     },
@@ -781,11 +1209,11 @@
     },
     {
         "code": "venomous_hate",
-        "name": "Venomous Hate"
+        "name": "Отравляющая ненависть"
     },
     {
         "code": "vile_experiments",
-        "name": "Vile Experiments"
+        "name": "Жестокие эксперименты"
     },
     {
         "code": "vortex",
@@ -793,15 +1221,15 @@
     },
     {
         "code": "waking_nightmare",
-        "name": "Waking Nightmare"
+        "name": "Кошмар наяву"
     },
     {
         "code": "war_of_the_outer_gods",
-        "name": "War of the Outer Gods"
+        "name": "Война Внешних богов"
     },
     {
         "code": "weaver_of_the_cosmos",
-        "name": "Weaver of the Cosmos"
+        "name": "Плетущая космос"
     },
     {
         "code": "where_doom_awaits",
@@ -809,7 +1237,7 @@
     },
     {
         "code": "where_the_gods_dwell",
-        "name": "Where the Gods Dwell"
+        "name": "Где обитают боги"
     },
     {
         "code": "whippoorwills",
@@ -817,7 +1245,7 @@
     },
     {
         "code": "whispers_of_hypnos",
-        "name": "Whispers of Hypnos"
+        "name": "Шёпот Гипноса"
     },
     {
         "code": "wilds",
@@ -828,11 +1256,231 @@
         "name": "Ведьмовство"
     },
     {
+        "code": "without_a_trace",
+        "name": "Без следа"
+    },
+    {
+        "code": "written_in_rock",
+        "name": "Высечено в камне"
+    },
+    {
         "code": "yog_sothoths_emissaries",
-        "name": "Yog-Sothoth's Emissaries"
+        "name": "Эмиссары Йог-Сотота"
     },
     {
         "code": "zoogs",
-        "name": "Zoogs"
+        "name": "Зуги"
+    },
+    {
+        "code": "alien_machinery",
+        "name": "Инопланетные машины"
+    },
+    {
+        "code": "the_apiary",
+        "name": "Пасека"
+    },
+    {
+        "code": "cosmic_legacy",
+        "name": "Наследие космоса"
+    },
+    {
+        "code": "court_of_the_ancients",
+        "name": "Зал Древних"
+    },
+    {
+        "code": "deep_ones",
+        "name": "Глубоководные"
+    },
+    {
+        "code": "domination",
+        "name": "Владычество"
+    },
+    {
+        "code": "the_doom_of_arkham_part_1",
+        "name": "Рок, покаравший Аркхэм. Часть I"
+    },
+    {
+        "code": "the_doom_of_arkham_part_2",
+        "name": "Рок, покаравший Аркхэм. Часть II"
+    },
+    {
+        "code": "dreams",
+        "name": "Сновидения"
+    },
+    {
+        "code": "the_drowned_quarter",
+        "name": "Затонувший квартал"
+    },
+    {
+        "code": "elder_mist",
+        "name": "Древний туман"
+    },
+    {
+        "code": "tdc_expedition",
+        "name": "Экспедиция"
+    },
+    {
+        "code": "tdc_flood",
+        "name": "Наводнение"
+    },
+    {
+        "code": "the_grand_vault",
+        "name": "Великое хранилище"
+    },
+    {
+        "code": "the_inescapable",
+        "name": "Неотвратимый"
+    },
+    {
+        "code": "obsidian_canyons",
+        "name": "Обсидиановые каньоны"
+    },
+    {
+        "code": "one_last_job",
+        "name": "Последнее дело"
+    },
+    {
+        "code": "pilgrims",
+        "name": "Пилигримы"
+    },
+    {
+        "code": "rlyeh",
+        "name": "Р’льех"
+    },
+    {
+        "code": "sepulchre_of_the_sleeper",
+        "name": "Гробница Спящего"
+    },
+    {
+        "code": "star_spawn",
+        "name": "Звёздные отродья"
+    },
+    {
+        "code": "stowaways",
+        "name": "Пиявки"
+    },
+    {
+        "code": "tasks",
+        "name": "Задачи"
+    },
+    {
+        "code": "undersea_creatures",
+        "name": "Подводные существа"
+    },
+    {
+        "code": "the_western_wall",
+        "name": "Западная стена"
+    },
+    {
+        "code": "film_fatale",
+        "name": "Роковые съёмки"
+    },
+    {
+        "code": "forgotten_island",
+        "name": "Забытый остров"
+    },
+    {
+        "code": "abominable_contessa",
+        "name": "Кошмарная графиня"
+    },
+    {
+        "code": "cosmic_journey",
+        "name": "Космическое путешествие"
+    },
+    {
+        "code": "arcane_lock",
+        "name": "Колдовская ловушка"
+    },
+    {
+        "code": "arkham_ch2",
+        "name": "Аркхэм"
+    },
+    {
+        "code": "arkham_sewers",
+        "name": "Канализация"
+    },
+    {
+        "code": "ashen_pilgrims",
+        "name": "Пилигримы пепла"
+    },
+    {
+        "code": "bad_weather",
+        "name": "Плохая погода"
+    },
+    {
+        "code": "bystanders",
+        "name": "Прохожие"
+    },
+    {
+        "code": "cosmic_evils",
+        "name": "Космическое зло"
+    },
+    {
+        "code": "cultists_ch2",
+        "name": "Культисты"
+    },
+    {
+        "code": "dead_ends",
+        "name": "Тупики"
+    },
+    {
+        "code": "eldritch_lore",
+        "name": "Древние знания"
+    },
+    {
+        "code": "fire_ch2",
+        "name": "Пожар!"
+    },
+    {
+        "code": "flying_terrors",
+        "name": "Летающие ужасы"
+    },
+    {
+        "code": "gangs_of_arkham",
+        "name": "Банды Аркхэма"
+    },
+    {
+        "code": "hallucinations",
+        "name": "Галлюцинации"
+    },
+    {
+        "code": "mad_science",
+        "name": "Безумная наука"
+    },
+    {
+        "code": "miskatonic_university",
+        "name": "Мискатоникский университет"
+    },
+    {
+        "code": "people_of_arkham",
+        "name": "Жители Аркхэма"
+    },
+    {
+        "code": "queen_of_ash",
+        "name": "Царица пепла"
+    },
+    {
+        "code": "reeking_decay",
+        "name": "Зловонное разложение"
+    },
+    {
+        "code": "smoke_and_mirrors",
+        "name": "Дым и зеркала"
+    },
+    {
+        "code": "spreading_flames",
+        "name": "Пламя разгорается"
+    },
+    {
+        "code": "torment",
+        "name": "Пытка"
+    },
+    {
+        "code": "whippoorwills_ch2",
+        "name": "Козодои"
+    },
+    {
+        "code": "enthralling_encore",
+        "name": "Увлекательный бис"
     }
 ]

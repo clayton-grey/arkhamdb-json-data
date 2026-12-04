@@ -1,0 +1,24 @@
+[
+    {
+        "code": "90078",
+        "flavor": "„No nie, tylko nie <i>znowu</i>!”",
+        "name": "Rex Murphy",
+        "subname": "Reporter",
+        "text": "[reaction] Kiedy miałbyś umieścić 1 z twoich wskazówek na twojej lokalizacji albo dodać 2 żetony [curse] do worka chaosu: zamiast tego zrób to drugie. (Może to nadal spełnić koszt zdolności).\nEfekt [elder_sign]: +2 za każdy żeton [curse] odkryty podczas tego testu. Dobierz 1 kartę za każdy żeton [curse] odkryty podczas tego testu.",
+        "traits": "Reporter. Przeklęty.",
+        "back_flavor": "Kiedy przydarza się jakieś nieszczęście, Rex Murphy jest zwykle w pobliżu i odczuwa jego skutki. Nawet najbardziej zatwardziały sceptyk po spędzeniu jednego dnia z Rexem jest gotów przysiąc, że nad facetem wisi jakieś fatum. Za każdym razem, kiedy trafia na ślad ciekawej historii, zawsze coś pójdzie nie tak. Na przykład ta sprawa w Innsmouth, kiedy wiatr porwał mu fotografie do morza. Parszywy los niejednokrotnie sprawiał, że stawał się celem jakichś potwornych bestii albo okultystycznych spisków. Żeby jakoś przeżyć, Rex rozwinął w sobie przenikliwy umysł i zawsze próbuje wyprzedzać o krok każdą katastrofę.",
+        "back_text": "<b>Rozmiar talii</b>: 30.\n<b>Opcje tworzenia talii</b>: karty Poszukiwacza ([seeker]) o poziomie 0–3, karty z cechą [[Przeklęty]] i [[Gambit]] o poziomie 0–4, karty neutralne o poziomie 0–5, do 5 innych kart Łotra ([rogue]) o poziomie 0.\n<b>Wymogi tworzenia talii</b> (nie wliczane do wielkości talii): Poszukiwanie prawdy, Klątwa Rexa, 1 losowe podstawowe osłabienie.\n<b>Ograniczenia w tworzeniu talii</b>: bez kart z cechą [[Los]] lub [[Błogosławiony]] (chyba że mają również cechę [[Przeklęty]])."
+    },
+    {
+        "code": "90079",
+        "name": "Poszukiwanie prawdy",
+        "text": "Tylko talia Rexa Murphy’ego. Zaawansowana.\nZa każdą wskazówkę na Rexie Murphym (maksymalnie 5) możesz albo:\n- Dobrać 1 kartę.\n- Umieścić tę wskazówkę na twojej lokalizacji i cofnąć dowolną kartę z twojego stosu kart odrzuconych na twoją rękę.",
+        "traits": "Informacja."
+    },
+    {
+        "code": "90080",
+        "name": "Klątwa Rexa",
+        "text": "Zaawansowana.\n<b>Odkrycie</b> – Umieść Klątwę Rexa w grze, w twoim obszarze zagrożenia.\n<b>Wymuszony</b> – Kiedy twój test umiejętności miałby zakończyć się sukcesem: odkryj dodatkowy żeton chaosu. Jeśli ten efekt sprawi, że twój test zakończy się porażką, wtasuj Klątwę Rexa do twojej talii. (Limit raz na test).",
+        "traits": "Klątwa."
+    }
+]

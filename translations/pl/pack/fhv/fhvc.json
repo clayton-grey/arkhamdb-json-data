@@ -1,0 +1,2221 @@
+[
+    {
+        "code": "10501",
+        "name": "Wyryte w skale",
+        "text": "Łatwy / Standardowy – Akt 1\n[skull]: –X. X to numer kolumny twojej lokalizacji.\n[cultist]: –1. Umieść na tej karcie 1 żeton zasobu jako kawałek złomu.\n[tablet]: –2. Jeśli test zakończył się porażką, usuń 1 kawałek złomu z tej karty.\n[elder_thing]: –3. Jeśli test zakończył się porażką, otrzymujesz 1 obrażenie.",
+        "back_text": "Łatwy / Standardowy – Akt 2\n[skull]: –X. X to numer kolumny twojej lokalizacji.\n[cultist]: –2. Umieść na tej karcie 1 żeton zasobu jako zwrotnicę.\n[tablet]: –3. Jeśli test zakończył się porażką, porusz raz Wózek górniczy.\n[elder_thing]: –4. Jeśli test zakończył się porażką, usuń 1 zwrotnicę z tej karty."
+    },
+    {
+        "code": "10502",
+        "name": "Wyryte w skale",
+        "text": "Trudny / Ekspercki – Akt 1\n[skull]: –X. X to dwukrotność numeru kolumny twojej lokalizacji.\n[cultist]: –3. Jeśli test zakończył się sukcesem, umieść na tej karcie 1 żeton zasobu jako kawałek złomu.\n[tablet]: –4. Usuń 1 kawałek złomu z tej karty.\n[elder_thing]: –5. Otrzymujesz 1 obrażenie.",
+        "back_text": "Trudny / Ekspercki – Akt 2\n[skull]: –X. X to dwukrotność numeru kolumny twojej lokalizacji.\n[cultist]: –3. Jeśli test zakończył się sukcesem, umieść na tej karcie 1 żeton zasobu jako zwrotnicę.\n[tablet]: –4. Porusz raz Wózek górniczy.\n[elder_thing]: –5. Usuń 1 zwrotnicę z tej karty."
+    },
+    {
+        "code": "10503",
+        "flavor": "Stara kopalnia jest pełna popsutych maszyn i szyn dla wózków górniczych. Jakie sekrety zostały wyryte w jej skałach?",
+        "name": "Podziemne badania",
+        "text": "<b>Wymuszony</b> – Kiedy ta tajemnica postępuje: porusz wszystkie znajdujące się na niej żetony zagłady na następną tajemnicę.\n[action] Dobierz kartę z wierzchu talii spotkań: porusz 1 żeton zasobu z twojej lokalizacji na kartę pomocy scenariusza, jako kawałek złomu. Jeśli właśnie dobrana karta spotkania to podstęp z cechą [[Moc]], zyskujesz 5 żetonów zasobów.",
+        "back_name": "Zawalisko",
+        "back_flavor": "Drewniana belka nagle pęka z hukiem i uderza was w głowy, prawie zwalając z nóg. Jaskinią wstrząsają kolejne uderzenia, dobiegające z głębi kopalni.",
+        "back_text": "Zadaj 2 obrażenia każdemu badaczowi i 1 bezpośrednie obrażenie każdemu atutowi z cechą [[Sprzymierzeniec]], który kontrolują.\nOdkryj lokalizację Stacja kontroli i porusz na nią każdego ocalałego badacza.\nKażdy badacz traci wszystkie swoje żetony wskazówek.\nSpowoduj postęp aktu."
+    },
+    {
+        "code": "10504",
+        "flavor": "Teraz już wiecie, dlaczego Kopalnia Północna została zamknięta. Po jej tunelach krążą wijące się koszmary i oszalali górnicy, polujący na następny posiłek.",
+        "name": "Niebezpieczna jazda",
+        "text": "Lokalizacje, w których znajdują się atuty fabularne, nie mogą być przesuwane ani zamieniane miejscami.\nKażdy wróg zyskuje słowo kluczowe Łowca i rozpatruje swoje słowo kluczowe Łowca dodatkowy raz podczas fazy wrogów.\nKiedy wróg porusza się, każda sąsiadująca lokalizacja jest uważana za połączoną lokalizację.",
+        "back_name": "Kompletne zawalenie się",
+        "back_flavor": "Tunel zapada się tuż za wami, odsłaniając jaskinię wypełnioną świecącymi fioletowymi kryształami. Wózek rozbija się o głaz i lecicie wprost w ciemność. Gdy tunelem wstrząsają kolejne uderzenia, staracie się wyprzedzić zawalające się skały, przerażeni tym, co może się stać, jeśli zostaniecie tu uwięzieni. Kiedy mijacie gnijące zwłoki o przerażonych twarzach, obezwładniający odór odbiera wam dech. Zaczynacie się zataczać i upadacie na twardą, kamienną posadzkę.\nBudzicie się wiele godzin później z potężnym bólem głowy i wędrujecie przed siebie w oszołomieniu, które znika dopiero, gdy czujecie zapach świeżego powietrza u wyjścia z kopalni.",
+        "back_text": "Każdy badacz, który przetrwał, zostaje pokonany i otrzymuje 1 punkt traumy fizycznej lub 1 punkt traumy psychicznej."
+    },
+    {
+        "code": "10505",
+        "flavor": "Zdajecie sobie sprawę, że wszechobecny szum w powietrzu pochodzi z wibrujących kryształowych formacji. Macie wrażenie, że coś jest nie tak, ale nie wiecie do końca co...",
+        "name": "Zejście do kopalni",
+        "text": "<b>Cel</b> – Jeśli na końcu rundy każdy ocalały badacz znajduje się w Stacji kontroli, talia postępuje. <i>(Wskazówka: Dotrzyjcie do Stacji kontroli, zanim nastąpi postęp tajemnicy!)</i>",
+        "back_name": "Nie ma odwrotu",
+        "back_flavor": "Kawałek skały spada z sufitu, niemal was uderzając. Kolejne kamienie obluzowują się i odpadają, zmuszając was do wejścia w głąb kopalni.",
+        "back_text": "Usuń z gry każdą lokalizację z cechą [[Jaskinia]] <i>(odrzuć z tych lokalizacji wszystkich wrogów, żetony i dołączone karty)</i>. Jeśli River Hawthorne znajduje się w grze, ale nie jest pod kontrolą żadnego badacza, usuń ją z gry.\nKażdy badacz traci wszystkie swoje żetony wskazówek oprócz 2.\nJeśli trwa Tajemnica 1a, spowoduj postęp talii tajemnic bezpośrednio do Tajemnicy 2a <i>(nie rozpatruj Tajemnicy 1b)</i>.\nZebrane zapasy pomogą wam zmierzyć się z tym, co was czeka. Odwróć kartę pomocy scenariusza na drugą stronę, poruszając na nią wszystkie kawałki złomu, jako zwrotnice.\nPrzeczytaj <b>Antrakt scenariusza: Zawalisko</b> <i>(strona 10)</i>."
+    },
+    {
+        "code": "10506",
+        "flavor": "Jedyna droga wyjścia z Kopalni Północnej prowadzi przez labirynt tuneli.",
+        "name": "Podziemny labirynt",
+        "text": "[fast] Podczas twojej tury wydajcie, jako grupa, 1 [per_investigator] żetonów wskazówek: przesuń dowolną lokalizację na sąsiadujące puste miejsce albo zamień miejscami 2 sąsiadujące lokalizacje.\n[action] Wydaj 1 [per_investigator] żetonów zasobów: przesuń dowolną odkrytą lokalizację na sąsiadujące puste miejsce. (Limit grupowy raz na rundę).\n[action] Jeśli w twojej lokalizacji znajduje się atut fabularny Pryzmatyczny odłamek: przejmij nad nim kontrolę.\n<b>Cel</b> – Dostańcie się do Wyjścia z kopalni! Kiedy Wózek górniczy wejdzie na Wyjście z kopalni, talia natychmiast postępuje.",
+        "back_name": "Nareszcie bezpieczni",
+        "back_flavor": "Gdy zaciągacie hamulce, spod kół zaczynają lecieć iskry i wózek zwalnia, aż w końcu się zatrzymuje.",
+        "back_text": "Sprawdź poniższe stwierdzenia:\n- Jeśli dowolny badacz kontroluje Simeona Atwooda, <b>(→Z1)</b>.\n- Jeśli dowolny badacz kontroluje Leah Atwood, <b>(→Z2)</b>.\n- Jeśli Simeon Atwood jest odłożony na bok lub nadal znajduje się w grze i nie jest pod kontrolą żadnego badacza, <b>(→Z3)</b>.\n- Jeśli Leah Atwood jest odłożona na bok lub nadal znajduje się w grze i nie jest pod kontrolą żadnego badacza, <b>(→Z4)</b>.\n- Jeśli żadne z powyższych nie jest prawdą, <b>(→Z5)</b>."
+    },
+    {
+        "code": "10507",
+        "name": "Wózek górniczy",
+        "subname": "Solidny, ale popsuty",
+        "text": "<b>Wymuszony</b> – Koniec fazy wrogów: porusz raz Wózek górniczy. Jeśli poruszy się poza linię kolejową, każdy badacz zostaje pokonany i otrzymuje 1 punkt traumy fizycznej.\n[reaction] Kiedy Wózek górniczy się porusza, wydaj 1 zwrotnicę: anuluj dany ruch albo porusz go dodatkowy raz. (Limit grupowy dwa razy na fazę).",
+        "traits": "Pojazd. Wózek."
+    },
+    {
+        "code": "10508",
+        "flavor": "Na tyłach stacji leżą skrzynki wypełnione starym dynamitem i zapasem prochu strzelniczego.",
+        "name": "Stacja kontroli",
+        "text": "[fast] Podczas twojej tury: zamień miejscami 2 sąsiadujące lokalizacje z cechą [[Kolejka]]. (Limit grupowy raz na grę).",
+        "traits": "Kolejka. Stacja.",
+        "back_flavor": "W głębi szopy pali się latarnia. Kto był tutaj przed wami?",
+        "back_text": "Jako dodatkowy koszt wejścia do Stacji kontroli badacze znajdujący się w sąsiadującej lokalizacji muszą wydać, jako grupa, 2 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "10509",
+        "flavor": "Pobliskie ściany i belki są pokryte śladami drapania. Drżysz na samą myśl o rozszalałych stworzeniach, które uciekły z kopalni, aby polować na następny posiłek.",
+        "name": "Wyjście z kopalni",
+        "text": "Nie można przesunąć ani zamienić miejscami Wyjścia z kopalni.",
+        "traits": "Kolejka.",
+        "back_flavor": "Blask światła lamp i zapach świeżego powietrza musi oznaczać, że istnieje inne wyjście.",
+        "back_text": "Nie można przesunąć ani zamienić miejscami Wyjścia z kopalni."
+    },
+    {
+        "code": "10510a",
+        "flavor": "Kryształy emanują dziwnym światłem.",
+        "name": "Skręt w lewo",
+        "text": "[action][action]: Zamień miejscami 2 sąsiadujące lokalizacje z cechą [[Kolejka]]. (Limit grupowy raz na grę).",
+        "traits": "Kolejka.",
+        "back_name": "Tunel z szynami",
+        "back_flavor": "Te tory nie wyglądają bezpiecznie."
+    },
+    {
+        "code": "10510b",
+        "flavor": "Kryształy emanują dziwnym światłem.",
+        "name": "Skręt w lewo",
+        "text": "[action] Wydaj 2 żetony zasobów: przesuń dowolną lokalizację na sąsiadujące puste miejsce. (Limit grupowy raz na grę).",
+        "traits": "Kolejka.",
+        "back_name": "Tunel z szynami",
+        "back_flavor": "Te tory nie wyglądają bezpiecznie."
+    },
+    {
+        "code": "10511a",
+        "flavor": "Kryształy emanują dziwnym światłem.",
+        "name": "Skręt w prawo",
+        "text": "[action][action]: Zamień miejscami 2 sąsiadujące lokalizacje z cechą [[Kolejka]]. (Limit grupowy raz na grę).",
+        "traits": "Kolejka.",
+        "back_name": "Tunel z szynami",
+        "back_flavor": "Te tory nie wyglądają bezpiecznie."
+    },
+    {
+        "code": "10511b",
+        "flavor": "Kryształy emanują dziwnym światłem.",
+        "name": "Skręt w prawo",
+        "text": "[action] Wydaj 2 żetony zasobów: przesuń dowolną lokalizację na sąsiadujące puste miejsce. (Limit grupowy raz na grę).",
+        "traits": "Kolejka.",
+        "back_name": "Tunel z szynami",
+        "back_flavor": "Te tory nie wyglądają bezpiecznie."
+    },
+    {
+        "code": "10512",
+        "flavor": "Tunel jest wypełniony krwistoczerwoną mgłą. Każdy wdech wywołuje bolesny kaszel.",
+        "name": "Alkaliczny tunel",
+        "text": "<b>Wymuszony</b> – Koniec rundy: zadaj 1 punkt przerażenia każdemu badaczowi i atutowi z cechą [[Mieszkaniec]] w Alkalicznym tunelu.",
+        "traits": "Kolejka.",
+        "back_name": "Tunel z szynami",
+        "back_flavor": "Te tory nie wyglądają bezpiecznie."
+    },
+    {
+        "code": "10513",
+        "flavor": "Gdy patrzycie w głąb zawijającego się tunelu, kręci wam się w głowach.",
+        "name": "Wykręcony tunel",
+        "text": "<b>Wymuszony</b> – Po tym, jak Wózek górniczy wejdzie do Wykręconego tunelu: porusz raz Wózek górniczy.",
+        "traits": "Kolejka.",
+        "back_name": "Tunel z szynami",
+        "back_flavor": "Te tory nie wyglądają bezpiecznie."
+    },
+    {
+        "code": "10514",
+        "flavor": "Co tak naprawdę czai się pod wodą?",
+        "name": "Zalany tunel",
+        "text": "<b>Wymuszony</b> – Odkrycie Zalanego tunelu: odrzucaj karty z wierzchu talii spotkań, dopóki nie odrzucisz wroga. Główny badacz dobiera tego wroga.",
+        "traits": "Kolejka.",
+        "back_name": "Tunel z szynami",
+        "back_flavor": "Te tory nie wyglądają bezpiecznie."
+    },
+    {
+        "code": "10515",
+        "flavor": "Powietrze dobiegające z dwóch tuneli wydaje się mniej zgniłe. Czy możecie jednak zaufać waszym nosom?",
+        "name": "Rozwidlony tunel",
+        "text": "<b>Wymuszony</b> – Koniec rundy, jeśli Wózek górniczy znajduje się w Rozwidlonym tunelu: odrzuć 1 zwrotnicę z karty pomocy scenariusza.",
+        "traits": "Kolejka.",
+        "back_name": "Tunel z szynami",
+        "back_flavor": "Te tory nie wyglądają bezpiecznie."
+    },
+    {
+        "code": "10516",
+        "flavor": "Minerały na ścianach tunelu migoczą niczym gwiazdy.",
+        "name": "Tor nad przepaścią",
+        "text": "X to numer kolumny Toru nad przepaścią.\n[action] Wydaj 1 [per_investigator] żetonów zasobów: umieść 1 żeton zasobu na karcie pomocy scenariusza, jako zwrotnicę. (Limit grupowy raz na rundę).",
+        "traits": "Kolejka.",
+        "back_name": "Tunel z szynami",
+        "back_flavor": "Te tory nie wyglądają bezpiecznie."
+    },
+    {
+        "code": "10517",
+        "name": "Podziemna bestia",
+        "text": "Łowca. Masywny.\nPodziemna bestia dostaje +3 [per_investigator] do wytrzymałości.\nJeśli Podziemna bestia jest przygotowana i znajduje się w lokalizacji Wózka górniczego, Wózek górniczy nie może się poruszyć.\n[action] Wydaj 1 [per_investigator] żetonów wskazówek: wyczerp Podziemną bestię. Nie może zostać przygotowana w tej rundzie.",
+        "traits": "Wynaturzenie. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10518",
+        "flavor": "Z pewnością nie żywi się samymi robakami.",
+        "name": "Drążąca hybryda",
+        "text": "Łowca.\n<b>Wymuszony</b> – Po tym, jak Drążąca hybryda wejdzie do gry, jeśli Wózek górniczy jest skierowany w stronę połączonej lokalizacji: przesuń daną lokalizację na sąsiadujące puste miejsce. Jeśli nie możesz tego zrobić, zamień ją miejscami z sąsiadującą lokalizacją.",
+        "traits": "Stworzenie. Zmutowany."
+    },
+    {
+        "code": "10519",
+        "name": "Oszalały górnik",
+        "text": "Łowca.\nX to numer kolumny Oszalałego górnika.\n<b>Wymuszony</b> – Po tym, jak Oszalały górnik zaatakuje cię: zadaj 1 obrażenie każdemu innemu badaczowi i atutowi z cechą [[Mieszkaniec]] w tej lokalizacji.",
+        "traits": "Humanoid."
+    },
+    {
+        "code": "10520",
+        "name": "Zawalisko",
+        "text": "<b>Odkrycie</b> – Dołącz Zawalisko do lokalizacji, w której stronę jest skierowany Wózek górniczy. Jeśli nie możesz tego zrobić, Zawalisko zyskuje słowo kluczowe Mroczna fala.\n<b>Wymuszony</b> – Kiedy Wózek górniczy miałby poruszyć się do lokalizacji, do której dołączono tę kartę: anuluj ten ruch i zadaj 2 obrażenia każdemu badaczowi i atutowi z cechą [[Mieszkaniec]] w Wózku górniczym.\n[action]: Wykonaj test [combat] lub [agility] (2). Jeśli test zakończy się sukcesem, odrzuć Zawalisko. Tę zdolność może aktywować dowolny badacz w sąsiadującej lokalizacji.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "10521",
+        "name": "Szalona jazda",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (5). Jeśli test zakończy się porażką, umieść Szaloną jazdę w grze, w twoim obszarze zagrożenia.\n<b>Wymuszony</b> – Kiedy Wózek górniczy porusza się: porusz go 2 dodatkowe razy albo zadaj 1 bezpośrednie obrażenie i 1 bezpośredni punkt przerażenia każdemu badaczowi, atutowi z cechą [[Sprzymierzeniec]] i karcie z cechą [[Mieszkaniec]], które kontrolują. Odrzuć Szaloną jazdę.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "10522",
+        "name": "Pryzmatyczny odłamek",
+        "subname": "Obcy meteoryt",
+        "text": "Zużywalny (4 blaski).\n[reaction] Kiedy efekt z karty pomocy scenariusza lub osłabienia miałby odrzucić dowolną liczbę kart z twojej ręki, wyczerp Pryzmatyczny odłamek i wydaj 1 blask: zamiast tego zignoruj dany efekt i dobierz tyle samo kart.",
+        "traits": "Przedmiot. Relikt. Kolor."
+    },
+    {
+        "code": "10523",
+        "name": "Dom Hemlocków",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to numer twojego obecnego piętra (minimum 1).\n[cultist]: –1. Jeśli twoja lokalizacja jest wrogiem, wyczerp ją.\n[tablet]: –3. Jeśli twój test zakończy się porażką, wylecz 1 obrażenie z najbliższego wroga-lokalizacji.\n[elder_thing]: –4. Jeśli twój test zakończy się porażką i trwa tajemnica 2a lub 3a, po rozpatrzeniu tego testu usuń ten żeton z worka chaosu i dodaj go do worka drapieżnictwa.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to podwojony numer twojego obecnego piętra (minimum 2).\n[cultist]: –2. Jeśli twój test zakończy się sukcesem i twoja lokalizacja jest wrogiem, wyczerp ją.\n[tablet]: –4. Jeśli twój test zakończy się porażką, wylecz 1 [per_investigator] obrażeń z najbliższego wroga-lokalizacji.\n[elder_thing]: –5. Jeśli trwa tajemnica 2a lub 3a, po rozpatrzeniu tego testu usuń ten żeton z worka chaosu i dodaj go do worka drapieżnictwa."
+    },
+    {
+        "code": "10524",
+        "name": "Drapieżny dom",
+        "text": "Stwórz oddzielny worek składający się z następujących żetonów: [cultist], [tablet], [elder_thing]. (Jeśli nie posiadasz drugiego worka, użyj kubka, miseczki lub innego nieprzezroczystego pojemnika). To worek drapieżnictwa, w którym znajdują się żetony drapieżnictwa. Nie są to żetony chaosu.\nNastępnie dodaj następujące żetony do worka drapieżnictwa w oparciu o obecny dzień:\n- <b>Dzień 1:</b> Dodaj [cultist] i [cultist] do worka drapieżnictwa.\n- <b>Dzień 2:</b> Dodaj [cultist] do worka drapieżnictwa.\n- <b>Dzień 3:</b> Nic nie dodawaj.\nNiektóre zdolności każą badaczom wykonać test drapieżnictwa. Test drapieżnictwa może spowodować, że dom ożyje i zapoluje na badaczy. Aby rozpatrzyć test drapieżnictwa, odkryj losowy żeton z worka drapieżnictwa i rozpatrz efekty dla danego żetonu tak, jak to opisano na odwrocie tej karty.\nOdwróć tę kartę i umieść ją obok karty pomocy scenariusza."
+    },
+    {
+        "code": "10524b",
+        "name": "Test drapieżnictwa",
+        "text": "<i>Używaj tych wyników podczas odkrywania żetonów z worka drapieżnictwa.</i>\n[cultist]: Odłóż ten żeton na bok.\n[tablet]: Każdy wróg-lokalizacja atakuje każdego badacza w danej lokalizacji. Jeśli ten efekt nie wywołał żadnego ataku, główny badacz dobiera kartę z wierzchu talii spotkań. Włóż ten żeton oraz każdy odłożony na bok żeton z powrotem do worka drapieżnictwa.\n[elder_thing]: Odłóż ten żeton na bok. Znajdź niezapieczętowaną lokalizację z cechą [[Uśpiony]] najbliższą głównego badacza. Odwróć daną lokalizację na jej stronę wroga-lokalizacji."
+    },
+    {
+        "code": "10525",
+        "flavor": "Gdy przekraczacie próg starej posiadłości, uderza was cuchnąca woń i nieprzyjemne uczucie bycia stale obserwowanym. Powietrze jest całkowicie nieruchome i jak na opuszczony dom zaskakuje brak kurzu na meblach i podłogach. Skoro nikt tu nie mieszka od lat, to dlaczego wydaje się, jakby dopiero co wszystko poprzestawiano?",
+        "name": "Upiorna cisza",
+        "back_name": "Żywy dom",
+        "back_flavor": "Na dźwięk skrzypiącego drewna odwracacie się w stronę korytarza, z którego właśnie przyszliście. Wszystko wygląda tak, jak było, a jednak nie możecie pozbyć się uczucia, że zaszła jakaś subtelna zmiana. Wypuszczacie wstrzymany oddech i wznawiacie śledztwo, aby po chwili zauważyć, jak meble w waszym pokoju zamierają w miejscu niczym dzieci bawiące się w gorące krzesła. Śliska macka cofa się do szczeliny w drewnie.\nPlotki dotyczące domu Hemlocków były tylko w połowie prawdziwe. Coś żyje wewnątrz tych ścian. Ale to coś znacznie gorszego, niż mogliście przypuszczać.",
+        "back_text": "Wtasuj do talii spotkań stos odrzuconych kart spotkań oraz każdą odłożoną na bok kartę podstępu Z wnętrza ścian i Wciągnięcie.\nZnajdź niezapieczętowaną lokalizację z cechą [[Uśpiony]] najbliższą największej liczbie badaczy. Odwróć daną lokalizację na jej stronę wroga-lokalizacji.\nDobierz odłożoną na bok kartę fabuły Drapieżny dom i rozpatrz jej tekst."
+    },
+    {
+        "code": "10526",
+        "flavor": "Tej podupadłej posiadłości nie nawiedza zwykła plaga szczurów ani leśnych stworzeń. W domu Hemlocków mieszka coś podłego. Przebija się przez podłogę, wije się w ścianach i obserwuje was niewidzialnymi, łaknącymi oczami.",
+        "name": "Przebudzenie domu (w. I)",
+        "text": "<b>Wymuszony</b> – Koniec fazy Mitów: wykonaj test drapieżnictwa.\n[fast] Umieść 1 [per_investigator] z twoich żetonów wskazówek na twojej lokalizacji albo usuń z niej pieczęć: przygotuj ją i odwróć na drugą stronę.",
+        "back_name": "Dom żyje!",
+        "back_flavor": "Dom trzeszczy i skrzypi, jakby nadal osiadał. Kątem oka zauważacie jakiś ruch: podłoga faluje jak woda, gdy coś przemieszcza się pod starymi deskami.",
+        "back_text": "Wtasuj stos odrzuconych kart spotkań do talii spotkań. Znajdź niezapieczętowaną lokalizację z cechą [[Uśpiony]] najbliższą największej liczbie badaczy. Odwróć daną lokalizację na jej stronę wroga-lokalizacji."
+    },
+    {
+        "code": "10527",
+        "flavor": "Tej podupadłej posiadłości nie nawiedza zwykła plaga szczurów ani leśnych stworzeń. W domu Hemlocków mieszka coś podłego. Przebija się przez podłogę, wije się w ścianach i obserwuje was niewidzialnymi, łaknącymi oczami.",
+        "name": "Przebudzenie domu (w. II)",
+        "text": "<b>Wymuszony</b> – Koniec fazy Mitów: wykonaj test drapieżnictwa.\n[fast] Umieść 1 [per_investigator] z twoich żetonów wskazówek na twojej lokalizacji albo usuń z niej pieczęć: przygotuj ją i odwróć na drugą stronę.",
+        "back_name": "Ciemna, burzliwa noc",
+        "back_flavor": "Ulewny deszcz wali w dach domu. Niebo na zewnątrz jest spowite ciemnymi chmurami, oświetlanymi jedynie krótkimi błyskami światła w oddali. Przeszywa was dreszcz, a skrzypnięcia domu tłumią grzmoty i uderzająca o okna ulewa. Nagle jasne światło zalewa pokój, a z najwyższego piętra domu rozlega się potężny trzask. Po korytarzach rozchodzi się zapach palonego drewna. W dom uderzył piorun!",
+        "back_text": "Znajdź niezapieczętowaną lokalizację z cechą [[Uśpiony]] najbliższą największej liczbie badaczy. Odwróć daną lokalizację na jej stronę wroga-lokalizacji.\nDołącz odłożoną na bok kartę podstępu Pali się! do znajdującej się najbardziej na lewo lokalizacji na najwyższym piętrze. Wtasuj do talii spotkań stos odrzuconych kart spotkań oraz każdą odłożoną na bok kopię Pali się!."
+    },
+    {
+        "code": "10528",
+        "flavor": "Albo sam dom jest żywy, albo mieszkające w jego ścianach stworzenie urosło na tyle, aby go całkowicie objąć. Waszą jedyną nadzieją jest teraz zabezpieczenie wszystkich pokoi i zrównanie tego miejsca z ziemią albo ucieczka i upewnienie się, że nikt nigdy więcej się tu nie zapuści.",
+        "name": "Żyjące ściany",
+        "text": "<b>Wymuszony</b> – Koniec fazy Mitów: wykonaj test drapieżnictwa.\n[fast] Umieść 1 [per_investigator] z twoich żetonów wskazówek na twojej lokalizacji albo usuń z niej pieczęć: przygotuj ją i odwróć na drugą stronę.",
+        "back_name": "Ściany się zbliżają...",
+        "back_flavor": "Drewno pęka i rozwarstwia się, gdy ściany zacieśniają się wokół was. Meble przewracają się, robiąc miejsce dla większej liczby pełzających macek stworzenia. Owijają wasze kończyny i przyszpilają was do podłogi, a wypaczony, wykrzywiony sufit coraz bardziej się obniża. To pulsujący organ, żołądek pożerający posiłek. Czujecie zapach napierającego na was drewna, szczeliwa i tynku, gdy dudnienie domu rozpływa się w stłumionym zgrzytaniu.\nUderza was nagły przypływ adrenaliny i udaje wam się oswobodzić z uścisku. Z potwornym bólem głowy wybiegacie z domu, a drzwi za wami trzaskają i zamykają się niczym głodne usta.",
+        "back_text": "Każdy badacz, który nie zrezygnował, zostaje pokonany i otrzymuje 1 punkt traumy psychicznej."
+    },
+    {
+        "code": "10529",
+        "name": "Dziwna plaga",
+        "text": "Żetony wskazówek nie mogą być odkrywane w lokalizacjach, w których nie ma żadnych badaczy.\n[action] Jeśli twoja lokalizacja jest niezapieczętowana i ma cechę [[Uśpiony]], badacze w danej lokalizacji mogą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek: umieść na niej 1 żeton zasobu jako pieczęć.\n<b>Cel</b> – Na koniec rundy, jeśli łącznie 7 lokalizacji jest zapieczętowanych i/lub znajduje się w puli zwycięstwa, talia postępuje.",
+        "back_name": "Ściany niczym ciało",
+        "back_text": "<b>Jeśli jest więcej pieczęci w grze niż wrogów-lokalizacji w puli zwycięstwa:</b>\n<blockquote><i>Wygląda na to, że wasze wysiłki, aby poskromić dziwną plagę, tylko ją rozgniewały. Potężny zgrzyt wstrząsa fundamentami domu, a powietrze zalewa okropny smród dochodzący z dołu.</i></blockquote>\nUmieść odłożonego na bok wroga-lokalizację Bezkształtna piwnica w grze na piętrze piwnicy, jak najbliżej środkowej kolumny.\nSpowoduj postęp talii do odłożonego na bok Aktu 2a „Serce domu” i usuń z gry Akt 2a „Walka z domem”.\n<hr>\n<b>Jeśli jest więcej wrogów-lokalizacji w puli zwycięstwa niż pieczęci w grze:</b>\n<blockquote><i>Fundamenty domu trzęsą się, gdy kolejne pomieszczenie grozi zawaleniem. Jeśli zburzycie dom, ta potworność, która w nim mieszka, nie przetrwa długo.</i></blockquote>\nSpowoduj postęp talii do odłożonego na bok Aktu 2a „Walka z domem” i usuń z gry Akt 2a „Serce domu”."
+    },
+    {
+        "code": "10530",
+        "flavor": "Zapieczętowanie tego stworzenia to rozwiązanie na chwilę. Czymkolwiek jest potwór, który opanował dom Hemlocków, musi zostać zniszczony.",
+        "name": "Walka z domem",
+        "text": "Żetony wskazówek nie mogą być odkrywane w lokalizacjach, w których nie ma żadnych badaczy.\n<b>Cel</b> – Zburzcie dom! Jeśli w grze nie ma żadnych lokalizacji, talia natychmiast postępuje <i>(dzieje się to, zanim badacze mieliby zostać pokonani przez nieznajdowanie się w żadnej lokalizacji)</i>.",
+        "back_name": "Upadek domu Hemlocków",
+        "back_flavor": "Uciekacie w ostatniej chwili, nim reszta domu Hemlocków zawala się i zmienia w ruiny. Patrzycie przez tumany pyłu i kurzu, jak pozostałe macki stwora wślizgują się między fundamenty domu i wycofują pod ziemię. Cokolwiek to było, odeszło.",
+        "back_text": "<b>(→Z1)</b> <i>(strona 18)</i>."
+    },
+    {
+        "code": "10531",
+        "flavor": "Jeśli chcecie zapieczętować dom na dobre, musicie zagłębić się w potworny grobowiec znajdujący się na dole.",
+        "name": "Serce domu",
+        "text": "Żetony wskazówek nie mogą być odkrywane w lokalizacjach, w których nie ma żadnych badaczy.\n[action] Jeśli twoja lokalizacja jest niezapieczętowana i ma cechę [[Uśpiony]], badacze w danej lokalizacji mogą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek: umieść na niej 1 żeton zasobu jako pieczęć.\n<b>Wymuszony</b> – Po tym, jak wróg-lokalizacja zaatakuje cię: porusz się (po jednej lokalizacji na raz) do Bezkształtnej piwnicy.\n<b>Cel</b> – Kiedy Bezkształtna piwnica znajduje się w puli zwycięstwa, talia postępuje.",
+        "back_name": "Uśpienie",
+        "back_flavor": "Dom drży, po czym zamiera. Wygląda na to, że zapieczętowanie wszelkich szczelin i zakamarków, którymi istota przedzierała się przez ściany domu, zmusiło ją do wycofania się lub też uśpienia na jakiś czas. Jest nadzieja, że już nie powróci, a jednocześnie udało się zachować dziedzictwo rodziny Hemlock. Może z czasem znajdą sposób na pozbycie się tego stworzenia na dobre.",
+        "back_text": "Odwróć każdego wroga-lokalizację na jego stronę lokalizacji. Umieść 1 żeton zasobu jako pieczęć na każdej niezapieczętowanej lokalizacji z cechą [[Uśpiony]].\n<b>(→Z1)</b> <i>(strona 18)</i>."
+    },
+    {
+        "code": "10532",
+        "flavor": "Pokój porusza się delikatnie, a zasłony i prześcieradła kołyszą się na wietrze, którego nie czujesz.",
+        "name": "Sypialnia",
+        "text": "X to o 1 więcej niż numer piętra tej lokalizacji.\n[reaction] Po tym, jak umieścisz pieczęć na tej lokalizacji: dobierz 1 kartę lub zyskaj 2 żetony zasobów.",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10532b",
+        "flavor": "Tym razem pod łóżkiem naprawdę jest potwór.",
+        "name": "Żywa sypialnia",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących. Żywa sypialnia dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: umieść na nim 1 żeton zagłady.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10533",
+        "flavor": "Pokój porusza się delikatnie, a zasłony i prześcieradła kołyszą się na wietrze, którego nie czujesz.",
+        "name": "Sypialnia",
+        "text": "X to o 1 więcej niż numer piętra tej lokalizacji.\n[reaction] Po tym, jak umieścisz pieczęć na tej lokalizacji: dobierz 1 kartę lub zyskaj 2 żetony zasobów.",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10533b",
+        "flavor": "Tym razem pod łóżkiem naprawdę jest potwór.",
+        "name": "Żywa sypialnia",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących. Żywa sypialnia dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: atakuje każdego badacza w tej lokalizacji.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10534",
+        "flavor": "Pokój porusza się delikatnie, a zasłony i prześcieradła kołyszą się na wietrze, którego nie czujesz.",
+        "name": "Sypialnia",
+        "text": "X to o 1 więcej niż numer piętra tej lokalizacji.\n[reaction] Po tym, jak umieścisz pieczęć na tej lokalizacji: dobierz 1 kartę lub zyskaj 2 żetony zasobów.",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10534b",
+        "flavor": "Tym razem pod łóżkiem naprawdę jest potwór.",
+        "name": "Żywa sypialnia",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących. Żywa sypialnia dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: wykonaj test drapieżnictwa.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10535",
+        "flavor": "Pokój porusza się delikatnie, a zasłony i prześcieradła kołyszą się na wietrze, którego nie czujesz.",
+        "name": "Sypialnia",
+        "text": "X to o 1 więcej niż numer piętra tej lokalizacji.\n[reaction] Po tym, jak umieścisz pieczęć na tej lokalizacji: dobierz 1 kartę lub zyskaj 2 żetony zasobów.",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10535b",
+        "flavor": "Tym razem pod łóżkiem naprawdę jest potwór.",
+        "name": "Żywa sypialnia",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących. Żywa sypialnia dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: atakuje każdego badacza w tej lokalizacji.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10536",
+        "flavor": "Z kranu cieknie miarowo lepki brązowy płyn. Nieruchome rury trzeszczą w nienaturalny sposób.",
+        "name": "Łazienka",
+        "text": "[fast]: Porusz 1 żeton wskazówki z tej lokalizacji na lokalizację bezpośrednio pod nią. (Limit raz na turę).",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10536b",
+        "name": "Żywa łazienka",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty, jeśli znajduje się na nim 1 lub więcej żetonów wskazówek: atakuje każdego badacza w tej lokalizacji.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10537",
+        "flavor": "Z kranu cieknie miarowo lepki brązowy płyn. Nieruchome rury trzeszczą w nienaturalny sposób.",
+        "name": "Łazienka",
+        "text": "[fast]: Porusz 1 żeton wskazówki z tej lokalizacji na lokalizację bezpośrednio pod nią. (Limit raz na turę).",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10537b",
+        "name": "Żywa łazienka",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty, jeśli znajduje się na nim 1 lub więcej żetonów wskazówek: atakuje każdego badacza w tej lokalizacji.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10538",
+        "flavor": "Z kranu cieknie miarowo lepki brązowy płyn. Nieruchome rury trzeszczą w nienaturalny sposób.",
+        "name": "Łazienka",
+        "text": "[fast]: Porusz 1 żeton wskazówki z tej lokalizacji na lokalizację bezpośrednio pod nią. (Limit raz na turę).",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10538b",
+        "name": "Żywa łazienka",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: każdy badacz w tej lokalizacji odrzuca tyle losowych kart ze swojej ręki, ile wynosi liczba żetonów wskazówek na tej lokalizacji.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10539",
+        "name": "Biblioteczka",
+        "text": "[reaction] Po tym, jak odkryjesz ostatni żeton wskazówki z tej lokalizacji: znalazłeś tajne przejście. Wybierz dowolną lokalizację i umieść na niej 1 żeton przerażenia jako tajne przejście. Do końca scenariusza każda kopia Biblioteczki jest połączona z lokalizacją z tajnym przejściem i odwrotnie. (Limit grupowy raz na grę).",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10539b",
+        "name": "Żywa biblioteczka",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących.\nŻywa biblioteczka dostaje +1 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: każdy badacz w tej lokalizacji i każdej połączonej lokalizacji traci 2 żetony zasobów.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10540",
+        "name": "Biblioteczka",
+        "text": "[reaction] Po tym, jak odkryjesz ostatni żeton wskazówki z tej lokalizacji: znalazłeś tajne przejście. Wybierz dowolną lokalizację i umieść na niej 1 żeton przerażenia jako tajne przejście. Do końca scenariusza każda kopia Biblioteczki jest połączona z lokalizacją z tajnym przejściem i odwrotnie. (Limit grupowy raz na grę).",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10540b",
+        "name": "Żywa biblioteczka",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących.\nŻywa biblioteczka dostaje +1 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: każdy badacz w tej lokalizacji i każdej połączonej lokalizacji otrzymuje 1 punkt przerażenia.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10541",
+        "flavor": "Jeśli w ścianach domu znajdują się jakieś stworzenia, może powinieneś użyć kominka, aby je wypłoszyć lub spalić?",
+        "name": "Salon",
+        "text": "[action] Wydaj 1 żeton wskazówki: zadaj 2 obrażenia wrogowi w połączonej lokalizacji. Możesz wykonać test [intellect] (4). Jeśli test zakończy się sukcesem, zadaj 1 dodatkowe obrażenie danemu wrogowi. (Limit raz na rundę).",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10541b",
+        "name": "Żywy salon",
+        "text": "Masywny. Mściwy. Nie może wykonywać ataków towarzyszących.\nŻywy salon dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: atakuje każdego badacza w tej lokalizacji.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10542",
+        "flavor": "Kredens jest pełen przeróżnej wyszczerbionej zastawy i zmatowionych sztućców. Z każdym krokiem, który wykonujesz, talerze i szklanki niepewnie grzechoczą.",
+        "name": "Jadalnia",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz ostatni żeton wskazówki w tej lokalizacji: odrzuć 1 losową kartę z twojej ręki.",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10542b",
+        "name": "Żywa jadalnia",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących.\nŻywa jadalnia dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: wykonaj test drapieżnictwa.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10543",
+        "flavor": "Zegar wahadłowy zatrzymał się o 11:13.",
+        "name": "Hol",
+        "text": "[fast] Podczas twojej tury: <b>Ruch</b> <i>(do połączonej lokalizacji)</i>. (Limit raz na turę).\n[action]: <b>Rezygnacja.</b> Uciekasz z domu.",
+        "traits": "Pomieszczenie. Uśpiony."
+    },
+    {
+        "code": "10543b",
+        "name": "Żywy hol",
+        "text": "Masywny. Nie może wykonywać ataków towarzyszących.\n<b>Wymuszony</b> – Kiedy ten wróg-lokalizacja zostaje odkryty: atakuje każdego badacza w tej lokalizacji.\n[action]: <b>Rezygnacja.</b> Uciekasz z domu.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10544",
+        "flavor": "„Dopadł mnie!”",
+        "name": "Obezwładniający pomiot",
+        "text": "Łowca. <b>(Noc [night])</b> Mściwy.\nObezwładniający pomiot dostaje +X do wytrzymałości, gdzie X to numer jego obecnego piętra (minimum +1 wytrzymałości).",
+        "traits": "Potwór. Zmutowany."
+    },
+    {
+        "code": "10545",
+        "name": "Z wnętrza ścian",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (3). Jeśli test zakończy się porażką i...\n- ...twoja lokalizacja jest wrogiem, otrzymujesz 1 obrażenie i 1 punkt przerażenia.\n- ...twoja lokalizacja jest niezapieczętowana i ma cechę [[Uśpiony]], odwróć ją na drugą stronę.\n- ...twoja lokalizacja jest zapieczętowana, odrzuć 1 losową kartę z twojej ręki.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "10546",
+        "flavor": "Powinieneś naprawdę uważać, gdzie stąpasz.",
+        "name": "Wciągnięcie",
+        "text": "<b>Odkrycie</b> – Jeśli w grze nie ma żadnych wrogów-lokalizacji, Wciągnięcie zyskuje słowo kluczowe Mroczna fala. W przeciwnym razie wykonaj test [combat] (4). Jeśli test zakończy się porażką, wybierz najbliższego wroga-lokalizację i porusz się do niej (po jednej lokalizacji na raz). Jeśli test zakończy się porażką o 4 lub więcej, wybrany wróg-lokalizacja atakuje cię.",
+        "traits": "Wpadka."
+    },
+    {
+        "code": "10547",
+        "name": "Bezkształtna piwnica",
+        "text": "Masywny. Mściwy. Nie może wykonywać ataków towarzyszących.\nBezkształtna piwnica nie może zostać zapieczętowana ani odwrócona.\n<b>Wymuszony</b> – Po tym, jak twój test umiejętności podczas badania Bezkształtnej piwnicy zakończył się porażką: Bezkształtna piwnica atakuje cię.\n<b>Wymuszony</b> – Jeśli na Bezkształtnej piwnicy nie ma żadnych żetonów wskazówek: dodaj ją do puli zwycięstwa.",
+        "traits": "Pomieszczenie. Potwór. Elitarny."
+    },
+    {
+        "code": "10548",
+        "name": "Mała Sylvie",
+        "subname": "Poniszczona pamiątka",
+        "text": "[reaction] Po tym, jak Mała Sylvie zostanie odrzucona z twojej ręki lub talii: zagraj ją <i>(płacąc jej koszt)</i>.\n[reaction] Kiedy efekt karty scenariusza miałby odrzucić kartę z twojej ręki lub talii, wyczerp Małą Sylvie: zamiast tego umieść daną kartę na wierzchu twojej talii.",
+        "traits": "Przedmiot. Amulet. Przeklęty.",
+        "slot": "Drobiazg"
+    },
+    {
+        "code": "10549",
+        "name": "Ciche pustkowie",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to połowa liczby wrogów z cechą [[Insekt]] w grze i w puli zwycięstwa, zaokrąglona do góry.\n[cultist]: –1. Możesz wtasować do talii spotkań nie-[[Elitarnego]] wroga z puli zwycięstwa.\n[tablet]: –3. Jeśli test zakończył się porażką, wybierz wroga z cechą [[Insekt]] w twojej lokalizacji. Wchodzi z tobą w zwarcie i wykonuje natychmiastowy atak.\n[elder_thing]: –2. Jeśli znajdujesz się w lokalizacji z cechą [[Leże]], odkryj nowy żeton.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to liczba wrogów z cechą [[Insekt]] w grze i w puli zwycięstwa.\n[cultist]: –3. Jeśli test zakończył się sukcesem, możesz wtasować do talii spotkań nie-[[Elitarnego]] wroga z puli zwycięstwa.\n[tablet]: –5. Przygotuj najbliższego wroga z cechą [[Insekt]]. Porusza się i atakuje tak, jakby trwała faza wrogów.\n[elder_thing]: –4. Jeśli znajdujesz się w lokalizacji z cechą [[Leże]], twój test automatycznie kończy się porażką."
+    },
+    {
+        "code": "10550",
+        "flavor": "Suchy krajobraz jest całkowicie nieruchomy. Nad wszystkim unosi się urzekający blask.",
+        "name": "Niepokojąca cisza",
+        "text": "<b>Wymuszony</b> – Kiedy na tej tajemnicy zostanie umieszczony żeton zagłady, jeśli wróg Królowa lęgu jest odłożona na bok: odkryj tyle żetonów z worka chaosu, ilu wrogów z cechą [[Insekt]] znajduje się w puli zwycięstwa. Jeśli zostanie odkryty żeton [skull] lub [auto_fail], rozstaw odłożonego na bok wroga Królowa lęgu.",
+        "back_name": "Dziwne stworzenia",
+        "back_flavor": "Gdzieś głęboko w dole leży źródło nieznośnego smrodu. Powietrze wypełnia dźwięk pełzania setek nóg, po czym spod ziemi wyłania się przerażający owad. Ma obrzydliwą, półprzezroczystą skórę i parę pomarszczonych czarnych skrzydeł, które zwisają mu bezwładnie na plecach. Istota wpatruje się w was bezdusznymi, paciorkowatymi oczami, jednocześnie machając czułkami, by oznajmić innym waszą obecność.",
+        "back_text": "Odrzucaj karty z wierzchu talii spotkań, dopóki nie zostanie odrzucony wróg z cechą [[Insekt]]. Główny badacz dobiera danego wroga.\nWtasuj stos odrzuconych kart spotkań do talii spotkań."
+    },
+    {
+        "code": "10551",
+        "flavor": "Owady mkną tam i z powrotem, zaniepokojone waszą obecnością.",
+        "name": "Spustoszenie (w. I)",
+        "text": "Każdy wróg z cechą [[Insekt]] traci słowo kluczowe Powściągliwy.\n<b>Wymuszony</b> – Kiedy na tej tajemnicy zostanie umieszczony żeton zagłady, jeśli wróg Królowa lęgu jest odłożona na bok: odkryj tyle żetonów z worka chaosu, ilu wrogów z cechą [[Insekt]] znajduje się w puli zwycięstwa. Jeśli zostanie odkryty żeton z symbolem, rozstaw odłożonego na bok wroga Królowa lęgu.",
+        "back_name": "Jak w mrowisku!",
+        "back_flavor": "Rój insektów otacza was, blokując wszystkie drogi ucieczki. Rzucają się na was z niemal mechaniczną dokładnością, głęboko wbijając swe ssawki. Targa wami ostry ból, wywołujący skurcze całego ciała, a następnie odrętwienie. Rozmywającym się wzrokiem widzicie, jak mlecznobiałe owady zwijają z powrotem czarne trąbki, z których kapie niebieski płyn. Potem czujecie już tylko ulgę, gdy odpływacie w ciemność.\nOdzyskujecie świadomość kilka godzin później, pokryci solą w suchej podziemnej jamie. Głowy pękają wam z bólu, gdy wyczołgujecie się z podziemnych tuneli na jałowe pustkowie. Rany po ukąszeniach nie wydają się śmiertelne, ale sączy się z nich niebieska trucizna...",
+        "back_text": "Każdy badacz, który nie został wyeliminowany, zostaje pokonany i otrzymuje 1 punkt traumy fizycznej."
+    },
+    {
+        "code": "10552",
+        "flavor": "Owady mkną tam i z powrotem, zaniepokojone waszą obecnością.",
+        "name": "Spustoszenie (w. II)",
+        "text": "Każdy wróg z cechą [[Insekt]] traci słowo kluczowe Powściągliwy i Wędrujący i zyskuje słowo kluczowe Łowca.\n<b>Wymuszony</b> – Kiedy na tej tajemnicy zostanie umieszczony żeton zagłady, jeśli wróg Królowa lęgu jest odłożona na bok: odkryj tyle żetonów z worka chaosu, ilu wrogów z cechą [[Insekt]] znajduje się w puli zwycięstwa. Jeśli zostanie odkryty żeton z symbolem, rozstaw odłożonego na bok wroga Królowa lęgu.",
+        "back_name": "Jak w mrowisku!",
+        "back_flavor": "Rój insektów otacza was, blokując wszystkie drogi ucieczki. Rzucają się na was z niemal mechaniczną dokładnością, głęboko wbijając swe ssawki. Targa wami ostry ból, wywołujący skurcze całego ciała, a następnie odrętwienie. Rozmywającym się wzrokiem widzicie, jak mlecznobiałe owady zwijają z powrotem czarne trąbki, z których kapie niebieski płyn. Potem czujecie już tylko ulgę, gdy odpływacie w ciemność.\nOdzyskujecie świadomość kilka godzin później, pokryci solą w suchej podziemnej jamie. Głowy pękają wam z bólu, gdy wyczołgujecie się z podziemnych tuneli na jałowe pustkowie. Rany po ukąszeniach nie wydają się śmiertelne, ale sączy się z nich niebieska trucizna...",
+        "back_text": "Każdy badacz, który nie został wyeliminowany, zostaje pokonany i otrzymuje 1 punkt traumy fizycznej."
+    },
+    {
+        "code": "10553",
+        "flavor": "Historia Grani Pearlów jest dobrze znana mieszkańcom Doliny. Pearlowie byli wybitną rodziną, taką jak Hemlockowie i Atwoodowie, ale wszyscy jej członkowie zniknęli w wyniku dziwnego incydentu w 1906 roku. Co mogło się tu stać?",
+        "name": "Utracone dziedzictwo",
+        "text": "<b>Cel</b> – Na koniec rundy badacze znajdujący się w Ruinach posiadłości Pearlów, mogą, jako grupa, wydać wymaganą liczbę żetonów wskazówek, aby spowodować postęp talii.",
+        "back_name": "„Nory”",
+        "back_flavor": "Pośród ruin posiadłości Pearlów znajdujecie pamiętnik Susan Pearl. Szczegółowo opisuje on próby eksploracji tuneli biegnących pod granią. Nazywano je „norami” ze względu na ich strukturę przypominającą system króliczych nor. Być może część rodziny Pearl zniknęła właśnie tam, ale dlaczego? Postanawiacie to zbadać.",
+        "back_text": "Umieść losowo 3 odłożone na bok lokalizacje z zestawu spotkań <i>Koszmary z jaskini</i> w grze, sąsiadująco z trzema początkowymi lokalizacjami (jak to opisano na stronie 20 Księgi kampanii).\nWeź pozostałe odłożone na bok lokalizacje (Jaskinia solna, Tunel z larwami i Kryształowa wylęgarnia) razem z 3 wierzchnimi kartami z talii spotkań. Potasuj je i losowo umieść po 1 zakrytej karcie pod każdą lokalizacją."
+    },
+    {
+        "code": "10554",
+        "flavor": "Nory są prawdopodobnie miejscem wiecznego spoczynku rodziny Pearlów. Zbadanie ich szczątków może rzucić światło na to, co naprawdę się tu wydarzyło.",
+        "name": "Przeszukiwanie pustkowia",
+        "text": "[action] Jeśli na twojej lokalizacji nie ma żadnych żetonów wskazówek: dobierz wierzchnią kartę znajdującą się pod twoją lokalizacją.\n[fast] Badacze w twojej lokalizacji wydają, jako grupa, 1 [per_investigator] żetonów wskazówek: podejrzyj wierzchnią kartę znajdującą się pod twoją lokalizacją. Możesz umieścić daną kartę na spodzie danego stosu.\n<b>Cel</b> – Jeśli każdy niepokonany badacz zrezygnował i w puli zwycięstwa znajdują się 1 lub więcej Kryształowe szczątki, talia postępuje.",
+        "back_name": "Wieczny spoczynek",
+        "back_flavor": "Odór rozkładu i feromony dziwnych istot mieszają się, tworząc wyjątkowo odrażającą woń. Po wyjściu z jaskini kładziecie na ziemi ostatniego członka tego, co wydaje się rodziną Pearlów. Kwaśny osad na pokrywających szczątki dziwnych, krystalicznych naroślach parzy waszą skórę. Boli już samo patrzenie na powykręcane ciała i ich twarze zastygłe w milczącej agonii. Jakaś niewidzialna, ciężka obecność wypełnia powietrze nad zwłokami, choć nie widać żadnego ruchu, żadnego wiatru ani pyłu. Jedynie jakieś nieokreślone coś w powietrzu. Czujecie głębokie, przenikające aż do szpiku kości zmęczenie.",
+        "back_text": "Sprawdź liczbę Kryształowych szczątków w puli zwycięstwa.\n- Jeśli w puli zwycięstwa znajdują się dokładnie 3 Kryształowe szczątki, <b>(→Z1)</b> <i>(strona 22)</i>.\n- W przeciwnym razie <b>(→Z2)</b> <i>(strona 22)</i>."
+    },
+    {
+        "code": "10555",
+        "flavor": "Otaczający nas świat się zmienia. Myślę, że na lepsze.\n– z pamiętnika Susan Pearl",
+        "name": "Kryształowy zagajnik",
+        "text": "[action] Badacze w Kryształowym zagajniku wydają, jako grupa, 1 [per_investigator] żetonów wskazówek: dodaj 1 Kryształowe szczątki, które kontrolujesz, do puli zwycięstwa.",
+        "traits": "Zaraza.",
+        "back_flavor": "Niegdyś żywy sad wygląda teraz bardziej jak wystawa delikatnych dzieł ze szkła. Jabłonie zamieniły się w kryształ i odbijają światło mieniącymi się wzorami."
+    },
+    {
+        "code": "10556",
+        "flavor": "Przez lata zaniedbań dawny sad i gospodarstwo popadły w ruinę. Minęło prawie dwadzieścia lat, ale opuszczona posiadłość nadal nie powróciła do królestwa natury.",
+        "name": "Ruiny posiadłości Pearlów",
+        "text": "[action]: <b>Rezygnacja.</b> Zostawiasz pustkowie za sobą. Dodaj wszystkie Kryształowe szczątki, które kontrolujesz, do puli zwycięstwa.",
+        "traits": "Ruiny.",
+        "back_flavor": "Ruiny niegdyś ogromnego domu stoją niepewnie na skraju klifu. Gnijący dach wygląda jak niekompletna mozaika."
+    },
+    {
+        "code": "10557",
+        "flavor": "Miękki popiół sprawia, że poruszanie się po stromym terenie jest wyjątkowo zdradzieckie.",
+        "name": "Zbocze pokryte popiołem",
+        "text": "<b>Wymuszony</b> – Kiedy odkryjesz Zbocze pokryte popiołem: wykonaj test [agility] (4). Jeśli test zakończy się porażką, otrzymujesz 2 obrażenia.",
+        "traits": "Zaraza.",
+        "back_flavor": "Niekończąca się połać popiołu wydaje się całkowicie pozbawiona życia."
+    },
+    {
+        "code": "10558",
+        "name": "Jaskinia solna",
+        "text": "<b>Odkrycie</b> – Umieść Jaskinię solną w grze, sąsiadująco z lokalizacją, z której została dobrana <b>([codex] Ω)</b> <i>(strona 21)</i>.\n[action] Badacze w Jaskini solnej wydają, jako grupa, 1 [per_investigator] żetonów wskazówek: dobierz wierzchnią kartę ze stosu pod Jaskinią solną. (Limit grupowy raz na rundę).",
+        "traits": "Jaskinia. Leże."
+    },
+    {
+        "code": "10559",
+        "name": "Tunel z larwami",
+        "text": "<b>Odkrycie</b> – Umieść Tunel z larwami w grze, sąsiadująco z lokalizacją, z której został dobrany. Przeszukaj talię spotkań i stos odrzuconych kart spotkań w poszukiwaniu Bezbarwnej larwy i rozstaw ją w tej lokalizacji <b>([codex] Ψ)</b> <i>(strona 21)</i>.\n[reaction] Po tym, jak uda ci się z sukcesem wymknąć wrogowi w Tunelu z larwami: dobierz wierzchnią kartę ze stosu znajdującego się pod tą lokalizacją. (Limit grupowy raz na rundę).",
+        "traits": "Jaskinia. Leże."
+    },
+    {
+        "code": "10560",
+        "name": "Kryształowa wylęgarnia",
+        "text": "<b>Odkrycie</b> – Umieść Kryształową wylęgarnię w grze, sąsiadująco z lokalizacją, z której została dobrana <b>([codex] Φ)</b> <i>(strona 21)</i>.\n[reaction] Po tym, jak skończysz twoją turę w Kryształowej wylęgarni, otrzymujesz 1 bezpośredni punkt przerażenia: dobierz wierzchnią kartę ze stosu znajdującego się pod Kryształową wylęgarnią. (Limit grupowy raz na rundę).",
+        "traits": "Jaskinia. Leże. Zaraza."
+    },
+    {
+        "code": "10561",
+        "name": "Obezwładniający rezonans",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (3). Za każdy punkt, o który twój test zakończył się porażką, musisz wybrać inną opcję, jeśli to możliwe:\n- Otrzymujesz 1 obrażenie.\n- Odrzuć 1 losową kartę z twojej ręki.\n- Najbliższy wróg z cechą [[Insekt]] przygotowuje się, porusza się (po jednej lokalizacji na raz), dopóki nie znajdzie się w twojej lokalizacji, wchodzi z tobą w zwarcie i natychmiast wykonuje atak.",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "10562",
+        "flavor": "Te mrówki potrafią przemienić kopiec kreta w prawdziwą górę.",
+        "name": "Obrona gniazda",
+        "text": "<b>Odkrycie</b> – Wykonaj test [intellect] (2). Zwiększ trudność tego testu o 1 za każdą lokalizację z cechą [[Leże]] w grze. Jeśli test zakończy się porażką, umieść 1 żeton zagłady na najbliższym wrogu z cechą [[Insekt]]. (Jeśli nie możesz tego zrobić, zamiast tego otrzymujesz 2 punkty przerażenia).",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "10563",
+        "flavor": "Jasny płyn kapiący z oczu larwy przypomina łzy.",
+        "name": "Bezbarwna larwa",
+        "text": "Powściągliwy.\n<b>Wymuszony</b> – Po tym, jak Bezbarwna larwa atakuje: pokonaj ją.",
+        "traits": "Stworzenie. Insekt. Zmutowany."
+    },
+    {
+        "code": "10564",
+        "flavor": "„Stworzenia miały 2–3 metrów długości. Szczątkowe skrzydła. Całkowicie ślepe. Ich jad pali jak ogień”.\n– Dr Rosa Marquez, <i>Dziennik grupy badawczej, 1926</i>",
+        "name": "Żołnierz lęgu",
+        "text": "Powściągliwy. Wędrujący (lokalizacja z cechą [[Jaskinia]] z żetonami wskazówek).\nDopóki Żołnierz lęgu jest przygotowany, jego lokalizacja dostaje +2 do wartości zasłony.",
+        "traits": "Stworzenie. Insekt. Zmutowany."
+    },
+    {
+        "code": "10565",
+        "name": "Królowa lęgu",
+        "subname": "Umierająca matka",
+        "text": "<b>Rozstawienie</b> – <b>([codex] Σ)</b> <i>(strona 21)</i>.\nMasywny. Czujny.\nWrogowie z cechą [[Insekt]] w lokalizacji Królowej lęgu tracą słowo kluczowe Powściągliwy.\nKrólowa lęgu dostaje +1 do walki za każdego innego wroga z cechą [[Insekt]] w grze i +X [per_investigator] do wytrzymałości, gdzie X to numer obecnego dnia.",
+        "traits": "Stworzenie. Insekt. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10566",
+        "name": "Kryształowe szczątki",
+        "subname": "Dziecko",
+        "text": "<b>Odkrycie</b> – Umieść Kryształowe szczątki w grze, w twoim obszarze gry.\nJeśli Kryształowe szczątki zostaną pokonane, potasuj je z 2 wierzchnimi kartami z talii spotkań i umieść je zakryte w stosie pod najbliższą lokalizacją z cechą [[Leże]].\n<b>Wymuszony</b> – Kiedy zaczyna się twoja tura: otrzymujesz 1 obrażenie lub 1 punkt przerażenia.",
+        "traits": "Humanoid. Zaraza."
+    },
+    {
+        "code": "10567",
+        "name": "Kryształowe szczątki",
+        "subname": "Ojciec",
+        "text": "<b>Odkrycie</b> – Umieść Kryształowe szczątki w grze, w twoim obszarze gry.\nJeśli Kryształowe szczątki zostaną pokonane, potasuj je z 2 wierzchnimi kartami z talii spotkań i umieść je zakryte w stosie pod najbliższą lokalizacją z cechą [[Leże]].\n<b>Wymuszony</b> – Kiedy zaczyna się twoja tura: otrzymujesz 1 punkt przerażenia.",
+        "traits": "Humanoid. Zaraza."
+    },
+    {
+        "code": "10568",
+        "name": "Kryształowe szczątki",
+        "subname": "Matka",
+        "text": "<b>Odkrycie</b> – Umieść Kryształowe szczątki w grze, w twoim obszarze gry.\nJeśli Kryształowe szczątki zostaną pokonane, potasuj je z 2 wierzchnimi kartami z talii spotkań i umieść je zakryte w stosie pod najbliższą lokalizacją z cechą [[Leże]].\n<b>Wymuszony</b> – Kiedy zaczyna się twoja tura: otrzymujesz 1 obrażenie.",
+        "traits": "Humanoid. Zaraza."
+    },
+    {
+        "code": "10569",
+        "name": "Zaginiona siostra",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to połowa liczby odkrytych lokalizacji z cechą [[Jaskinia]] w grze, zaokrąglona do góry.\n[cultist]: –1. Jeśli test zakończył się sukcesem, wylecz 1 punkt przerażenia.\n[tablet]: –2. Jeśli znajdujesz się w lokalizacji z cechą [[Jaskinia]], zamiast tego traktuj modyfikator tego żetonu jako –4.\n[elder_thing]: –2. Jeśli w twojej lokalizacji znajduje się wróg z cechą [[Wynaturzenie]], odkryj kolejny żeton.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to liczba odkrytych lokalizacji z cechą [[Jaskinia]] w grze.\n[cultist]: –1. Jeśli test zakończy się sukcesem o 2 lub więcej, wylecz 1 punkt przerażenia.\n[tablet]: –4. Jeśli znajdujesz się w lokalizacji z cechą [[Jaskinia]], zamiast tego traktuj modyfikator tego żetonu jako –6.\n[elder_thing]: –3. Jeśli w twojej lokalizacji znajduje się wróg z cechą [[Wynaturzenie]], zamiast tego ten test automatycznie kończy się porażką."
+    },
+    {
+        "code": "10570",
+        "flavor": "Fale rozbijają się na linii brzegowej, grożąc zatarciem śladów stóp, które prowadzą do jaskiń wydrążonych przez pływy. Przez ułamek sekundy dostrzegacie delikatny niebieski blask głęboko w tunelach.",
+        "name": "W głąb jaskini",
+        "text": "Karty w lokalizacjach z cechą [[Mrok]] używają efektów <b>(Noc [night])</b>. Karty we wszystkich innych lokalizacjach używają efektów <b>(Dzień [day])</b>.",
+        "back_name": "Ścigani",
+        "back_flavor": "Z głębi tunelu dobiega warkoczący świergot. Z pobliskiego jeziorka wyłania się duże, przypominające kraba stworzenie, którego czułki kołyszą się w powietrzu, zupełnie jakby was szukały. Istota porusza się zaskakująco szybko na dziesiątkach swoich nóg, a jej pancerz pokryty jest ostrymi skorupiakami oraz pękami listownic i zgniłych wodorostów. Cokolwiek to jest, roztacza najgorszy, najobrzydliwszy smród, jakiego kiedykolwiek doświadczyliście.",
+        "back_text": "Rozstaw 1 z odłożonych na bok wrogów Hybryda skorupiaka w lokalizacji z cechą [[Nadbrzeżny]] najbliższej największej liczbie badaczy, stroną <i>(W świetle)</i> do góry.\nKażdy badacz w lokalizacji z cechą [[Mrok]] musi odrzucić 1 losową kartę ze swojej ręki.\nUmieść na Tajemnicy 2a żetony zagłady w liczbie równej numerowi obecnego dnia."
+    },
+    {
+        "code": "10571",
+        "flavor": "Ściany jaskini pulsują kurczącymi się, przemieszczającymi się grzybami. Macie wrażenie, że narośle za wami podążają.",
+        "name": "Coraz ciemniej",
+        "text": "Karty w lokalizacjach z cechą [[Mrok]] używają efektów <b>(Noc [night])</b>. Karty we wszystkich innych lokalizacjach używają efektów <b>(Dzień [day])</b>.",
+        "back_name": "Spowicie mchem",
+        "back_flavor": "Pośród ciemności otaczają was dziesiątki cienistych istot, stukających i świergoczących. Jeszcze bardziej niepokojący jest miękki, świecący mech, który porasta śliskie ściany i sufit jaskini. Gdy stworzenia i pełzający mech zbliżają się przytłaczająco, tracicie równowagę i upadacie na gruby dywan z mchu. Z bliska widzicie w nim małe pąki i kolczastą narośl, które pulsują i odwracają się do was niczym sto maleńkich ust.\nGdy wasze kończyny zaczynają już drętwieć, para rąk wydostaje was z mchu. Helen Peters z wysiłkiem wyciąga was z jaskini, przeklinając pod nosem.",
+        "back_text": "Każdy badacz, który nie zrezygnował, zostaje pokonany i otrzymuje 1 punkt traumy psychicznej."
+    },
+    {
+        "code": "10572",
+        "flavor": "Elizabeth Peters zaginęła w tych nadmorskich jaskiniach, gdy goniła należącego do jej rodziny psa. Helen jest zdeterminowana, aby sprowadzić ją do domu.",
+        "name": "Poszukiwania siostrzyczki",
+        "text": "<b>Wymuszony</b> – Po tym, jak ostatni żeton wskazówki zostanie odkryty z lokalizacji z cechą [[Jaskinia]]: umieść wierzchnią kartę z talii jaskini w grze, sąsiadująco z daną lokalizacją.\n<b>Cel</b> – Znajdźcie Elizabeth Peters! Jeśli badacze „znaleźli porwaną psią smycz” i „znaleźli ślady stóp”, talia natychmiast postępuje.",
+        "back_name": "Świecący szlak",
+        "back_flavor": "„Ona żyje. Chociaż Bruce raczej nie” – mówi Helen, zaciskając porwaną psią smycz w dłoni. Idziecie za nią, gdy śledzi odciski stóp prowadzące coraz głębiej w ciemność. Gdy wasze oczy przyzwyczajają się do słabego światła, zauważacie, że ślady świecą pośród pozostałości bioluminescencyjnego grzyba pokrywającego dno jaskiń.\n„Tędy. Bądźcie gotowi na wszystko” – mówi Helen. Zbieracie się na odwagę i stajecie u jej boku. Niepokojące kliknięcie i brzęk mówią wam, że nie jesteście tu sami…",
+        "back_text": "Wybierz lokalizację z cechą [[Nadbrzeżny]] (bez żadnych badaczy, jeśli to możliwe). Umieść odłożoną na bok lokalizację Porośnięta grzybami jaskinia w grze, sąsiadująco z wybraną lokalizacją.\nUmieść wierzchnią kartę z talii jaskini w grze, sąsiadująco z Porośniętą grzybami jaskinią. Powtarzaj ten krok, aż Porośnięta grzybami jaskinia będzie połączona z 4 lokalizacjami lub talia jaskini wyczerpie się."
+    },
+    {
+        "code": "10573",
+        "flavor": "Świecące ślady stóp Lizzie prowadzą do niezbadanej komnaty głęboko pośród jaskiń. Dzięki waszym odkryciom wiecie już, jak wywabić wygłodniałe stworzenia z ciemności do światła przy pomocy świecącego mchu.",
+        "name": "Na tropie",
+        "text": "[action] Wydaj 1 [per_investigator] żetonów wskazówek i wybierz wroga w połączonej lokalizacji z cechą [[Mrok]]: porusz danego wroga do twojej lokalizacji.\n<b>Cel</b> – Kiedy badacz wejdzie do Porośniętej grzybami jaskini, talia natychmiast postępuje.",
+        "back_name": "Stawonożny koszmar",
+        "back_flavor": "„Helen!” – piskliwy, rozpaczliwy krzyk Elizabeth rozdziera ciszę. Młoda kobieta o okrągłej twarzy i w podartym ubraniu wyłania się z ciemności, by objąć siostrę. Moment czułości zostaje przerwany przez przerażający zgrzyt. Masywny skorupiak wielkości domu przesuwa się, podnosząc groźnie szczypce. Jego śliska, lśniąca skorupa jest oświetlona na zielono-niebiesko przez porastający jaskinię mech jaskiniowy i wydziela zapach zgniłych owoców morza.\n„Dasz radę iść?” – Helen pyta siostrę. Lizzie potrząsa głową. Gdy masywne stworzenie podchodzi bliżej, każecie parze uciekać. Helen przez chwilę wygląda na rozdartą, po czym kiwa głową i zabiera siostrę jak najdalej.",
+        "back_text": "Rozstaw odłożoną na bok Hybrydę skrzypłocza w Porośniętej grzybami jaskini.\nUsuń Helen Peters z gry. Jeśli Theo Peters znajduje się pod kontrolą dowolnego badacza, <b>([codex] Σ)</b> <i>(strona 25)</i>."
+    },
+    {
+        "code": "10574",
+        "flavor": "Żyjąca w głębi jaskiń abominacja śledzi was poprzez tunele. Możecie tylko mieć nadzieję, że zapewnicie Helen i jej siostrze wystarczająco dużo czasu na ucieczkę.",
+        "name": "Starcie z pancerzem",
+        "text": "[action] Wydaj 1 [per_investigator] żetonów wskazówek i wybierz wroga w połączonej lokalizacji z cechą [[Mrok]]: porusz danego wroga do twojej lokalizacji.\n<b>Cel</b> – Jeśli Hybryda skrzypłocza zostanie pokonana, talia natychmiast postępuje.",
+        "back_name": "Im większe, tym...",
+        "back_flavor": "Potężna obrzydliwość uderza i wije się, a jej ogromnym ciałem wstrząsają gwałtowne, śmiertelne spazmy. W końcu potwór zastaje w bezruchu. Przejrzysty niebieski płyn cieknie z jego oczu i skorupy, śmierdząc jeszcze gorzej zgniłymi owocami morza. Zakrywając nos i usta, wyruszacie w drogę powrotną do Akwan.",
+        "back_text": "<b>(→Z1)</b> <i>(strona 26)</i>."
+    },
+    {
+        "code": "10575",
+        "name": "Akwan",
+        "text": "[action]: <b>Rezygnacja.</b> Zaprzestajesz poszukiwań.\nJeśli trwa <b>Dzień 1</b> lub <b>Dzień 2</b>, Akwan zyskuje: „[action]: <b>Pertraktacje.</b> Pytasz mieszkańców wioski o przybrzeżne jaskinie. Podejrzyj 3 wierzchnie karty z talii jaskini. Odłóż je na wierzch talii jaskini w dowolnej kolejności”.",
+        "traits": "Nadbrzeżny.",
+        "back_flavor": "Wioska rybacka Akwan leży w cichej, skalistej zatoce na północnym wybrzeżu Wyspy Hemlock. Kilka osób kręci się po pobliskich promenadach."
+    },
+    {
+        "code": "10576",
+        "flavor": "Ze ścian i sufitu zwisają dziesiątki szczerzących się czaszek i wyciągniętych szkieletowych ramion.",
+        "name": "Wiszące cmentarzysko",
+        "text": "[action] Otrzymujesz 1 punkt przerażenia: przekopujesz się przez ponabijany kośćmi mech pokrywający ściany. Umieść wierzchnią kartę z talii jaskini w grze, sąsiadująco z tą lokalizacją. (Limit grupowy raz na grę).",
+        "traits": "Jaskinia. Nadbrzeżny.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10577",
+        "name": "Ukryta zatoka",
+        "text": "[action] Badacze w Ukrytej zatoce wydają, jako grupa, 2 [per_investigator] żetonów wskazówek: zapamiętaj, że badacze „znaleźli porwaną psią smycz”.\n<b>Wymuszony</b> – Po tym, jak podczas walki w Ukrytej zatoce twój test umiejętności zakończył się porażką: otrzymujesz 1 obrażenie.",
+        "traits": "Nadbrzeżny.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10578",
+        "name": "Plaża wyścielana chwastami",
+        "text": "<b>Wymuszony</b> – Po tym, jak podczas próby wymknięcia się na Plaży wyścielanej chwastami twój test umiejętności zakończył się porażką: tracisz 1 akcję.\n<b>Wymuszony</b> – Kiedy miałbyś opuścić Plażę wyścielaną chwastami: odkryj żeton chaosu. Jeśli zostanie odkryty [skull], [tablet], [elder_thing] lub [auto_fail], musisz anulować efekty ruchu albo odrzucić atut z cechą [[Przedmiot]], który kontrolujesz.",
+        "traits": "Jaskinia. Nadbrzeżny.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10579",
+        "flavor": "Na plażę wypłynęły gorsze rzeczy niż tylko wodorosty i meduzy.",
+        "name": "Skalisty brzeg",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz Skalisty brzeg: rozstaw odłożonego na bok wroga Hybryda skorupiaka w tej lokalizacji, stroną <i>(W świetle)</i> do góry.",
+        "traits": "Nadbrzeżny.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10580",
+        "name": "Podziemne jeziora",
+        "text": "[action] Badacze w Podziemnych jeziorach wydają, jako grupa, 2 [per_investigator] żetonów wskazówek: zapamiętaj, że badacze „znaleźli ślady stóp”.\n<b>Wymuszony</b> – Po tym, jak podczas badania Podziemnych jezior twój test umiejętności zakończył się porażką: otrzymujesz 1 punkt przerażenia.",
+        "traits": "Jaskinia. Mrok.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10581",
+        "name": "Otwarta jaskinia",
+        "text": "[fast] Podczas twojej tury: wykonaj test [agility] (2). Ten test dostaje +1 do trudności za każdego przygotowanego wroga w tej lokalizacji. Jeśli twój test zakończy się sukcesem, Otwarta jaskinia traci cechę [[Mrok]] do końca następnej fazy badaczy <i>(wszystkie karty w tej lokalizacji używają efektów <b>(Dzień [day])</b>)</i>. (Limit grupowy raz na rundę).",
+        "traits": "Jaskinia. Mrok.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10582",
+        "name": "Porośnięta grzybami jaskinia",
+        "text": "[reaction] Po tym, jak odkryjesz 1 lub więcej żetonów wskazówek z Porośniętej grzybami jaskini: wylecz 1 obrażenie. (Limit grupowy raz na rundę).\n<b>Wymuszony</b> – Koniec rundy: każdy wróg w Porośniętej grzybami jaskini leczy 2 obrażenia.",
+        "traits": "Jaskinia. Leże. Mrok.",
+        "back_flavor": "Świecące niebieskie grzyby pulsują, gdy zbliżasz się do wejścia do tej jaskini.",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do Porośniętej grzybami jaskini badacze w twojej lokalizacji muszą wydać, jako grupa, 2 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "10583a",
+        "name": "Hybryda skrzypłocza [day]",
+        "subname": "W świetle",
+        "text": "Nieuchwytny. Masywny.\nHybryda skrzypłocza dostaje +3 [per_investigator] do wytrzymałości i nie może wykonywać ataków towarzyszących.\n<b>Wymuszony</b> – Po tym, jak Hybryda skrzypłocza odwraca się na tę stronę: zadaj jej 1 [per_investigator] obrażeń.",
+        "traits": "Potwór. Wynaturzenie. Elitarny."
+    },
+    {
+        "code": "10583b",
+        "name": "Hybryda skrzypłocza [night]",
+        "subname": "W ciemności",
+        "text": "Łowca. Masywny. Mściwy.\nHybryda skrzypłocza dostaje +3 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Po tym, jak z sukcesem zaatakujesz Hybrydę skrzypłocza przy pomocy karty z cechą [[Biała]]: otrzymujesz 1 obrażenie.",
+        "traits": "Potwór. Wynaturzenie. Elitarny."
+    },
+    {
+        "code": "10584a",
+        "name": "Hybryda skorupiaka [day]",
+        "subname": "W świetle",
+        "text": "Nieuchwytny. Łowca.\nHybryda skorupiaka dostaje +X do wytrzymałości, gdzie X to numer obecnego dnia.\n<b>Wymuszony</b> – Kiedy Hybryda skorupiaka miałaby otrzymać obrażenia z ataku: zmniejsz liczbę danych obrażeń do 1.",
+        "traits": "Stworzenie. Wynaturzenie. Elitarny."
+    },
+    {
+        "code": "10584b",
+        "name": "Hybryda skorupiaka [night]",
+        "subname": "W ciemności",
+        "text": "Łowca.\nHybryda skorupiaka dostaje +X do wytrzymałości, gdzie X to numer obecnego dnia.\n<b>Wymuszony</b> – Po tym, jak Hybryda skorupiaka odwraca się na tę stronę: Hybryda skorupiaka zadaje 1 obrażenie każdemu badaczowi w jej lokalizacji.",
+        "traits": "Stworzenie. Wynaturzenie. Elitarny."
+    },
+    {
+        "code": "10585",
+        "name": "Mech z jaskini",
+        "text": "Powściągliwy. Łowca.\nDopóki Mech z jaskini jest dołączony do atutu, może być atakowany tak, jakby był wrogiem w zwarciu z tobą.\n<b>Wymuszony</b> – Po tym, jak podczas walki lub badania w lokalizacji Mchu z jaskini twój test umiejętności zakończy się sukcesem i jest on przygotowany: dołącz Mech z jaskini do atutu z cechą [[Przedmiot]], który kontrolujesz. Traktuj pole tekstowe atutu, do którego dołączono tę kartę, jakby było puste (z wyjątkiem [[cech]]).",
+        "traits": "Flora. Zmutowany."
+    },
+    {
+        "code": "10586",
+        "name": "Odzyskane przez naturę",
+        "text": "<b>(Dzień [day]) Odkrycie</b> – Wykonaj test [combat] (3). Jeśli test zakończy się porażką, musisz otrzymać 2 obrażenia albo wybrać najbliższego wroga. Dany wróg atakuje cię.\n<b>(Noc [night]) Odkrycie</b> – Wykonaj test [willpower] (3). Jeśli test zakończy się porażką, musisz otrzymać 2 punkty przerażenia albo każdy wróg w twojej lokalizacji i każdej połączonej lokalizacji leczy 1 obrażenie.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "10587",
+        "name": "Świecąca narośl",
+        "text": "<b>Odkrycie</b> – Dołącz Świecącą narośl do najbliższej odkrytej lokalizacji z cechą [[Mrok]], do której nie dołączono Świecącej narośli, jeśli to możliwe.\nLokalizacja, do której dołączono tę kartę, traci cechę [[Mrok]]. Wrogowie w lokalizacji, do której dołączono tę kartę, dostają +1 do walki i +1 do wartości obrażeń.\n[action]: Wykonaj test [agility] (3). Jeśli test zakończy się sukcesem, odrzuć Świecącą narośl.",
+        "traits": "Niebezpieczeństwo. Flora."
+    },
+    {
+        "code": "10588",
+        "name": "Istota z głębin",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to połowa liczby lokalizacji z cechą [[Zatopiona]] w grze, zaokrąglona do góry.\n[cultist]: –1. Możesz usunąć 1 lej z najbliższej lokalizacji z cechą [[Moczary]].\n[tablet]: –3. Jeśli test zakończy się porażką, umieść 1 obrażenie na najbliższej lokalizacji z cechą [[Moczary]], jako lej.\n[elder_thing]: –4. Jeśli test zakończy się porażką, przeszukaj talię spotkań i stos odrzuconych kart spotkań w poszukiwaniu wroga Chwytające pnącze i dobierz go, ignorując jego słowo kluczowe Mroczna fala.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to liczba lokalizacji z cechą [[Zatopiona]] w grze.\n[cultist]: –3. Jeśli test zakończy się sukcesem, możesz usunąć 1 lej z najbliższej lokalizacji z cechą [[Moczary]].\n[tablet]: –5. Umieść 1 obrażenie na najbliższej lokalizacji z cechą [[Moczary]], jako lej.\n[elder_thing]: –5. Przeszukaj talię spotkań i stos odrzuconych kart spotkań w poszukiwaniu wroga Chwytające pnącze i dobierz go, ignorując jego słowo kluczowe Mroczna fala."
+    },
+    {
+        "code": "10589",
+        "flavor": "Na powierzchni pływającego krajobrazu można dostrzec lekkie drżenie. Moczary to bujna dżungla pełna jasnych kwiatów, odbijających światło swoimi szklistymi, oleistymi powierzchniami.",
+        "name": "Wodny krajobraz",
+        "text": "[action]: <b>Rezygnacja.</b> Uciekasz z moczarów.\n<b>Wymuszony</b> – Kiedy twoja tura dobiega końca, jeśli znajdujesz się w lokalizacji z cechą [[Moczary]]: umieść 1 obrażenie na twojej lokalizacji, jako lej (zamiast tego 2 obrażenia, jeśli w grze jest 1 lub 2 badaczy).\n<b>Wymuszony</b> – Jeśli na lokalizacji znajduje się 3 lub więcej lejów: usuń z niej wszystkie leje i odwróć ją.",
+        "back_name": "Było blisko!",
+        "back_flavor": "Przez bagno niesie się rozdzierający ryk, a powierzchnię bagna wzburzają fale. Czujecie pod sobą niepokojące drżenie i w ostatniej chwili odskakujecie w bezpieczne miejsce, nim z hukiem wyłania się jakaś potworność. Rzędy cienkich, ostrych jak igły zębów zgrzytają w powietrzu tam, gdzie dopiero co byliście, a upiorne oczy na czułkach odwracają się i spoglądają na was, wygłodniałe.",
+        "back_text": "Odwróć środkową lokalizację na jej stronę z cechą [[Zatopiona]], odrzucając wszystkie żetony i dołączone karty graczy. Rozstaw w niej odłożonego na bok wroga Istota z głębin."
+    },
+    {
+        "code": "10590",
+        "flavor": "Moczarami wstrząsają potężne fale!",
+        "name": "Istota w głębi moczarów",
+        "text": "<b>Wymuszony</b> – Kiedy twoja tura dobiega końca, jeśli znajdujesz się w lokalizacji z cechą [[Moczary]]: umieść 1 obrażenie na twojej lokalizacji, jako lej (zamiast tego 2 obrażenia, jeśli w grze jest 1 lub 2 badaczy).\n<b>Wymuszony</b> – Jeśli na lokalizacji znajduje się 3 lub więcej lejów: usuń z niej wszystkie leje i odwróć ją.\n<b>Cel</b> – Jeśli Istota z głębin zostanie pokonana, <b>(→Z4)</b>.",
+        "back_name": "Prawie pożarci",
+        "back_flavor": "Robicie unik przed chwytającymi pnączami, ale dwa kolejne owijają się wokół waszych nóg. Śliska potworność wyłania się pod wami z hukiem i otwiera szeroką paszczę. Walicie na oślep i udaje wam się rozszarpać omszałą tkankę zebraną wokół trzymających was macek. Nagły ruch srebrzystego kwiatu odwraca uwagę stworzenia i upuszcza was, aby podążyć za nową zdobyczą. Pędzicie w stronę brzegu i tracicie przytomność, gdy tylko docieracie na skraj drogi.",
+        "back_text": "Każdy badacz, który przetrwał, zostaje pokonany i otrzymuje 1 punkt traumy fizycznej."
+    },
+    {
+        "code": "10591",
+        "flavor": "Moczary są rzekomo miejscem znalezienia próbki, która przywiodła dr Marquez i całą waszą grupę na tę wyspę. Przed wami sporo pracy.",
+        "name": "Badania botaniczne",
+        "text": "<b>Cel</b> – Na końcu rundy badacze znajdujący się w lokalizacji Północny brzeg mogą, jako grupa, wydać wymaganą liczbę żetonów wskazówek, aby spowodować postęp talii. <i>(Sprawdź położenie lokalizacji Północny brzeg na schemacie Ułożenie lokalizacji na stronie 28 Księgi kampanii).</i>",
+        "back_name": "Niezwykły pagórek",
+        "back_flavor": "Dochodzicie do okrągłego, spokojnego stawu na północno-wschodnim brzegu moczarów. Na szczycie pagórka usłanego polnymi kwiatami kwitnie srebrzysty alkaloid, bardzo podobny do próbki, która przywiodła dr Marquez na Wyspę Hemlock. Kiedy się zbliżacie, kwiat pęcznieje i uwalnia chmurę zarodników, po czym zamyka się. Zapach zarodników jest miły, przypominający goździki, ale im dłużej się utrzymuje, tym bardziej staje się nieprzyjemny. Nagle kopuła kwiatów zaczyna się ruszać. Z wody wyłania się ogromna głowa gada i spogląda na was mądrymi oczami, po czym szybko odpływa.",
+        "back_text": "Rozstaw odłożonego na bok wroga Hybryda skorpucha w lokalizacji Północny brzeg. Wybierz lokalizację sąsiadującą z lokalizacją Hybrydy skorpucha i rozstaw 1 z odłożonych na bok wrogów Chwytające pnącze w danej lokalizacji.\nWtasuj do talii spotkań stos odrzuconych kart spotkań oraz każdego innego odłożonego na bok wroga Chwytające pnącze."
+    },
+    {
+        "code": "10592",
+        "flavor": "Duże, pokryte kwiatami stworzenie przypominające żółwia przemieszcza się. Może uda wam się zapędzić je w bezpieczne miejsce.",
+        "name": "Hybryda skorpucha",
+        "text": "[fast] Badacze w lokalizacji sąsiadującej z lokalizacją Hybrydy skorpucha wydają, jako grupa, 1 [per_investigator] żetonów wskazówek: do końca rundy zmień lokalizację słowa kluczowego Wędrujący Hybrydy skorpucha na daną lokalizację.\n<b>Wymuszony</b> – Koniec fazy wrogów: Hybryda skorpucha otrzymuje 1 obrażenie za każdego przygotowanego wroga z cechą [[Wynaturzenie]] w jej lokalizacji.\n<b>Cel</b> – Koniec rundy, jeśli Hybryda skorpucha znajduje się w Początkowej lokalizacji, talia natychmiast postępuje.",
+        "back_name": "Dziwna budowa ciała",
+        "back_text": "<blockquote><i>Otaczacie gada i zapędzacie go do lśniącego basenu, gdzie zanurza się w błocie, wyraźnie wyczerpany. Zaczyna przeżuwać poplątane kwiaty, a wy robicie kilka szkiców i notatek dotyczących jego kwitnącej skorupy. Alkaloidowy kwiat na grzbiecie istoty wydaje się pulsować. Wyciągacie parę nożyc i przygotowujecie się do pobrania próbki.</i></blockquote>\n<hr>Jeśli trwa <b>Dzień 1</b>, przeczytaj poniższy fragment. W przeciwnym razie <b>(→Z1)</b>.\n<blockquote><i>„Czekajcie!” – krzyczy dr Marquez. – „Ten kwiat to pasożyt. Teraz jest już częścią anatomii tego stworzenia. Nie wiadomo, jak głęboko się osadził”. Wskazuje na grubą, półprzezroczystą łodygę kwiatu: lepki biały płyn przepływa przez nią jak krew przez tętnice. „Jeśli kwiat umrze, umrze też jego żywiciel”.</i></blockquote>\n<b>(→Z2)</b> <i>(strona 30)</i>."
+    },
+    {
+        "code": "10593a",
+        "flavor": "Z jakiegoś niewiadomego powodu myśl o zakłóceniu spokoju tych bagien i ich mrocznych tajemnic wywoływała we mnie strach.\n– H. P. Lovecraft, Księżycowe moczary",
+        "name": "Błotniste trzęsawisko",
+        "traits": "Moczary."
+    },
+    {
+        "code": "10593b",
+        "flavor": "Delikatne zmarszczki na powierzchni wskazują, że w głębinach skrywa się coś złowrogiego.",
+        "name": "Otwarte wody",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się do tej lokalizacji: dobierz wierzchnią kartę z talii spotkań.",
+        "traits": "Zatopiona."
+    },
+    {
+        "code": "10594a",
+        "flavor": "Zdawał się bardzo ciemny, albowiem drzewa były groteskowo olbrzymie i wybujałe, ale też niezwykle liczne.\n– H. P. Lovecraft i Winifred V. Jackson, Zielona łąka",
+        "name": "Splątany gąszcz",
+        "text": "Jako dodatkowy koszt poruszenia się ze Splątanego gąszczu musisz wydać akcję.",
+        "traits": "Moczary."
+    },
+    {
+        "code": "10594b",
+        "flavor": "Delikatne zmarszczki na powierzchni wskazują, że w głębinach skrywa się coś złowrogiego.",
+        "name": "Otwarte wody",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się do tej lokalizacji: dobierz wierzchnią kartę z talii spotkań.",
+        "traits": "Zatopiona."
+    },
+    {
+        "code": "10595a",
+        "flavor": "Stojące wody moczarów, gdzie ostatnimi czasy nie było żadnych zwierząt, były aż czarne od hord oślizłych, ogromnych ropuch, które rechotały ochryple...\n– H. P. Lovecraft, Księżycowe moczary",
+        "name": "Cuchnące bajoro",
+        "text": "Ta lokalizacja dostaje +1 do wartości zasłony za każdy znajdujący się na niej lej.",
+        "traits": "Moczary."
+    },
+    {
+        "code": "10595b",
+        "flavor": "Delikatne zmarszczki na powierzchni wskazują, że w głębinach skrywa się coś złowrogiego.",
+        "name": "Otwarte wody",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się do tej lokalizacji: dobierz wierzchnią kartę z talii spotkań.",
+        "traits": "Zatopiona."
+    },
+    {
+        "code": "10596a",
+        "flavor": "Dzięki tylko częściowo zapadniętym deskom jesteś w stanie poruszać się po podtopionej ścieżce.",
+        "name": "Podtopiona ścieżka",
+        "text": "[fast] Podczas twojej tury umieść 1 obrażenie na tej lokalizacji, jako lej: <b>Ruch</b> <i>(do połączonej lokalizacji)</i>.",
+        "traits": "Moczary."
+    },
+    {
+        "code": "10596b",
+        "flavor": "Delikatne zmarszczki na powierzchni wskazują, że w głębinach skrywa się coś złowrogiego.",
+        "name": "Otwarte wody",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się do tej lokalizacji: dobierz wierzchnią kartę z talii spotkań.",
+        "traits": "Zatopiona."
+    },
+    {
+        "code": "10597a",
+        "flavor": "Zniszczony domek unosi się na powierzchni wody.",
+        "name": "Opuszczona chata",
+        "text": "[fast] Wydaj 1 żeton wskazówki: porusz 1 lej z Opuszczonej chaty na wroga w tej lokalizacji, jako obrażenie. (Limit raz na rundę).",
+        "traits": "Moczary."
+    },
+    {
+        "code": "10597b",
+        "flavor": "Delikatne zmarszczki na powierzchni wskazują, że w głębinach skrywa się coś złowrogiego.",
+        "name": "Otwarte wody",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się do tej lokalizacji: dobierz wierzchnią kartę z talii spotkań.",
+        "traits": "Zatopiona."
+    },
+    {
+        "code": "10598a",
+        "flavor": "Powinieneś być mądrzejszy.",
+        "name": "Zgniły pomost",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz 1 lub więcej żetonów wskazówek na Zgniłym pomoście: wykonaj test [agility] (3). Jeśli test zakończy się porażką, umieść 1 obrażenie na Zgniłym pomoście, jako lej.",
+        "traits": "Moczary."
+    },
+    {
+        "code": "10598b",
+        "flavor": "Delikatne zmarszczki na powierzchni wskazują, że w głębinach skrywa się coś złowrogiego.",
+        "name": "Otwarte wody",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się do tej lokalizacji: dobierz wierzchnią kartę z talii spotkań.",
+        "traits": "Zatopiona."
+    },
+    {
+        "code": "10599a",
+        "flavor": "Kwiaty roztaczają ostry zapach miodu i piżma.",
+        "name": "Kryty most",
+        "text": "<b>Wymuszony</b> – Po tym, jak podczas badania Krytego mostu odkryjesz żeton z symbolem: dobierz wierzchnią kartę z talii spotkań.",
+        "traits": "Moczary."
+    },
+    {
+        "code": "10599b",
+        "flavor": "Delikatne zmarszczki na powierzchni wskazują, że w głębinach skrywa się coś złowrogiego.",
+        "name": "Otwarte wody",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się do tej lokalizacji: dobierz wierzchnią kartę z talii spotkań.",
+        "traits": "Zatopiona."
+    },
+    {
+        "code": "10600",
+        "name": "Istota z głębin",
+        "subname": "Prosto z otchłani",
+        "text": "Nieuchwytny. Łowca. Masywny. Mściwy.\nIstota z głębin dostaje +5 [per_investigator] do wytrzymałości i nie może wykonywać ataków towarzyszących.\nDopóki Istota z głębin porusza się, jej lokalizacja jest uznawana za połączoną z każdą lokalizacją z cechą [[Zatopiona]].\n<b>Wymuszony</b> – Po tym, jak Istota z głębin zaatakuje cię w lokalizacji z cechą [[Moczary]]: wylecz z niej 2 obrażenia.",
+        "traits": "Wynaturzenie. Flora. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10601",
+        "name": "Hybryda skorpucha",
+        "subname": "Kwitnąca anomalia",
+        "text": "Powściągliwy. Nieuchwytny. Wędrujący (najbliższa pusta lokalizacja).\nHybryda skorpucha nie może się poruszać, jeśli w jej lokalizacji znajduje się przygotowany wróg z cechą [[Wynaturzenie]] lub jeśli jest w zwarciu z badaczem.\n<b>Wymuszony</b> – Jeśli ten wróg zostanie pokonany, <b>(→Z3)</b>.",
+        "traits": "Stworzenie. Flora. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10602",
+        "flavor": "Prawdę mówiąc, „Istota” była najlepszą rzeczą, jaką moglibyśmy wymyślić, aby opisać to, co tam było.\n– Dr Rosa Marquez, <i>Dziennik grupy badawczej, 1926</i>",
+        "name": "Chwytające pnącze",
+        "text": "Mroczna fala. <b>(Noc [night])</b> Powściągliwy.\n<b>Rozstawienie</b> – Lokalizacja Hybrydy skorpucha.\nX to numer obecnego dnia.",
+        "traits": "Wynaturzenie. Flora. Zmutowany."
+    },
+    {
+        "code": "10603",
+        "flavor": "Silne wstrząsy wywołują panikę wśród przerażonych leśnych stworzeń.",
+        "name": "Wzburzenie ziemi",
+        "text": "<b>Odkrycie</b> – Wykonaj test [intellect] lub [agility] (4). Za każdy punkt, o który test zakończył się porażką, musisz otrzymać 1 obrażenie albo umieścić 1 obrażenie na najbliższej lokalizacji z cechą [[Moczary]], jako lej.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "10604",
+        "name": "Tonąc w mule",
+        "text": "<b>Odkrycie</b> – Jeśli znajdujesz się w lokalizacji...\n- ...z cechą [[Zatopiona]], otrzymujesz 1 bezpośrednie obrażenie i zadaj 1 bezpośrednie obrażenie każdemu atutowi z cechą [[Sprzymierzeniec]], który kontrolujesz.\n- ...z cechą [[Moczary]], umieść 1 obrażenie na twojej lokalizacji, jako lej.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "10605",
+        "name": "Niezwykła dziupla",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to obecny poziom ciemności.\n[cultist]: –1. Wylecz 1 obrażenie z twojego badacza.\n[tablet]: –3. Jeśli test zakończy się porażką, znajdź wroga w pościgu z najwyższą wartością wymykania się. Rozstaw go w twojej lokalizacji.\n[elder_thing]: –4. Jeśli test zakończy się porażką, otrzymujesz 1 punkt przerażenia.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to dwukrotność obecnego poziomu ciemności.\n[cultist]: –3. Jeśli test zakończy się sukcesem, wylecz 1 obrażenie z twojego badacza.\n[tablet]: –4. Znajdź wroga w pościgu z najwyższą wartością wymykania się. Rozstaw go w twojej lokalizacji.\n[elder_thing]: –5. Otrzymujesz 1 punkt przerażenia."
+    },
+    {
+        "code": "10606",
+        "flavor": "Spokojny las szumi odgłosami głodnych stworzeń i polujących cieni.",
+        "name": "Coraz głębszy mrok",
+        "text": "<b>Wymuszony</b> – Kiedy lokalizacja zostanie odkryta: umieść lokalizacje z wierzchu talii lasu w grze nad, pod, po lewej i po prawej stronie danej lokalizacji.\n<b>Wymuszony</b> – Koniec fazy badaczy: każdy badacz w lokalizacji z cechą [[Mrok]] musi dobrać wroga w pościgu z najwyższą wartością wymykania się albo otrzymać 1 punkt przerażenia (nie może zostać anulowany).",
+        "back_name": "Nadchodząca ciemność",
+        "back_text": "Dodaj 1 żeton zasobu na obecny poziom ciemności. Jeśli obecny poziom ciemności to 6+ i grasz w trybie kampanii, każdy ocalały badacz zostaje pokonany i otrzymuje 1 punkt traumy fizycznej.\nW przeciwnym razie wykonaj poniższe kroki:\n- Umieść w obszarze pościgu każdego wroga znajdującego się w lokalizacji z cechą [[Mrok]] i niebędącego w zwarciu z żadnym badaczem.\n- Potasuj każdą nieodkrytą lokalizację z cechą [[Mrok]] razem z 2 kartami z wierzchu talii lasu i umieść je na wierzchu talii lasu. Odwróć każdą odkrytą pustą lokalizację z cechą [[Mrok]] na jej nieodkrytą stronę, odrzucając wszystkie żetony.\n- Umieść lokalizacje z wierzchu talii lasu w grze, nad, pod, po lewej i po prawej stronie każdej lokalizacji z badaczem.\n- Badacz posiadający Latarnię z Doliny wykonuje test [willpower] (X), gdzie X to obecny poziom ciemności. Jeśli test zakończy się porażką, musi wybrać wroga w pościgu i rozstawić go w zwarciu z sobą.\nOdwróć tę kartę z powrotem na Tajemnicę 1a."
+    },
+    {
+        "code": "10607a",
+        "flavor": "W tych lasach musi być jakiś ślad Bertiego lub chociaż wskazówka, gdzie go szukać. Macie tylko nadzieję, że jeszcze nie jest za późno.",
+        "name": "Rozpaczliwe poszukiwania",
+        "text": "Każdy wróg bez polecenia „Rozstawienie” zyskuje słowo kluczowe „<b>Rozstawienie</b> – Kiedy ten wróg zostaje dobrany z talii spotkań: umieść tego wroga w obszarze pościgu”.\n<b>Cel</b> – Na koniec rundy, jeśli wszyscy badacze znajdują się w tej samej lokalizacji z cechą [[Leże]], mogą wydać, jako grupa, wymaganą liczbę żetonów wskazówek, aby spowodować postęp talii."
+    },
+    {
+        "code": "10607b",
+        "name": "Hybryda niedźwiedzia",
+        "subname": "Świecące wynaturzenie",
+        "text": "<b>Rozstawienie</b> – <b>([codex] Σ)</b> <i>(strona 37)</i>.\nŁowca. Mściwy.\nHybryda niedźwiedzia dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy Hybryda niedźwiedzia miałaby zostać pokonana, jeśli trwa Akt 2: wylecz z niej wszystkie obrażenia i umieść ją w obszarze pościgu zamiast w puli zwycięstwa.",
+        "traits": "Stworzenie. Potwór. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10608",
+        "flavor": "Gdy podążacie śladem Bertiego, las zagęszcza się coraz bardziej.",
+        "name": "Gdzie jest Bertie?",
+        "text": "[fast] Wydaj 1 żeton wskazówki: podejrzyj odkrytą stronę sąsiedniej lokalizacji.\n<b>Cel</b> – Znajdźcie Bertiego Musgrave’a. Zaginął gdzieś w głębi lasu! <i>(Nie powodujcie postępu talii, dopóki gra was o to nie poprosi).</i>",
+        "back_name": "Z deszczu pod rynnę",
+        "back_flavor": "„Ani kroku dalej!” – piszczy znajomy głos. Dookoła was świszczą rzucane szyszki. Bertie wygląda z dziupli w potężnym pniu. „To wy!” – woła podekscytowany. – „Myślałem, że już po mnie – ale oto jesteście!” Otwiera szeroko oczy, gdy znajomy świszczący ryk odbija się echem w dziupli.",
+        "back_text": "Umieść odłożony na bok atut fabularny Bertie Musgrave w grze, pod kontrolą dowolnego badacza. Umieść w obszarze pościgu każdego wroga niebędącego w zwarciu. Wtasuj do talii lasu każdą inną lokalizację z wyjątkiem Niezwykłej dziupli i umieść je w grze zgodnie ze schematem na stronie 36.\nPrzeszukaj wszystkie obszary w grze i poza grą w poszukiwaniu wroga Hybryda niedźwiedzia, wylecz z niego wszystkie obrażenia i rozstaw go w Niezwykłej dziupli. Spowoduj postęp talii aktów i talii tajemnic do specjalnej tajemnicy „Powrót do Doliny!”, poruszając na nią wszystkie żetony zagłady z obecnej tajemnicy. Jest to zarówno obecny akt, jak i obecna tajemnica."
+    },
+    {
+        "code": "10609",
+        "flavor": "Nie spuszczając Bertiego z oczu, musicie znaleźć drogę powrotną do Doliny Hemlock.",
+        "name": "Powrót do Doliny!",
+        "text": "[fast] Wyczerp Latarnię z Doliny albo wydaj, jako grupa, 1 [per_investigator] żetonów wskazówek: podejrzyj odkrytą stronę sąsiedniej lokalizacji. Możesz poruszyć się do danej lokalizacji.\n<b>Cel</b> – Jeśli każdy niepokonany badacz zrezygnował, <b>(→Z1)</b> <i>(strona 38)</i>.",
+        "back_name": "Wygłodniały las",
+        "back_flavor": "Las staje się coraz ciaśniejszy, a w powietrzu rozbrzmiewają odgłosy cieknącej śliny i zgrzytających kłów. Z podszycia dobiega chorobliwe wycie i znajomy świst przypominający suchy kaszel, sygnalizujący zbliżanie się niedźwiedzia.",
+        "back_text": "Dodaj 1 żeton zasobu na obecny poziom ciemności. Jeśli obecny poziom ciemności to 6+, każdy ocalały badacz zostaje pokonany i otrzymuje 1 punkt traumy fizycznej <b>(→Z2)</b> <i>(strona 38)</i>.\nW przeciwnym razie, w kolejności graczy, każdy gracz musi wybrać wroga w obszarze pościgu i rozstawić go w najbliższej lokalizacji z cechą [[Mrok]]. Jeśli nie może tego zrobić, musi odrzucać karty z wierzchu talii spotkań, dopóki nie odrzuci wroga, i rozstawić go w najbliższej lokalizacji z cechą [[Mrok]].\nOdwróć tę kartę."
+    },
+    {
+        "code": "10610a",
+        "name": "Latarnia z Doliny",
+        "subname": "Światło nadziei",
+        "text": "Lokalizacja Latarni z Doliny i każda połączona lokalizacja traci cechę [[Mrok]].\n[reaction] Kiedy badacz w twojej lokalizacji poruszy się do lokalizacji z cechą [[Las]] i odkryje ją, wyczerp Latarnię z Doliny: dany badacz ignoruje wymuszone efekty danej lokalizacji.\n<b>Wymuszony</b> – Kiedy Latarnia z Doliny miałaby opuścić grę: zamiast tego odwróć ją na drugą stronę i umieść w najbliższej lokalizacji.",
+        "traits": "Przedmiot. Narzędzie. Zapalona. Dobrodziejstwo.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "10610b",
+        "name": "Latarnia z Doliny",
+        "subname": "Zgaszone światło",
+        "text": "[action]: Przejmij kontrolę nad Latarnią z Doliny, a następnie ją odwróć. Tę zdolność może aktywować dowolny badacz w lokalizacji Latarni z Doliny.\n<b>Wymuszony</b> – Kiedy Latarnia z Doliny miałaby opuścić grę: zamiast tego umieść ją w najbliższej lokalizacji.",
+        "traits": "Przedmiot. Narzędzie. Zgaszona. Dobrodziejstwo.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "10611a",
+        "name": "Latarnia z Doliny",
+        "subname": "Nikła nadzieja",
+        "text": "Lokalizacja Latarni z Doliny traci cechę [[Mrok]].\n[action] Wyczerp Latarnię z Doliny: podejrzyj odkrytą stronę połączonej lokalizacji. Możesz poruszyć się do danej lokalizacji, ignorując jej wymuszone efekty.\n<b>Wymuszony</b> – Kiedy Latarnia z Doliny miałaby opuścić grę: zamiast tego odwróć ją na drugą stronę i umieść w najbliższej lokalizacji.",
+        "traits": "Przedmiot. Narzędzie. Zapalona.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "10611b",
+        "name": "Latarnia z Doliny",
+        "subname": "Zgaszone światło",
+        "text": "[fast]: Przejmij kontrolę nad Latarnią z Doliny, a następnie ją odwróć. Tę zdolność może aktywować dowolny badacz w lokalizacji Latarni z Doliny.\n<b>Wymuszony</b> – Kiedy Latarnia z Doliny miałaby opuścić grę: zamiast tego umieść ją w najbliższej lokalizacji.",
+        "traits": "Przedmiot. Narzędzie. Zgaszona.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "10612",
+        "flavor": "Przyćmiony, a jednak wyraźny blask zdawał się ogarniać roślinność, trawę, liście i kwiaty...\n– H. P. Lovecraft, Kolor z przestworzy",
+        "name": "Migocząca łąka",
+        "text": "[action]: <b>Rezygnacja.</b> „Bertie na pewno sobie poradzi!”\n[action]: Wylecz 1 punkt przerażenia. (Limit raz na rundę).",
+        "traits": "Las. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10613",
+        "flavor": "Gałęzie najwyraźniej się kołysały, choć wcale nie było wiatru...\n– H. P. Lovecraft, Kolor z przestworzy",
+        "name": "Spustoszona łąka",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz Spustoszoną łąkę: wybierz wroga w pościgu z najniższą wartością walki i rozstaw go w tej lokalizacji.",
+        "traits": "Las. Zaraza. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10614",
+        "flavor": "„Zaobserwowano skomplikowaną sieć grzybni ze zwierzęcym układem trawiennym. Grzyb przemienił drewno w miazgę”.\n– Dr Rosa Marquez, <i>Dziennik grupy badawczej, 1926</i>",
+        "name": "Zatrute bagno",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz Zatrute bagno: musisz otrzymać 1 bezpośrednie obrażenie albo zadać 1 obrażenie każdemu atutowi z cechą [[Sprzymierzeniec]], który kontrolujesz.",
+        "traits": "Las. Zaraza. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10615",
+        "name": "Bujny gąszcz",
+        "text": "Bujny gąszcz dostaje –X do wartości zasłony, gdzie X to obecny poziom ciemności.\n<b>Wymuszony</b> – Po tym, jak odkryjesz Bujny gąszcz: wykonaj test [agility] (X), gdzie X to obecny poziom ciemności. Jeśli test zakończy się porażką, znajdź wroga w pościgu z najwyższą wydrukowaną wartością wytrzymałości i rozstaw go w tej lokalizacji.",
+        "traits": "Las. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10616",
+        "name": "Grzybowy zagajnik",
+        "text": "Grzybowy zagajnik dostaje +2 do wartości zasłony, dopóki nie ma cechy [[Mrok]].\n<b>Wymuszony</b> – Po tym, jak odkryjesz Grzybowy zagajnik: wykonaj test [intellect] (X), gdzie X to obecny poziom ciemności. Jeśli test zakończy się porażką, wróg w pościgu z najwyższą wartością wymykania się atakuje cię.",
+        "traits": "Las. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10617",
+        "name": "Polana w świetle księżyca",
+        "text": "Dopóki wróg się porusza, jego lokalizacja jest uznawana za połączoną z Polaną w świetle księżyca.\n<b>Wymuszony</b> – Po tym, jak odkryjesz Polanę w świetle księżyca: wykonaj test [willpower] (X), gdzie X to obecny poziom ciemności. Jeśli test zakończy się porażką, znajdź wroga w pościgu z najwyższą wartością walki i rozstaw go w tej lokalizacji.",
+        "traits": "Las. Leże. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10618",
+        "flavor": "Zawiłe ścieżki tworzą pętlę i prowadzą na swój początek.",
+        "name": "Krzywa ścieżka",
+        "text": "X to obecny poziom ciemności.\n[reaction] Po tym, jak odkryjesz żeton wskazówki w tej lokalizacji: podejrzyj odkrytą stronę połączonej lokalizacji. Możesz poruszyć się do danej lokalizacji.",
+        "traits": "Las. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10619",
+        "name": "Gaj zwłok",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz Gaj zwłok: otrzymujesz 1 punkt przerażenia.\n<b>Wymuszony</b> – Po tym, jak z sukcesem zbadasz Gaj zwłok: otrzymujesz 1 punkt przerażenia.",
+        "traits": "Las. Leże. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10620",
+        "flavor": "Cokolwiek tu żyje, najwyraźniej jest tak wygłodniałe, że żywi się własnym gatunkiem.",
+        "name": "Legowisko niedźwiedzia",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz Legowisko niedźwiedzia: znajdź wroga w pościgu z najwyższą wartością walki i rozstaw go w zwarciu z tobą. Jeśli nie możesz tego zrobić, dobierz wierzchnią kartę z talii spotkań.",
+        "traits": "Las. Leże. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10621",
+        "flavor": "Zgrubiałe stare drzewo widziało o wiele więcej, niż ty kiedykolwiek zobaczysz.",
+        "name": "Niezwykła dziupla",
+        "text": "<b>Cel</b> – Na koniec rundy, jeśli każdy ocalały badacz znajduje się w Niezwykłej dziupli, badacze mogą wydać, jako grupa, 2 [per_investigator] żetonów wskazówek, aby spowodować postęp talii do Aktu 2b.",
+        "traits": "Las. Mrok.",
+        "back_name": "Zachodni las",
+        "back_flavor": "Drzewa rosły gęsto, a ich pnie były tak ogromne, że nie sposób by spotkać im podobne w zdrowych lasach Nowej Anglii. W mrocznych prześwitach między drzewami panowała zbyt wielka cisza, a podłoże było zbyt grząskie od wilgotnego mchu nawarstwiającego się w ciągu niezliczonych lat rozkładu.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10622",
+        "name": "Głębokie cienie",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (3). Ten test dostaje +2 do poziomu trudności, jeśli twoja lokalizacja ma cechę [[Mrok]]. Jeśli test zakończy się porażką, musisz wybrać jedno:\n- Otrzymujesz 2 punkty przerażenia.\n- Badacz kontrolujący Latarnię z Doliny odwraca ją na stronę z cechą [[Zgaszona]] i umieszcza ją w połączonej lokalizacji.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "10623",
+        "name": "Przyczajony koszmar",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (3). Ten test dostaje +2 do poziomu trudności, jeśli twoja lokalizacja ma cechę [[Mrok]]. Jeśli test zakończy się porażką, musisz wybrać jedno:\n- Otrzymujesz 2 obrażenia.\n- Znajdź wroga w pościgu z najwyższą wartością walki i rozstaw go w zwarciu z tobą.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "10624",
+        "name": "Skradzione światło",
+        "text": "Zagrożenie.\n<b>Odkrycie</b> – Musisz zdecydować <i>(wybierz jedno)</i>:\n- Umieść na obecnej tajemnicy 1 żeton zagłady. Ten efekt może spowodować postęp tajemnicy.\n- Odwróć Latarnię z Doliny na jej stronę z cechą [[Zgaszona]]. Umieść Latarnię z Doliny w pustej lokalizacji najbardziej oddalonej od wszystkich badaczy.",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "10625",
+        "name": "Tropiąca hybryda",
+        "text": "Łowca. Czujny.\nX to obecny poziom ciemności.\n<b>Polowanie</b> – Tylko badacz z Latarnią z Doliny.\n<b>Wymuszony</b> – Po tym, jak Tropiąca hybryda zaatakuje cię, jeśli kontrolujesz Latarnię z Doliny: odwróć Latarnię z Doliny na jej stronę z cechą [[Zgaszona]] i umieść ją w twojej lokalizacji.",
+        "traits": "Stworzenie. Potwór. Zmutowany."
+    },
+    {
+        "code": "10626",
+        "name": "Najdłuższa noc",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to połowa liczby żetonów zagłady w grze, zaokrąglona do góry.\n[cultist]: –2. Umieść 1 przeszkodę w twojej lokalizacji.\n[tablet]: –1. Odkryj nowy żeton. Jeśli test zakończy się porażką, najbliższy wróg przygotowuje się, porusza się i atakuje tak, jakby trwała faza wrogów.\n[elder_thing]: –4. Jeśli test zakończy się porażką, usuń 1 przeszkodę, przynętę lub pułapkę z twojej lokalizacji.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to liczba żetonów zagłady w grze.\n[cultist]: –3. Jeśli test zakończy się sukcesem, umieść 1 przeszkodę w twojej lokalizacji.\n[tablet]: –4. Najbliższy wróg przygotowuje się, porusza się i atakuje tak, jakby trwała faza wrogów.\n[elder_thing]: –5. Usuń 1 przeszkodę, przynętę lub pułapkę z twojej lokalizacji."
+    },
+    {
+        "code": "10627",
+        "name": "Przeszkody, przynęty i pułapki",
+        "text": "Efekty żetonów\nWrogowie, którzy ignorują efekty żetonu, nie aktywują jego zdolności <b>Wymuszony</b>.\n<i>Zasób</i> <b>Wymuszony</b> – Kiedy wróg miałby poruszyć się w wyniku działania słowa kluczowego i pomiędzy jego lokalizacją a lokalizacją, do której się porusza, znajduje się 1 lub więcej przeszkód: usuń 1 z tych przeszkód. Anuluj efekty ruchu.\n<i>Przerażenie</i> <b>Wymuszony</b> – Kiedy wróg wchodzi do lokalizacji z przynętą: usuń daną przynętę. Zadaj 1 obrażenie danemu wrogowi, uwolnij go ze zwarcia z każdym badaczem i wyczerp go. Dany wróg nie może zostać przygotowany do końca rundy.\n<i>Obrażenie</i> <b>Wymuszony</b> – Kiedy wróg wchodzi do lokalizacji z pułapką: usuń daną pułapkę. Zadaj 2 obrażenia danemu wrogowi."
+    },
+    {
+        "code": "10628",
+        "flavor": "Waszą jedyną nadzieją jest dotrwać do świtu.",
+        "name": "Szturm",
+        "text": "Kiedy sprawdzasz próg zagłady, żetony zagłady na kartach innych niż ta tajemnica należy odjąć od łącznej liczby żetonów zagłady w grze, zamiast je dodawać.\n<b>Wymuszony</b> – Kiedy efekt karty miałby umieścić żeton zagłady na tajemnicy: zamiast tego umieść go na atucie fabularnym Zniewoleni.\n<b>Wymuszony</b> – Po tym, jak żeton zagłady zostanie umieszczony na tej tajemnicy: w kolejności graczy każdy badacz dobiera kartę z wierzchu talii wrogów.",
+        "back_name": "Ostateczne poświęcenie",
+        "back_flavor": "Pierwsze promienie brzasku malują na niebie smugi fioletu i szkarłatu, tłumiąc gwiazdy. Gdy stajecie twarzą w twarz z nadchodzącym świtem, ze stosu zmasakrowanych zwłok wyłania się potworność, która rusza w waszą stronę. Nie macie wiele czasu na reakcję!",
+        "back_text": "Główny badacz musi zdecydować (wybiera jedno):\n- Każdy niepokonany badacz otrzymuje 1 punkt traumy psychicznej.\n- Wybierz mieszkańca pod kontrolą dowolnego badacza. Dany mieszkaniec staje pomiędzy wami a potwornością, poświęcając się dla was. W Dzienniku kampanii wykreśl imię wybranego mieszkańca. W Notatkach danego mieszkańca zanotuj, że <i>(imię) poświęcił się dla badaczy</i>.\nSpowoduj postęp aktu."
+    },
+    {
+        "code": "10629",
+        "flavor": "Musicie ochronić zniewolonych!",
+        "name": "Najdłuższa noc",
+        "text": "[fast] Podczas twojej tury wydaj 1 żeton wskazówki: umieść 1 przeszkodę, przynętę lub pułapkę w twojej lokalizacji.\n[action]: <b>Rezygnacja.</b> Następnie, jeśli każdy niepokonany badacz zrezygnował, <b>(→Z3)</b> <i>(strona 50)</i>.\n<b>Cel</b> – Przetrwajcie noc i ochrońcie tak wielu zniewolonych, jak to możliwe. <i>(Nie powodujcie postępu talii, dopóki gra was o to nie poprosi).</i>",
+        "back_name": "O mały włos",
+        "back_text": "<b>Jeśli na Zniewolonych znajduje się 4 lub mniej obrażeń:</b>\n<blockquote><i>Choć wydawało się, że ataki istot trwały w nieskończoność, stosunkowo niewielu zniewolonych zostało rannych. Gdy badacie strzaskane wnętrze domu, niektórzy z nich łkają, tuląc twarz w dłonie, inni zaś patrzą na was oskarżycielsko. Jak ich przekonać, że warto było ocalić im życie?</i></blockquote>\n<b>(→Z1)</b> <i>(strona 50)</i>.\n<hr>\n<b>W przeciwnym razie:</b>\n<blockquote><i>Farma przypomina kostnicę wyściełaną krwią i wnętrznościami. W czasie napaści wielu zniewolonych wbiegło z krzykiem wprost w paszcze potworności. Świt rozświetla scenę, która będzie nawiedzać was w snach.</i></blockquote>\n<b>(→Z2)</b> <i>(strona 50)</i>."
+    },
+    {
+        "code": "10630",
+        "name": "Dom na farmie",
+        "text": "Dom na farmie nie może mieć dołączonych kart gracza, pułapek ani przynęt.\n[fast] Podczas twojej tury wydaj 1 [per_investigator] żetonów zasobów: <b>Ruch</b> <i>(do połączonej lokalizacji)</i>.\n[action]: Zyskujesz 1 żeton wskazówki <i>(z puli żetonów)</i>. (Limit grupowy raz na rundę).",
+        "traits": "Sanktuarium.",
+        "back_flavor": "Cała farma wyglądała szokująco – trawa spopielała i uschła, zwiędłe liście leżały rozsypane po ziemi, kruche resztki winorośli zwisały ze starych murów i szczytów...\n– H. P. Lovecraft, Kolor z przestworzy",
+        "back_text": "Dom na farmie nie może mieć dołączonych kart gracza, pułapek ani przynęt."
+    },
+    {
+        "code": "10631",
+        "name": "Skład mleka",
+        "text": "[reaction] Kiedy miałbyś umieścić przynętę lub pułapkę na Składzie mleka: zamiast tego umieść ją w sąsiedniej lokalizacji.\n[action]: Dobierz 1 odłożoną na bok kartę podstępu Pali się!. Wtasuj 1 kopię odłożonej na bok karty podstępu Pali się! do talii spotkań. (Limit raz na rundę).",
+        "traits": "Farma.",
+        "back_name": "Farma Atwoodów",
+        "back_flavor": "Stara farma jest pełna śmieci, wyschniętych ciał zwierząt gospodarskich, zgniłej paszy i zardzewiałego sprzętu rolniczego."
+    },
+    {
+        "code": "10632",
+        "flavor": "Wszystkie winogrona są zupełnie wyschnięte i pękają przy dotknięciu niczym purchawki.",
+        "name": "Winnica",
+        "text": "[fast] Podczas twojej tury: wejdź w zwarcie z wrogiem w Winnicy. (Limit raz na turę).\n<b>Wymuszony</b> – Kiedy wróg wchodzi do Winnicy: wylecz z niego 1 obrażenie.",
+        "traits": "Farma.",
+        "back_name": "Farma Atwoodów",
+        "back_flavor": "Stara farma jest pełna śmieci, wyschniętych ciał zwierząt gospodarskich, zgniłej paszy i zardzewiałego sprzętu rolniczego."
+    },
+    {
+        "code": "10633",
+        "name": "Kurnik",
+        "text": "Dopóki w Kurniku znajduje się przynęta, ta lokalizacja dostaje –2 do wartości zasłony.\nKażdy wróg znajdujący się w Kurniku dostaje +1 do walki i +1 do wymykania się.\n[action]: Dobierz 1 odłożoną na bok kartę podstępu Pali się!. Wtasuj 1 kopię odłożonej na bok karty podstępu Pali się! do talii spotkań. (Limit raz na rundę).",
+        "traits": "Farma.",
+        "back_name": "Farma Atwoodów",
+        "back_flavor": "Stara farma jest pełna śmieci, wyschniętych ciał zwierząt gospodarskich, zgniłej paszy i zardzewiałego sprzętu rolniczego."
+    },
+    {
+        "code": "10634",
+        "flavor": "Obora wygląda, jakby w każdej chwili mogła się zawalić.",
+        "name": "Obora",
+        "text": "Wrogowie znajdujący się w Oborze dostają +1 do wartości obrażeń.\n<b>Wymuszony</b> – Kiedy Obora zostanie odkryta: umieść odłożony na bok atut fabularny Ajax w tej lokalizacji <b>([codex] Ω)</b>.",
+        "traits": "Farma.",
+        "back_name": "Farma Atwoodów",
+        "back_flavor": "Stara farma jest pełna śmieci, wyschniętych ciał zwierząt gospodarskich, zgniłej paszy i zardzewiałego sprzętu rolniczego."
+    },
+    {
+        "code": "10635",
+        "name": "Pastwisko",
+        "text": "[fast] Podczas twojej tury, jeśli na Pastwisku znajduje się pułapka: <b>Ruch</b> <i>(do połączonej lokalizacji)</i>.\n<b>Wymuszony</b> – Po tym, jak przygotowany, niebędący w zwarciu wróg porusza się na Pastwisko w wyniku działania słowa kluczowego, jeśli na Pastwisku nie ma żadnych przeszkód: ponownie rozpatrz dane słowo kluczowe.",
+        "traits": "Farma.",
+        "back_name": "Farma Atwoodów",
+        "back_flavor": "Stara farma jest pełna śmieci, wyschniętych ciał zwierząt gospodarskich, zgniłej paszy i zardzewiałego sprzętu rolniczego."
+    },
+    {
+        "code": "10636",
+        "name": "Pole uprawne",
+        "subname": "Skrwawione ścieżki",
+        "text": "[action]: Porusz wroga do połączonej lokalizacji. (Limit grupowy raz na grę).\n[reaction] Po tym, jak odkryjesz ostatni żeton wskazówki z tej lokalizacji: wylecz 2 obrażenia ze Zniewolonych. (Limit grupowy raz na grę).",
+        "traits": "Pole. Zaraza.",
+        "back_flavor": "Poszarzały, zaczęły wykazywać przedziwną kruchość.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10637",
+        "name": "Pole uprawne",
+        "subname": "Spustoszone wzniesienie",
+        "text": "[fast] Podczas twojej tury: podejrzyj 1 [per_investigator] kart z wierzchu talii wrogów. Odrzuć dowolną liczbę z nich, a pozostałe umieść z powrotem na wierzchu w dowolnej kolejności. (Limit grupowy raz na grę).",
+        "traits": "Pole. Zaraza.",
+        "back_flavor": "Poszarzały, zaczęły wykazywać przedziwną kruchość.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10638",
+        "name": "Pole uprawne",
+        "subname": "Zniszczone pole kukurydzy",
+        "text": "[reaction] Po tym, jak odkryjesz ostatni żeton wskazówki z tej lokalizacji: umieść 1 przeszkodę w tej lokalizacji.\n[fast] Podczas twojej tury: wybierz przeszkodę w dowolnej lokalizacji i porusz ją na dowolną inną lokalizację. (Limit raz na turę).",
+        "traits": "Pole. Zaraza.",
+        "back_flavor": "Poszarzały, zaczęły wykazywać przedziwną kruchość.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10639",
+        "name": "Pole uprawne",
+        "subname": "Spalony pagórek",
+        "text": "[reaction] Po tym, jak odkryjesz ostatni żeton wskazówki z tej lokalizacji: umieść 1 pułapkę w tej lokalizacji.\n[fast] Podczas twojej tury: wybierz pułapkę w dowolnej lokalizacji i porusz ją na dowolną inną lokalizację. (Limit raz na turę).",
+        "traits": "Pole. Zaraza.",
+        "back_flavor": "Poszarzały, zaczęły wykazywać przedziwną kruchość.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10640",
+        "name": "Pole uprawne",
+        "subname": "Zmarnowane plony",
+        "text": "[reaction] Po tym, jak odkryjesz ostatni żeton wskazówki z tej lokalizacji: umieść 1 przynętę w tej lokalizacji.\n[fast] Podczas twojej tury: wybierz przynętę w dowolnej lokalizacji i porusz ją na dowolną inną lokalizację. (Limit raz na turę).",
+        "traits": "Pole. Zaraza.",
+        "back_flavor": "Poszarzały, zaczęły wykazywać przedziwną kruchość.\n– H. P. Lovecraft, Kolor z przestworzy"
+    },
+    {
+        "code": "10641",
+        "name": "Zniewoleni",
+        "subname": "Dzieci Gwiazd",
+        "text": "Podczas fazy wrogów każdy przygotowany, niebędący w zwarciu wróg w Domu na farmie atakuje, tak jakby był w zwarciu ze Zniewolonymi. Punkty przerażenia zadane w ten sposób Zniewolonym są zamiast tego zadawane jako obrażenia.\n<b>Wymuszony</b> – Kiedy atut fabularny Zniewoleni zostanie pokonany: <b>(→Z3)</b> <i>(strona 50)</i>.",
+        "traits": "Niewinny. Zmutowany."
+    },
+    {
+        "code": "10642",
+        "name": "Ajax",
+        "subname": "Wierny wierzchowiec",
+        "text": "Twoja pierwsza akcja w każdej rundzie nie wywołuje ataków towarzyszących.\n[action] Wyczerp Ajaxa: <b>Ruch.</b> Porusz się dwa razy albo wybierz dowolną lokalizację z cechą [[Pole]] i porusz się na nią.\n[action] Jeśli Ajax znajduje się w twojej lokalizacji: przejmij nad nim kontrolę. Tę zdolność może aktywować dowolny badacz w lokalizacji Ajaxa.",
+        "traits": "Sprzymierzeniec. Stworzenie.",
+        "slot": "Sprzymierzeniec"
+    },
+    {
+        "code": "10643",
+        "name": "Hybryda niedźwiedzia",
+        "subname": "Wygłodniałe wynaturzenie",
+        "text": "Łowca. Masywny. Mściwy.\n<b>Polowanie</b> – Główny badacz.\nHybryda niedźwiedzia dostaje +3 [per_investigator] do wytrzymałości i ignoruje przeszkody i przynęty.\nDopóki ten wróg się porusza, wszystkie lokalizacje z cechą [[Pole]] są uznawane za połączone ze sobą.",
+        "traits": "Stworzenie. Potwór. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10644a",
+        "name": "Liniejąca hybryda",
+        "text": "<b>Rozstawienie</b> – Pole uprawne (wschodnie).\nPowściągliwy. Wędrujący (Dom na farmie).\nLiniejąca hybryda ignoruje przeszkody.\n<b>Wymuszony</b> – Kiedy Liniejąca hybryda miałaby otrzymać dowolną liczbę obrażeń: zmniejsz ich liczbę do 1.",
+        "traits": "Stworzenie. Potwór. Zmutowany."
+    },
+    {
+        "code": "10644b",
+        "name": "Liniejąca hybryda",
+        "text": "<b>Rozstawienie</b> – Pole uprawne (południowe).\nPowściągliwy. Wędrujący (Dom na farmie).\nLiniejąca hybryda ignoruje przeszkody.\n<b>Wymuszony</b> – Kiedy Liniejąca hybryda miałaby otrzymać dowolną liczbę obrażeń: zmniejsz ich liczbę do 1.",
+        "traits": "Stworzenie. Potwór. Zmutowany."
+    },
+    {
+        "code": "10644c",
+        "name": "Liniejąca hybryda",
+        "text": "<b>Rozstawienie</b> – Pole uprawne (zachodnie).\nPowściągliwy. Wędrujący (Dom na farmie).\nLiniejąca hybryda ignoruje przeszkody.\n<b>Wymuszony</b> – Kiedy Liniejąca hybryda miałaby otrzymać dowolną liczbę obrażeń: zmniejsz ich liczbę do 1.",
+        "traits": "Stworzenie. Potwór. Zmutowany."
+    },
+    {
+        "code": "10645a",
+        "flavor": "...o dziwo, istota nie wyła. Ona się śmiała.\n– Dr Rosa Marquez, <i>Dziennik grupy badawczej, 1926</i>",
+        "name": "Hybryda wilka",
+        "text": "<b>Rozstawienie</b> – Pole uprawne (północne).\nMściwy. Wędrujący (Dom na farmie).\n<b>Wymuszony</b> – Po tym, jak Hybryda wilka zaatakuje: wylecz z niej 1 obrażenie.",
+        "traits": "Stworzenie. Potwór. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10645b",
+        "flavor": "...o dziwo, istota nie wyła. Ona się śmiała.\n– Dr Rosa Marquez, <i>Dziennik grupy badawczej, 1926</i>",
+        "name": "Hybryda wilka",
+        "text": "<b>Rozstawienie</b> – Pole uprawne (wschodnie).\nMściwy. Wędrujący (Dom na farmie).\n<b>Wymuszony</b> – Po tym, jak Hybryda wilka zaatakuje: wylecz z niej 1 obrażenie.",
+        "traits": "Stworzenie. Potwór. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10645c",
+        "flavor": "...o dziwo, istota nie wyła. Ona się śmiała.\n– Dr Rosa Marquez, <i>Dziennik grupy badawczej, 1926</i>",
+        "name": "Hybryda wilka",
+        "text": "<b>Rozstawienie</b> – Pole uprawne (południowe).\nMściwy. Wędrujący (Dom na farmie).\n<b>Wymuszony</b> – Po tym, jak Hybryda wilka zaatakuje: wylecz z niej 1 obrażenie.",
+        "traits": "Stworzenie. Potwór. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10646",
+        "flavor": "Przypuszczam, że tak jak każda koza żywi się wszystkim.\n– Dr Rosa Marquez, <i>Dziennik grupy badawczej, 1926</i>",
+        "name": "Hybryda kozła",
+        "text": "<b>Rozstawienie</b> – lokalizacja Pole uprawne z najmniejszą liczbą wrogów.\nCzujny. Wędrujący (Dom na farmie).\nHybryda kozła ignoruje przynęty.",
+        "traits": "Stworzenie. Potwór. Zmutowany. Elitarny."
+    },
+    {
+        "code": "10647a",
+        "name": "Hybryda konia",
+        "text": "<b>Rozstawienie</b> – Pole uprawne (północne).\nWędrujący (Dom na farmie).\nHybryda konia ignoruje pułapki.\n<b>Wymuszony</b> – Kiedy Hybryda konia miałaby otrzymać dowolną liczbę obrażeń: zmniejsz ich liczbę do 1.",
+        "traits": "Stworzenie. Potwór. Zmutowany."
+    },
+    {
+        "code": "10647b",
+        "name": "Hybryda konia",
+        "text": "<b>Rozstawienie</b> – Pole uprawne (wschodnie).\nWędrujący (Dom na farmie).\nHybryda konia ignoruje pułapki.\n<b>Wymuszony</b> – Kiedy Hybryda konia miałaby otrzymać dowolną liczbę obrażeń: zmniejsz ich liczbę do 1.",
+        "traits": "Stworzenie. Potwór. Zmutowany."
+    },
+    {
+        "code": "10647c",
+        "name": "Hybryda konia",
+        "text": "<b>Rozstawienie</b> – Pole uprawne (zachodnie).\nWędrujący (Dom na farmie).\nHybryda konia ignoruje pułapki.\n<b>Wymuszony</b> – Kiedy Hybryda konia miałaby otrzymać dowolną liczbę obrażeń: zmniejsz ich liczbę do 1.",
+        "traits": "Stworzenie. Potwór. Zmutowany."
+    },
+    {
+        "code": "10648",
+        "name": "Pełzająca hybryda",
+        "text": "<b>Rozstawienie</b> – lokalizacja Pole uprawne z największą liczbą wrogów.\nPowściągliwy. Wędrujący (Dom na farmie).\nPełzająca hybryda ignoruje przeszkody, przynęty, pułapki i obrażenia z kart podstępu Pali się!.",
+        "traits": "Stworzenie. Potwór. Zmutowany."
+    },
+    {
+        "code": "10649",
+        "name": "Niekończąca się noc",
+        "text": "Zagrożenie.\n<b>Odkrycie</b> – Musisz zdecydować (wybierz jedno):\n- Usuń 1 żeton zagłady z tajemnicy.\n- Zadaj 2 obrażenia atutowi fabularnemu Zniewoleni.\n- Otrzymujesz 3 bezpośrednie obrażenia i 3 bezpośrednie punkty przerażenia.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "10650",
+        "name": "Wtargnięcie",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (X). X to połowa liczby żetonów zagłady w grze, zaokrąglona do góry. Za każdy punkt, o który twój test zakończył się porażką, wybierz innego wroga z cechą [[Zmutowany]] znajdującego się najbliżej Domu na farmie i przygotuj go. Każdy wybrany wróg porusza się, wchodzi w zwarcie i atakuje tak, jakby trwała faza wrogów.",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "10651",
+        "name": "Los Doliny",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to o 1 więcej niż numer obecnego aktu.\n[cultist]: –4. Jeśli test zakończy się porażką, odrzuć 1 losową kartę z twojej ręki.\n[tablet]: –5. Możesz umieścić 1 żeton zagłady na twojej karcie badacza, aby zamiast tego traktować modyfikator tego żetonu jako 0.\n[elder_thing]: –2. Jeśli to walka z Kosmicznym wysłannikiem lub próba wymknięcia się mu, odkryj nowy żeton.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to liczba wrogów z cechą [[Kolor]] w grze.\n[cultist]: –6. Odrzuć 1 losową kartę z twojej ręki.\n[tablet]: –8. Możesz umieścić 1 żeton zagłady na twojej karcie badacza, aby zamiast tego traktować modyfikator tego żetonu jako –3.\n[elder_thing]: –5. Jeśli to walka z Kosmicznym wysłannikiem lub próba wymknięcia się mu, zamiast tego test automatycznie kończy się porażką."
+    },
+    {
+        "code": "10652",
+        "flavor": "W wirującym dymie migocze jakiś blady kształt.",
+        "name": "Cisza",
+        "text": "Jeśli patrzysz na wroga Kosmicznego wysłannika przez dłużej niż 15 sekund na raz, <b>oszalałeś</b>.\n<b>Wymuszony</b> – Kiedy miałbyś dobrać 1 lub więcej kart z talii spotkań: zamiast tego odkrywaj karty ze spodu Otchłani, dopóki nie odkryjesz karty z rewersem karty spotkania, i dobierz ją <i>(wszystkie inne odkryte karty umieść na wierzchu Otchłani)</i>.",
+        "back_name": "Zanikanie umysłu",
+        "back_flavor": "Słyszycie w głowach szepty, mówiące obcym językiem składającym się ze stuków i brzęków oraz dziwnej, melodyjnej muzyki. Brzmi to znajomo. Z wirującej mgły wyłania się nieostry kształt i sięga w waszą stronę. Kiedy czujecie, że wasze umysły zaczyna wypełniać pustka, nie możecie powstrzymać się od śmiechu. O czym właściwie zapomnieliście? Widocznie nie było to nic ważnego.",
+        "back_text": "Każdy badacz wykonuje test [willpower] lub [intellect] (4). Za każdy punkt, o który test danego badacza zakończył się porażką, musi on otrzymać 1 punkt przerażenia albo wtasować wierzchnią kartę ze swojej talii do Otchłani."
+    },
+    {
+        "code": "10653",
+        "flavor": "Koszmarne kształty łączą się we mgle.",
+        "name": "Miazmaty",
+        "text": "Jeśli patrzysz na wroga Kosmicznego wysłannika przez dłużej niż 15 sekund na raz, <b>oszalałeś</b>.\n<b>Wymuszony</b> – Kiedy miałbyś dobrać 1 lub więcej kart z talii spotkań: zamiast tego odkrywaj karty ze spodu Otchłani, dopóki nie odkryjesz karty z rewersem karty spotkania, i dobierz ją <i>(wszystkie inne odkryte karty umieść na wierzchu Otchłani)</i>.",
+        "back_name": "Zanikanie jaźni",
+        "back_flavor": "Z ziemi unoszą się opary, łącząc się w surowe, materialne kształty. Postrzępiony, krystaliczny kształt wystrzeliwuje z ziemi, aż przewracacie się z oszołomienia. Im dłużej wdychacie trujący gaz, tym słabiej się czujecie. To coś wysysa z was życie i energię.",
+        "back_text": "Każdy badacz wykonuje test [combat] lub [agility] (4). Za każdy punkt, o który test danego badacza zakończył się porażką, musi on otrzymać 1 obrażenie albo wtasować wierzchnią kartę ze swojej talii do Otchłani."
+    },
+    {
+        "code": "10654",
+        "flavor": "Twój wzrok załamuje się niczym odbicie w potłuczonym szkle.",
+        "name": "Spirala",
+        "text": "Jeśli patrzysz na wroga Kosmicznego wysłannika przez dłużej niż 15 sekund na raz, <b>oszalałeś</b>.\n<b>Wymuszony</b> – Kiedy miałbyś dobrać 1 lub więcej kart z talii spotkań: zamiast tego odkrywaj karty ze spodu Otchłani, dopóki nie odkryjesz karty z rewersem karty spotkania, i dobierz ją <i>(wszystkie inne odkryte karty umieść na wierzchu Otchłani)</i>.",
+        "back_name": "Wasze święto",
+        "back_flavor": "Tętniące powietrze zamiera, a następnie przyjmuje kształt niezliczonych twarzy, kształtów i form. Z trudem łapiecie oddech, gdy powietrze jest wysysane z waszych płuc wprost w słup światła. Jasność wznosi się w nocne niebo niczym cofająca się spadająca gwiazda, zamieniając wszystko wokół was w pył. Drzewa więdną i wysychają, a uciekające dzikie zwierzęta zamieniają się w same kości i popiół. Wasze ciała przemieniają się w gaz i unoszą w stronę oślepiającego blasku wraz ze wszystkim innym na Wyspie Hemlock.\nPoznaliście swoje miejsce w nieskończoności.",
+        "back_text": "Wszystko na Wyspie Hemlock zostało przeobrażone w czasie wielkiego wstąpienia. Każdy badacz zostaje <b>pożarty</b> przez Kolor z przestworzy <i>(zostaje</i> <b>zabity</b><i>)</i>."
+    },
+    {
+        "code": "10655",
+        "flavor": "Cze mUt uTA k ja Sn 0c zYj aś nIĘ?",
+        "name": "Zniszczone wspomnienia",
+        "text": "[reaction] Po tym, jak podczas twojej tury twój test umiejętności w lokalizacji z cechą [[Leże]] zakończy się sukcesem: odkryj karty ze spodu Otchłani za każdy punkt, o który test zakończył się sukcesem. Dobierz 1 z nich, potasuj pozostałe i umieść je na wierzchu Otchłani.\n[fast] Wydaj 1 żeton wskazówki: dostajesz +2 do wartości umiejętności do tego testu umiejętności.\n<b>Cel</b> – Jeśli każdy gracz ma swoją „prawdziwą” kartę badacza, talia postępuje.",
+        "back_name": "Ex Nihilo",
+        "back_flavor": "Kiedy przytomniejecie, patrzycie wysoko w górę na rozgwieżdżone niebo i krwistoczerwony księżyc. Być może uda wam się znaleźć ścieżkę prowadzącą z powrotem na powierzchnię.",
+        "back_text": "Umieść żetony wskazówek na każdej odkrytej lokalizacji do jej wartości wskazówek.\nSprawdź Dziennik kampanii i zbierz odłożony na bok zestaw spotkań <i>Mieszkańcy</i> i odłożone na bok lokalizacje z cechą [[Jaskinia]].\n- Matka Rachel została <b>pożarta</b>. Wykreśl imię Matki Rachel.\n- Wtasuj do Otchłani każdego mieszkańca, którego imię zostało wykreślone, oraz każdą lokalizację z cechą [[Jaskinia]].\n- Każdy badacz może wybrać 1 mieszkańca ze stopniem zażyłości 4 lub wyższym i umieścić go w grze pod swoją kontrolą, stroną z atutem do góry.\n- Odłóż na bok, poza grę wszystkie pozostałe karty z zestawu spotkań <i>Mieszkańcy</i>."
+    },
+    {
+        "code": "10656",
+        "flavor": "Musicie znaleźć drogę powrotną do Doliny!",
+        "name": "Utracone ja",
+        "text": "[reaction] Po tym, jak podczas twojej tury twój test umiejętności w lokalizacji z cechą [[Leże]] zakończy się sukcesem: odkryj karty ze spodu Otchłani za każdy punkt, o który test zakończył się sukcesem. Dobierz 1 z nich, potasuj pozostałe i umieść je na wierzchu Otchłani.\n[fast] Wydaj 1 żeton wskazówki: dostajesz +2 do wartości umiejętności do tego testu umiejętności.\n<b>Cel</b> – Na końcu rundy, jeśli w grze znajduje się 3 lub więcej odkrytych lokalizacji z cechą [[Jaskinia]] bez żadnych żetonów wskazówek, talia postępuje.",
+        "back_name": "Nieuchronny wybór",
+        "back_flavor": "Dr Marquez wskazuje na wąską półkę skalną, która prowadzi z powrotem na powierzchnię. Mając wolną drogę wyjścia z lśniącej jaskini, musicie zastanowić się, co dalej.",
+        "back_text": "Każdy badacz traci wszystkie swoje żetony wskazówek.\nSprawdź Dziennik kampanii i przejdź do <b>Antraktu scenariusza: Los Doliny</b> <i>(strona 64)</i>. Badacze muszą zdecydować na temat swoich dalszych poczynań (wybierają jedno):\n- „Zakończmy to”. (Możecie wybrać tę opcję tylko, jeśli <i>dr Marquez ma przeczucie</i> <b>oraz</b> <i>dr Marquez ma plan</i>. Możecie wybrać tę opcję również, jeśli <i>Gideon dokończył historię</i> Annabelle Lee). Przejdź do <b>Los Doliny 1</b>.\n- „Ocalmy Dolinę!” (Możecie wybrać tę opcję tylko, jeśli <i>Hemlockowie zawarli rozejm</i> i/lub <i>rodzina Petersów znów jest razem</i>). Przejdź do <b>Los Doliny 2</b>.\n- „Spalmy to wszystko”. (Możecie wybrać tę opcję tylko, jeśli <i>Dolina jest pełna fajerwerków</i>). Przejdź do <b>Los Doliny 3</b>.\n- „Ratujmy siebie”. Przejdź do <b>Los Doliny 4</b>."
+    },
+    {
+        "code": "10657",
+        "flavor": "Dr Marquez potrzebuje waszej pomocy, aby uratować Dolinę!",
+        "name": "Los Doliny (w. I)",
+        "text": "[reaction] Po tym, jak podczas twojej tury twój test umiejętności w lokalizacji z cechą [[Leże]] zakończy się sukcesem: odkryj karty ze spodu Otchłani za każdy punkt, o który test zakończył się sukcesem. Dobierz każdą jednostronną kartę wroga odkrytą w wyniku tego efektu. Usuń pozostałe odkryte karty z gry.\n[fast] Wydaj 1 żeton wskazówki: dostajesz +2 do wartości umiejętności do tego testu umiejętności.\n<b>Cel</b> – Na koniec rundy, jeśli każdy ocalały badacz znajduje się w Otchłani, badacze mogą wydać, jako grupa, wymaganą liczbę żetonów wskazówek, aby spowodować postęp talii.",
+        "back_name": "Ad Nihilum",
+        "back_flavor": "Stoicie obok dr Marquez u podnóża sterty wysuszonych ciał. Otchłań nad wami migocze w nieruchomym, zimnym powietrzu. Zamglony, humanoidalny kształt sięga w waszą stronę, gdy jasność ponownie rozbłyskuje, oślepiając was. „Nie jest dobrze. Musimy to przerwać. Nakarmić to czymś, czego nie może «strawić»” – mówi rozsądnie dr Marquez. Wręcza wam swoją torbę wypełnioną notatkami z badań i próbkami. „Chcę, żebyście to wzięli”. Pytacie, dlaczego. „Ktoś musi opowiedzieć drowi Armitage’owi historię tego...” – jej oczy zwężają się, gdy wpatruje się w opalizujący blask. – „...tego koloru z przestworzy”.",
+        "back_text": "Badacze muszą wybrać jedną z opcji:\n- Pozwalacie dr Marquez zrealizować jej plan <b>(→Z1)</b> <i>(strona 66)</i>.\n- Zróbcie to sami <b>(→Z2)</b> <i>(strona 67)</i>. (Możecie wybrać tę opcję tylko, jeśli dowolny badacz kontroluje atut fabularny Pryzmatyczny odłamek)."
+    },
+    {
+        "code": "10658",
+        "flavor": "Będziecie musieli przemówić oszalałym mieszkańcom do rozsądku siłą argumentów... lub argumentem siły.",
+        "name": "Los Doliny (w. II)",
+        "text": "[action] Wybierz i odrzuć 1 kartę z twojej ręki: <b>Pertraktacje.</b> Wykonaj test [willpower] lub [intellect] (3). Jeśli test zakończy się sukcesem, dobierz kartę z cechą [[Mieszkaniec]] znajdującą się pod twoją lokalizacją, stroną z wrogiem do góry. Możesz wydać 1 [per_investigator] żetonów wskazówek, aby umieścić ją w grze wyczerpaną.\n<b>Cel</b> – Jeśli nie ma żadnych wrogów z cechą [[Mieszkaniec]] pod lokalizacjami ani w grze, możecie wydać, jako grupa, wymaganą liczbę żetonów wskazówek, aby spowodować postęp talii.",
+        "back_name": "Do latarni!",
+        "back_flavor": "„Do furgonetki!” – mieszkaniec macha do tłumu oszołomionych miejscowych, wskazując na pojazd. Pozostali ocalali wciskają się na tył wozu albo wsiadają na stare rowery, po czym ruszają krętą ścieżką na południe. Gdy mijacie zrujnowany port, z centrum wioski unosi się słup czystego światła, po którym pozostaje tłusta, lepka chmura. Grupa ocalałych chroni się w południowej latarni tuż przed tym, jak fala uderzeniowa gorącego powietrza przetacza się przez wyspę z siłą huraganu.",
+        "back_text": "<b>(→Z3)</b> <i>(strona 67)</i>."
+    },
+    {
+        "code": "10659",
+        "flavor": "Waszą jedyną nadzieją na powstrzymanie tego jest spalenie całej przeklętej wyspy. Każdego jej skrawka.",
+        "name": "Los Doliny (w. III)",
+        "text": "[action] Wydaj X [per_investigator] żetonów wskazówek: umieść X żetonów zasobów na twojej lokalizacji, jako podpałka (możesz wydać 5 żetonów zasobów lub odrzucić kontrolowany przez ciebie atut z cechą [[Przedmiot]], aby umieścić 1 dodatkową podpałkę).\n[action] Jeśli na twojej lokalizacji znajdują się podpałki w liczbie równej lub większej niż jej wartość zasłony, usuń z niej wszystkie podpałki: dobierz 1 odłożoną na bok kartę podstępu Pali się!. (Limit grupowy raz na lokalizację).\n<b>Cel</b> – Kiedy runda dobiega końca, jeśli w grze jest 5 kopii Pali się!, talia natychmiast postępuje.",
+        "back_name": "W płomieniach",
+        "back_flavor": "Fajerwerki wystrzeliwują w niebo, gdy Dolinę Hemlock pochłaniają płomienie. Świst świateł i głośne trzaski niemal odwracają uwagę od niszczycielskiego piekła, które pożera krajobraz. Czerwone, żółte i niebieskie fajerwerki mkną w powietrze i eksplodują na tle nocnego nieba.\nRazem z dr Marquez dołączacie do nielicznych ocalałych i wyruszacie na południowy kraniec wyspy, aby schronić się w rozpadającej się latarni morskiej. Gdy patrzycie na piekło przez brudne okna, zauważacie, jak z centrum wioski unosi się cienki, szary snop światła, po czym mruga i gaśnie. Małe, fosforyzujące światło opada z powrotem do płomienia niczym spadająca gwiazda.",
+        "back_text": "<b>(→Z4)</b> <i>(strona 67)</i>."
+    },
+    {
+        "code": "10660",
+        "flavor": "Musicie uciekać i ratować życie!",
+        "name": "Los Doliny (w. IV)",
+        "text": "[action] Jeśli przynajmniej 5 z następujących stwierdzeń jest prawdą (<i>badacze znaleźli benzynę</i>, <i>badacze znaleźli furgonetkę Theo</i>, <i>droga jest wolna</i>, <i>odzyskano notatki badawcze</i>, <i>Bertie ucieka</i>, <i>znaleziono próbki</i>): <b>Rezygnacja.</b> Uciekacie z Doliny.\n<b>Cel</b> – Ujdźcie z życiem! Jeśli każdy niepokonany badacz zrezygnował, talia postępuje.",
+        "back_name": "To dopiero początek...",
+        "back_flavor": "Wraz z dr Marquez zbieracie nielicznych ocalałych i ładujecie ich do niebieskiej furgonetki Theo. Miejscowi wykrzykują wskazówki, jak powinniście jechać, i kierujecie się krętą drogą, do najbardziej wysuniętego na południe punktu wyspy. Wciąż trzęsąc się od adrenaliny, wraz z niewielką grupą chronicie się w rozpadającej się latarni morskiej.\nNim do niej wchodzicie, odwracacie się i widzicie coś, czego nigdy nie zapomnicie. Z centrum wioski unosi się słup czystego światła, otoczony tłustą, lepką chmurą. Fala uderzeniowa przetacza się po wyspie, a wy padacie na kolana z wyczerpania, jakby w jednej chwili skradziono wam wiele lat życia. Olśniewające światło, które wystrzeliwuje w górę przez stratosferę w kosmos, oszałamia was.",
+        "back_text": "<b>(→Z5)</b> <i>(strona 67)</i>."
+    },
+    {
+        "code": "10661",
+        "flavor": "Jam jest tobą ąbot tsej maJ",
+        "name": "Rozbita jaźń",
+        "subname": "Kim jesteś?",
+        "text": "Maksymalna liczba kart na twojej ręce jest zmniejszona o 3.\nX to liczba kart na twojej ręce (maks. 5).\n[reaction] Po tym, jak przeznaczysz kartę do testu umiejętności, który wykonujesz: podwój symbole umiejętności na danej karcie do końca tego testu. (Limit raz na test).\nEfekt [elder_sign]: +2. Możesz dobrać 1 kartę.",
+        "traits": "Rozbity."
+    },
+    {
+        "code": "10661b",
+        "name": "Stare wspomnienie",
+        "subname": "Resztki człowieczeństwa",
+        "text": "[reaction] Kiedy karta zostaje odkryta lub dobrana z Otchłani, wydaj, jako grupa, 1 [per_investigator] żetonów wskazówek i usuń Stare wspomnienie z gry: wybierz badacza, który dobierze daną kartę, albo anuluj efekt odkrycia danej karty i usuń ją z gry.",
+        "traits": "Stan. Wrodzona."
+    },
+    {
+        "code": "10662a",
+        "name": "Kosmiczny wysłannik",
+        "subname": "Otchłań",
+        "text": "Masywny.\nNie może wykonywać ataków towarzyszących.\n<b>Wymuszony</b> – Kiedy twój test walki lub wymykania się przeciwko temu wrogowi zakończy się sukcesem: zamiast zadawać mu obrażenia lub go wyczerpać, ten wróg nie atakuje podczas fazy wrogów w tej rundzie.",
+        "traits": "Wysłannik. Kolor. Elitarny."
+    },
+    {
+        "code": "10662b",
+        "name": "Kosmiczny wysłannik",
+        "subname": "Otchłań",
+        "text": "Masywny.\nKosmiczny wysłannik dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: każdy badacz wykonuje test [willpower] (100). Każdy badacz, którego test zakończy się porażką, zostaje pożarty <i>(zostaje</i> <b>zabity</b><i>)</i>.",
+        "traits": "Wysłannik. Rozbity. Elitarny."
+    },
+    {
+        "code": "10663a",
+        "name": "Kosmiczny wysłannik",
+        "subname": "Złudzenie",
+        "text": "Masywny. Mściwy.\nNie może wykonywać ataków towarzyszących.\n<b>Wymuszony</b> – Kiedy twój test walki lub wymykania się przeciwko temu wrogowi zakończy się sukcesem: zamiast zadawać mu obrażenia lub go wyczerpać, ten wróg nie atakuje podczas fazy wrogów w tej rundzie.",
+        "traits": "Wysłannik. Kolor. Elitarny."
+    },
+    {
+        "code": "10663b",
+        "name": "Kosmiczny wysłannik",
+        "subname": "Złudzenie",
+        "text": "Powściągliwy. Łowca. Mściwy.\n<b>Polowanie</b> – Najwyższa [combat].\n<b>Wymuszony</b> – Po tym, jak podczas testu umiejętności w tej lokalizacji odkryjesz żeton [elder_thing]: ten test automatycznie kończy się porażką albo ten wróg atakuje cię.",
+        "traits": "Wysłannik. Rozbity. Elitarny."
+    },
+    {
+        "code": "10664a",
+        "name": "Kosmiczny wysłannik",
+        "subname": "Miazmaty",
+        "text": "Masywny. Czujny.\nNie może wykonywać ataków towarzyszących.\n<b>Wymuszony</b> – Kiedy twój test walki lub wymykania się przeciwko temu wrogowi zakończy się sukcesem: zamiast zadawać mu obrażenia lub go wyczerpać, ten wróg nie atakuje podczas fazy wrogów w tej rundzie.",
+        "traits": "Wysłannik. Kolor. Elitarny."
+    },
+    {
+        "code": "10664b",
+        "name": "Kosmiczny wysłannik",
+        "subname": "Miazmaty",
+        "text": "Powściągliwy. Łowca. Czujny.\n<b>Polowanie</b> – Najwyższa [agility].\n<b>Wymuszony</b> – Po tym, jak podczas testu umiejętności w tej lokalizacji odkryjesz żeton [cultist]: ten test automatycznie kończy się porażką albo ten wróg atakuje cię.",
+        "traits": "Wysłannik. Rozbity. Elitarny."
+    },
+    {
+        "code": "10665a",
+        "name": "Kosmiczny wysłannik",
+        "subname": "Blask",
+        "text": "Masywny.\nNie może wykonywać ataków towarzyszących.\n<b>Wymuszony</b> – Kiedy twój test walki lub wymykania się przeciwko temu wrogowi zakończy się sukcesem: zamiast zadawać mu obrażenia lub go wyczerpać, ten wróg nie atakuje podczas fazy wrogów w tej rundzie.",
+        "traits": "Wysłannik. Kolor. Elitarny."
+    },
+    {
+        "code": "10665b",
+        "name": "Kosmiczny wysłannik",
+        "subname": "Blask",
+        "text": "Powściągliwy. Nieuchwytny. Łowca.\n<b>Polowanie</b> – Najwyższa [willpower].\n<b>Wymuszony</b> – Po tym, jak podczas testu umiejętności w tej lokalizacji odkryjesz żeton [tablet]: ten test automatycznie kończy się porażką albo ten wróg atakuje cię.",
+        "traits": "Wysłannik. Rozbity. Elitarny."
+    },
+    {
+        "code": "10666",
+        "name": "Lustrzane gniazdo",
+        "text": "Lustrzane gniazdo jest połączone z następną lokalizacją w kolejności ruchu wskazówek zegara oraz z następną lokalizacją w kolejności przeciwnej do ruchu wskazówek zegara.\n<b>Wymuszony</b> – Kiedy skończysz twoją turę w tej lokalizacji, jeśli w tej rundzie nie zakończyłeś sukcesem żadnego walki: musisz umieścić 1 z twoich żetonów wskazówek na tej lokalizacji albo odrzucić 1 losową kartę z twojej ręki.",
+        "traits": "Rozbity. Leże.",
+        "back_flavor": "Byłem słońcem, byłem słońcem świecącym w tym idealnym dniu, oświecającym i pełnym, a wszyscy leżeli pośród wysokiej trawy i przygotowywaliśmy się na wielkie wstąpienie, a ona mówiła i tłumaczyła nam, kim się staniemy, kim naprawdę jesteśmy...",
+        "back_text": "Lustrzane gniazdo jest połączone z następną lokalizacją w kolejności ruchu wskazówek zegara oraz z następną lokalizacją w kolejności przeciwnej do ruchu wskazówek zegara."
+    },
+    {
+        "code": "10667",
+        "name": "Lustrzane gniazdo",
+        "text": "Lustrzane gniazdo jest połączone z następną lokalizacją w kolejności ruchu wskazówek zegara oraz z następną lokalizacją w kolejności przeciwnej do ruchu wskazówek zegara.\n<b>Wymuszony</b> – Kiedy skończysz twoją turę w tej lokalizacji, jeśli w tej rundzie nie zakończyłeś sukcesem żadnego wymykania się: musisz umieścić 1 z twoich żetonów wskazówek na tej lokalizacji albo odrzucić 1 losową kartę z twojej ręki.",
+        "traits": "Rozbity. Leże.",
+        "back_flavor": "Byłem słońcem, byłem słońcem świecącym w tym idealnym dniu, oświecającym i pełnym, a wszyscy leżeli pośród wysokiej trawy i przygotowywaliśmy się na wielkie wstąpienie, a ona mówiła i tłumaczyła nam, kim się staniemy, kim naprawdę jesteśmy...",
+        "back_text": "Lustrzane gniazdo jest połączone z następną lokalizacją w kolejności ruchu wskazówek zegara oraz z następną lokalizacją w kolejności przeciwnej do ruchu wskazówek zegara."
+    },
+    {
+        "code": "10668",
+        "name": "Lustrzane gniazdo",
+        "text": "Lustrzane gniazdo jest połączone z następną lokalizacją w kolejności ruchu wskazówek zegara oraz z następną lokalizacją w kolejności przeciwnej do ruchu wskazówek zegara.\n<b>Wymuszony</b> – Kiedy skończysz twoją turę w tej lokalizacji, jeśli w tej rundzie nie zakończyłeś sukcesem żadnego badania: musisz umieścić 1 z twoich żetonów wskazówek na tej lokalizacji albo odrzucić 1 losową kartę z twojej ręki.",
+        "traits": "Rozbity. Leże.",
+        "back_flavor": "Byłem słońcem, byłem słońcem świecącym w tym idealnym dniu, oświecającym i pełnym, a wszyscy leżeli pośród wysokiej trawy i przygotowywaliśmy się na wielkie wstąpienie, a ona mówiła i tłumaczyła nam, kim się staniemy, kim naprawdę jesteśmy...",
+        "back_text": "Lustrzane gniazdo jest połączone z następną lokalizacją w kolejności ruchu wskazówek zegara oraz z następną lokalizacją w kolejności przeciwnej do ruchu wskazówek zegara."
+    },
+    {
+        "code": "10669",
+        "name": "Lustrzane gniazdo",
+        "text": "Lustrzane gniazdo jest połączone z następną lokalizacją w kolejności ruchu wskazówek zegara oraz z następną lokalizacją w kolejności przeciwnej do ruchu wskazówek zegara.\n<b>Wymuszony</b> – Kiedy skończysz twoją turę w tej lokalizacji: odrzuć 1 losową kartę z twojej ręki.\n[action] Wydaj, jako grupa, 7 [per_investigator] żetonów wskazówek: przeszukaj Otchłań w poszukiwaniu dowolnej karty i dobierz ją. (Limit grupowy raz na akt).",
+        "traits": "Rozbity. Leże.",
+        "back_flavor": "Byłem słońcem, byłem słońcem świecącym w tym idealnym dniu, oświecającym i pełnym, a wszyscy leżeli pośród wysokiej trawy i przygotowywaliśmy się na wielkie wstąpienie, a ona mówiła i tłumaczyła nam, kim się staniemy, kim naprawdę jesteśmy...",
+        "back_text": "Lustrzane gniazdo jest połączone z następną lokalizacją w kolejności ruchu wskazówek zegara oraz z następną lokalizacją w kolejności przeciwnej do ruchu wskazówek zegara."
+    },
+    {
+        "code": "10670",
+        "name": "Otchłań",
+        "subname": "Wirująca nicość",
+        "text": "<b>Wymuszony</b> – Kiedy wchodzisz do Otchłani, jeśli w Otchłani znajdują się jakieś karty: zostajesz <b>zabity</b>.\nPodczas fazy wrogów każdy wróg z cechą [[Rozbity]] w Otchłani traci słowo kluczowe Powściągliwy.\nOtchłań zawsze zakrywa wierzch talii Otchłani.",
+        "traits": "Ponadwymiarowa. Rozbity."
+    },
+    {
+        "code": "10670b",
+        "name": "Otchłań",
+        "text": "Ta karta musi zawsze zakrywać wierzch Otchłani.\nKarty są zawsze dobierane i odkrywane ze spodu Otchłani. Kiedy miałaby zostać odrzucona karta spotkania niebędąca osłabieniem, <b>zawsze</b> zostaje umieszczona na wierzchu Otchłani.\n<b>Wymuszony</b> – Kiedy dobierasz kartę z Otchłani, jeśli dana karta to...\n- ...podstęp lub wróg: dobierz ją.\n- ...karta z cechą [[Mieszkaniec]]: odwróć ją na jej stronę z wrogiem. Zyskuje: „<b>Odkrycie</b> – Ten wróg atakuje cię <i>(bez wchodzenia z tobą w zwarcie)</i>. Odrzuć tego wroga”.\n- ...karta gracza: dodaj ją na rękę jej właściciela.\n- ...lokalizacja: umieść ją w grze, nieodkrytą, sąsiadująco z najbliższym Lustrzanym gniazdem (które nie jest jeszcze połączone z lokalizacją z cechą [[Jaskinia]], jeśli to możliwe). Do końca tego scenariusza te dwie lokalizacje są ze sobą połączone.\n- ...„prawdziwa” karta badacza dowolnego badacza: jej właściciel leczy wszystkie obrażenia i punkty przerażenia i przejmuje nad nią kontrolę. Następnie odwraca swoją kartę badacza Rozbita jaźń na jej stronę Stare wspomnienie i umieszcza je w grze, pod swoją kontrolą."
+    },
+    {
+        "code": "10671",
+        "name": "Krystaliczny mimik",
+        "text": "Nieuchwytny. Łowca.\nKiedy walczysz z tym wrogiem lub wymykasz się mu, X to liczba kart na twojej ręce. W przeciwnym razie X wynosi 6.\n<b>Wymuszony</b> – Po tym, jak Krystaliczny mimik zaatakuje cię: odrzuć 1 losową kartę z twojej ręki.",
+        "traits": "Humanoid. Kolor."
+    },
+    {
+        "code": "10672",
+        "name": "Sublimacja",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (4). Jeśli test zakończy się porażką, musisz zdecydować <i>(wybierz jedno)</i>:\n- Za każdy punkt, o który test zakończył się porażką, wybierz 1 kartę z twojej ręki i umieść ją na wierzchu Otchłani.\n- Najbliższy wróg Kosmiczny wysłannik atakuje cię (nawet jeśli nie znajduje się w twojej lokalizacji).",
+        "traits": "Moc."
+    },
+    {
+        "code": "10673",
+        "name": "Rozdrobnienie",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (4). Jeśli test zakończy się porażką, musisz zdecydować <i>(wybierz jedno)</i>:\n- Wybierz atut w twoim obszarze gry z najwyższym wydrukowanym kosztem i umieść go na wierzchu Otchłani.\n- Najbliższy wróg Kosmiczny wysłannik atakuje cię (nawet jeśli nie znajduje się w twojej lokalizacji).",
+        "traits": "Moc."
+    },
+    {
+        "code": "10674",
+        "flavor": "„Pośród zarazy / Serce istnieje /\nWszyscy zmierzamy / Gdzie jasność dnieje”.\n– Krainy w Otchłani, Pieśni błogości, nr 235",
+        "name": "Euforia",
+        "text": "<b>Odkrycie</b> – Wykonaj test [intellect] (4). Musisz otrzymać 2 punkty przerażenia albo umieścić niefabularny atut, który kontrolujesz, na wierzchu Otchłani. Jeśli twój test zakończy się porażką, zrób obie te rzeczy.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "10675",
+        "name": "Dzień Pierwszy",
+        "text": "<i>Podczas którego witamy nowych przyjaciół w Dolinie Hemlock.</i>",
+        "back_name": "Noc Pierwsza",
+        "back_text": "<i>Podczas której małe i duże stworzenia leśne budzą się do życia.</i>"
+    },
+    {
+        "code": "10676",
+        "flavor": "„Większość z nich miała niezwykłe kształty i ruchy...”\n– H. P. Lovecraft, Kolor z przestworzy",
+        "name": "Rój",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (3). Za każdy punkt, o który twój test zakończył się porażką, musisz stracić 1 żeton zasobu albo otrzymać 1 obrażenie.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "10677",
+        "name": "Dzień Drugi",
+        "text": "<i>Podczas którego przygotowujemy Ucztę w strugach deszczu.</i>",
+        "back_name": "Noc Druga",
+        "back_text": "<i>Podczas której przypominamy sobie, gdzie jest nasze miejsce w kosmosie.</i>"
+    },
+    {
+        "code": "10678",
+        "flavor": "„...lunęło jak z cebra, deszcz był tak rzęsisty, że nieodzowne okazało się znalezienie jakiegoś schronienia”.\n– H. P. Lovecraft, Przyczajona groza",
+        "name": "Jak z cebra",
+        "text": "<b>Odkrycie</b> – Wykonaj test [intellect] (3). Za każdy punkt, o który twój test zakończył się porażką, musisz stracić 1 akcję albo umieścić 1 z twoich żetonów wskazówek na twojej lokalizacji.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "10679",
+        "name": "Dzień Trzeci",
+        "text": "<i>Podczas którego przeżywamy radość przeobrażenia.</i>",
+        "back_name": "Noc Trzecia",
+        "back_text": "<i>Podczas której zajmujemy swoje miejsce w wieczności.</i>"
+    },
+    {
+        "code": "10680",
+        "flavor": "Jam jest oczyma które widzą wszystko",
+        "name": "Wizje z innych światów",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (3). Ten test dostaje +2 do trudności, jeśli w twojej lokalizacji znajduje się wróg z cechą [[Kolor]]. Za każdy punkt, o który twój test zakończył się porażką, musisz otrzymać 1 punkt przerażenia albo odrzucić 1 losową kartę z twojej ręki.",
+        "traits": "Koszmar. Moc."
+    },
+    {
+        "code": "10681",
+        "flavor": "Grupa badawcza Uniwersytetu Miskatonic dotarła do Doliny Hemlock i przygotowuje się do dzisiejszej wyprawy. Im bardziej mieszkańcy wam zaufają, tym lepiej zrozumiecie naturę Wyspy Hemlock.",
+        "name": "Witajcie w Dolinie Hemlock!",
+        "text": "<b>Wymuszony</b> – Kiedy dobierzesz osłabienie: anuluj jego efekt odkrycia i odrzuć je.",
+        "back_name": "„Pora wziąć się do roboty!”",
+        "back_flavor": "Bertie podchodzi do was, mocno zdyszany. „Dr Marquez prosi o wasze natychmiastowe przybycie” – rzuca, wtrącając się do waszej rozmowy. – „I wierzcie mi, nie będzie zadowolona, jeśli się spóźnicie”.",
+        "back_text": "Każdy badacz rezygnuje <b>(→Z1)</b> <i>(strona 9)</i>."
+    },
+    {
+        "code": "10682",
+        "flavor": "Wioska tętni życiem! Dzieci bawią się na poboczach w maskach zwierząt, inni wieszają jaskrawe kwiaty na rynnach i płotach.",
+        "name": "Poranek pierwszego dnia",
+        "text": "Badacze nie mogą otrzymywać obrażeń/punktów przerażenia ani zostać pokonani.\n<b>Cel</b> – Zaprzyjaźnij się z mieszkańcami i przygotuj się do pierwszej wyprawy badawczej! <i>(Szczegółowe zasady dotyczące preludiów można znaleźć na stronie 6).</i>",
+        "back_name": "Jaskrawość",
+        "back_text": "<b>Jeśli odwróciłeś ten akt podczas lub po rozegraniu preludium Witajcie w Dolinie Hemlock!, przeczytaj poniższy fragment:</b>\n<blockquote><i>Słodycz powietrza i jaskrawe kolory są przytłaczające. Twój puls przyspiesza, na twoich ramionach pojawia się gęsia skórka, a skóra szczypie, jakby drażniona niewidzialnym dotykiem. Nie jesteś sam, nigdy nie byłeś sam, ale tym, który jest z tobą, jesteś ty i ty, i ty, i ty, i ty i ty i i i i i\nŁapiesz się na wpatrywaniu się w gładkie niebo, zdezorientowany i pijany ze zdumienia.</i></blockquote>\nTy (i tylko ty) zdobywasz 1 dodatkowy punkt doświadczenia. <i>(Nie wydawaj go, dopóki gra ci na to nie pozwoli).</i>"
+    },
+    {
+        "code": "10683",
+        "flavor": "Mroczne chmury grożą deszczem, a nad waszymi głowami huczą grzmoty. Miejscowi krzątają się, nie przerywając przygotowań.",
+        "name": "Czarne chmury",
+        "text": "<b>Wymuszony</b> – Kiedy dobierzesz osłabienie: anuluj jego efekt odkrycia i odrzuć je.",
+        "back_name": "Ssący głód",
+        "back_flavor": "Spotykacie się ponownie w pensjonacie. Pani Olmstead kładzie przed wami świeży chleb kukurydziany posmarowany masłem, pieczone rzodkiewki wielkości pięści i talerz szarych, tłustych jaj. Burczy wam w brzuchach, ale zamiast zabrać się za wystawione dania, kończycie swoje racje żywnościowe z wyprawy.",
+        "back_text": "Sprawdź Dziennik kampanii:\n- <i>Jeśli Bertie został uratowany,</i> <b>(→Z1)</b> <i>(strona 42)</i>.\n- W przeciwnym razie <b>(→Z2)</b> <i>(strona 42)</i>."
+    },
+    {
+        "code": "10684",
+        "flavor": "Pomimo ponurej pogody miejscowi wesoło kontynuują przygotowania.",
+        "name": "Poranek drugiego dnia",
+        "text": "Badacze nie mogą otrzymywać obrażeń/punktów przerażenia ani zostać pokonani.\n<b>Cel</b> – Porozmawiaj z mieszkańcami i dowiedz się więcej o Wyspie Hemlock!",
+        "back_name": "Błąd",
+        "back_text": "<b>Jeśli odwróciłeś ten akt podczas lub po rozegraniu preludium Poranek drugiego dnia, przeczytaj poniższy fragment:</b>\n<blockquote><i>Kiedy idziesz przez wioskę, zaczyna ci się kręcić w głowie i potykasz się, wyciągając rękę do przodu, aby się podeprzeć. Rozcinasz dłoń o róg stosu luster i krzyczysz z bólu, a z nieba spadają gęste, ciężkie krople deszczu.</i></blockquote>\n<b>([codex] 17)</b> <i>(strona 42).</i>"
+    },
+    {
+        "code": "10685",
+        "name": "Klątwa Hemlock",
+        "subname": "Wieczny głód",
+        "text": "Symbole z tej karty umiejętności odejmij od twojej wartości umiejętności, zamiast je dodawać.\nJeśli ten test umiejętności zakończy się porażką, odrzuć każdą kartę z twojej ręki.\n<b>Wymuszony</b> – Koniec twojej tury, jeśli Klątwa Hemlock znajduje się na twojej ręce: odrzuć 1 losową kartę z twojej ręki.",
+        "traits": "Zaraza. Kolor."
+    },
+    {
+        "code": "10686",
+        "flavor": "Mieszkańcy Doliny tańczą z niemal szaleńczą energią. Gra głośna muzyka, a powietrze wypełnia słodki zapach perfum.",
+        "name": "Serca pełne miłości",
+        "text": "<b>Wymuszony</b> – Kiedy dobierzesz osłabienie: anuluj jego efekt odkrycia i odrzuć je.",
+        "back_name": "Wybór Bertiego",
+        "back_text": "<b>Sprawdź Dziennik kampanii. Jeśli <i>Bertie doznał objawienia</i>:</b>\n<blockquote><i>Spotykacie się ponownie z doktor Marquez w pensjonacie. Bertie podchodzi do was z szaleńczym błyskiem w oku, ubrany w biało-złoty płaszcz Doliny. „Postanowiłem dołączyć dziś do Uczty – na cały dzień. Rozumiem, że może to zagrozić mojemu stypendium, ale...” Zanim doktor Marquez zdąży go skarcić, młodzieniec wtapia się w tłum tancerzy.</i></blockquote>\n<b>(→Z2)</b> <i>(strona 54)</i>.\n<hr><b>W przeciwnym razie:</b>\n<blockquote><i>Spotykacie się ponownie z doktor Marquez w pensjonacie. Bertie podchodzi do was i Rosy z wyraźnym podekscytowaniem. „Doznałem objawienia na temat Wyspy Hemlock. Tutejszy łańcuch pokarmowy to chaos. Drapieżniki pożerane przez ofiarę – poetyckie, prawda? Coś w jedzeniu lub wodzie wywołuje szaleństwo – właściwie całe to świętowanie to też pewne szaleństwo” – wskazuje na chwiejących się ludzi i tańczące dzieci.</i></blockquote>\n<b>(→Z1)</b> <i>(strona 54)</i>."
+    },
+    {
+        "code": "10687",
+        "flavor": "Nad wszystkim unosi się piękny blask, mieniący się w powietrzu wokół was.",
+        "name": "Poranek ostatniego dnia",
+        "text": "<b>Cel</b> – Porozmawiaj z mieszkańcami i przygotuj się do Uczty.",
+        "back_name": "Błogość",
+        "back_text": "<b>Jeśli odwróciłeś ten akt podczas lub po rozegraniu preludium Poranek ostatniego dnia, przeczytaj poniższy fragment:</b>\n<blockquote><i>nie potrafisz powiedzieć skąd ale wiesz dlaczego tu jesteś jesteś tu aby zobaczyć aby wiedzieć aby dostrzec aby poczuć aby zrozumieć aby zachować w swoim sercu prawdę o kosmosie która jest taka że jesteś tylko pyłkiem kurzu w olśniewającym świetle nieskończoności i że pojedynczy podmuch powietrza sprawi że w jedną chwilę wpadniesz w spiralę zapomnienia i przestaniesz istnieć jeśli w ogóle kiedyś istniałeś dlaczego spojrzałeś w blask dlaczego tak długo wpatrywałeś się w lśniącą oślepiającą jasność gwiazd</i></blockquote>\nMusisz otrzymać 1 punkt traumy psychicznej albo przeszukać kolekcję kart w poszukiwaniu losowego podstawowego osłabienia z cechą [[Szaleństwo]] i dodać je do twojej talii. Nie wlicza się ono do limitu kart w talii badacza. Zdobywasz 2 dodatkowe punkty doświadczenia."
+    },
+    {
+        "code": "10688",
+        "flavor": "Biesiadnicy tańczą w rytm głośnej muzyki, podczas gdy inni zajadają się całymi talerzami tłustych potraw. Zarówno odwiedzający, jak i miejscowi co chwila wybuchają śmiechem, inni wbijają sobie paznokcie w oczy. Każdy z nich ma na twarzy szaleńczy, radosny uśmiech.",
+        "name": "Przy stole",
+        "text": "<b>Cel</b> – Staw czoła Matce Rachel! Jeśli Matka Rachel zostanie pokonana: <b>(→Z1)</b>.",
+        "back_name": "Sen",
+        "back_flavor": "Świecące zarodniki wiszą w powietrzu wokół drzewa, oświetlając lustra i oblewając festiwal magicznym blaskiem. Bierzesz wdech i czujesz w ustach i gardle wibracje oraz lekkie mrowienie. Ostatnią rzeczą, którą słyszysz, zanim stracisz przytomność, są dźwięki fletów i tamburynów.",
+        "back_text": "Każdy badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej lub fizycznej."
+    },
+    {
+        "code": "10689",
+        "flavor": "Musisz zgromadzić trzodę Matki Rachel przy stole, dobrowolnie lub siłą.",
+        "name": "Owieczki na rzeź",
+        "text": "Nie możesz aktywować wpisów kodeksu [codex].\n[reaction] Po tym, jak wymkniesz się wrogowi z cechą [[Mieszkaniec]] o 2 lub więcej: dodaj go do puli zwycięstwa.\n<b>Cel</b> – Jeśli w puli zwycięstwa znajduje się 1 plus 1 [per_investigator] kart z cechą [[Mieszkaniec]], <b>(→Z3)</b> <i>(strona 60)</i>.",
+        "back_name": "Powrót do zagrody",
+        "back_flavor": "„Dobra robota” – chwali was Matka Rachel. Światła tańczą na niebie nad waszymi głowami, gdy ostatni mieszkańcy Doliny są posłusznie prowadzeni na swoje miejsce przy stole. Niektórzy patrzą na was ze smutkiem, słusznie czując się zdradzeni. Kiedy sami chcecie zająć miejsca przy stole, Matka Rachel staje wam na drodze.\n„Nie jest waszym przeznaczeniem, żeby z nami siedzieć. Jesteście naszymi gośćmi honorowymi” – uśmiecha się. Czujecie ostry ból z tyłu głowy, a potem już nic.",
+        "back_text": "Każdy badacz rezygnuje."
+    },
+    {
+        "code": "10690a",
+        "flavor": "Dziesiątki odwiedzających zebrało się wokół potężnego drzewa.",
+        "name": "Rozdroże",
+        "subname": "Poranek [day]",
+        "text": "[action]: Pytasz mieszkańców o Dolinę <b>([codex] 10)</b>.\n[fast] Jeśli w grze jest dokładnie 1 lub 2 badaczy, podczas twojej tury: <b>Ruch</b> <i>(do połączonej lokalizacji)</i>. (Limit grupowy raz na rundę).",
+        "traits": "Dolina Hemlock. Centralna."
+    },
+    {
+        "code": "10690b",
+        "flavor": "Tłum biesiadników tańczy wokół trzaskającego ogniska. Matka Rachel stoi obok i uśmiecha się szeroko.",
+        "name": "Rozdroże",
+        "subname": "Wieczór [day]",
+        "text": "[action]: <b>Pertraktacje.</b> Namawiasz mieszkańców do pomocy. Wykonaj test [willpower] (3). Jeśli zakończy się sukcesem, porusz 1 obrażenie z twojego badacza na wroga z cechą [[Mieszkaniec]] znajdującego się na Rozdrożu.",
+        "traits": "Dolina Hemlock. Centralna."
+    },
+    {
+        "code": "10691a",
+        "flavor": "Wydaje się, że młyn został opanowany przez ostre, sękate winorośle i bujną roślinność.",
+        "name": "Stary młyn",
+        "subname": "Poranek [day]",
+        "text": "[action][action]: Odkryj 1 żeton wskazówki na Starym młynie.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10691b",
+        "flavor": "Światło dnia ustępuje miejsca długim, złowrogim cieniom.",
+        "name": "Stary młyn",
+        "subname": "Wieczór [day]",
+        "text": "[action]: Badasz źródło dziwnego szelestu w zaroślach <b>([codex] 12)</b>.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10692",
+        "name": "Oszalały biesiadnik",
+        "text": "<b>Wymuszony</b> – Kiedy Oszalały biesiadnik zostanie pokonany: umieść 1 żeton zagłady na tajemnicy. Ten efekt może spowodować postęp obecnej tajemnicy.\n[action]: <b>Pertraktacje.</b> Wykonaj test [agility] (4). Jeśli test zakończy się sukcesem, usuń Oszalałego biesiadnika z gry.",
+        "traits": "Humanoid. Mieszkaniec."
+    },
+    {
+        "code": "10693",
+        "name": "Matka Rachel",
+        "subname": "Czuła opiekunka",
+        "text": "Dopóki kontrolujesz Matkę Rachel, masz 1 dodatkową strefę mistyczną.\n[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] (2). Jeśli zakończy się sukcesem, <b>([codex] 1)</b>.\n<b>Wymuszony</b> – Po tym, jak Matka Rachel zostanie pokonana: odłóż ją na bok, poza grę. Zmniejsz stopień zażyłości z nią w Dzienniku kampanii.",
+        "traits": "Mieszkaniec."
+    },
+    {
+        "code": "10693b",
+        "name": "Matka Rachel",
+        "text": "Powściągliwy. Mściwy.\nMatka Rachel dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Po tym, jak zadasz 1 lub więcej obrażeń Matce Rachel: wybierz innego wroga z cechą [[Mieszkaniec]] w jej lokalizacji. Dany wróg atakuje cię.",
+        "traits": "Humanoid. Mieszkaniec. Elitarny."
+    },
+    {
+        "code": "10694",
+        "name": "Leah Atwood",
+        "subname": "Kucharka Doliny",
+        "text": "Dopóki kontrolujesz Leah Atwood, dostajesz +1 [combat].\n[action]: <b>Pertraktacje.</b> Wykonaj test [combat] (2). Jeśli zakończy się sukcesem, <b>([codex] 2)</b>.\n<b>Wymuszony</b> – Po tym, jak Leah Atwood zostanie pokonana: odłóż ją na bok, poza grę. Zmniejsz stopień zażyłości z nią w Dzienniku kampanii.",
+        "traits": "Mieszkaniec."
+    },
+    {
+        "code": "10694b",
+        "flavor": "„Po prostu odejdź. Nikt cię tu nie chce”.",
+        "name": "Leah Atwood",
+        "text": "Mściwy.\n[action]: <b>Pertraktacje.</b> Wykonaj test [combat] (5). Jeśli test zakończy się sukcesem, odłóż Leah Atwood na bok, poza grę.",
+        "traits": "Humanoid. Mieszkaniec. Elitarny."
+    },
+    {
+        "code": "10695",
+        "name": "Simeon Atwood",
+        "subname": "Oddany psotnik",
+        "text": "Dopóki kontrolujesz Simeona Atwooda, dostajesz +1 [agility].\n[action]: <b>Pertraktacje.</b> Wykonaj test [agility] (2). Jeśli zakończy się sukcesem, <b>([codex] 3)</b>.\n<b>Wymuszony</b> – Po tym, jak Simeon Atwood zostanie pokonany: odłóż go na bok, poza grę. Zmniejsz stopień zażyłości z nim w Dzienniku kampanii.",
+        "traits": "Mieszkaniec."
+    },
+    {
+        "code": "10695b",
+        "flavor": "„Chcesz zobaczyć sztuczkę? Mogę sprawić, że ta trawa zniknie. Do ostatniego źdźbła”.",
+        "name": "Simeon Atwood",
+        "text": "Nieuchwytny. Łowca.\n[action]: <b>Pertraktacje.</b> Wykonaj test [agility] (5). Jeśli test zakończy się sukcesem, odłóż Simeona Atwooda na bok, poza grę.",
+        "traits": "Humanoid. Mieszkaniec. Elitarny."
+    },
+    {
+        "code": "10696",
+        "name": "William Hemlock",
+        "subname": "Aspirujący poeta",
+        "text": "Dopóki kontrolujesz Williama Hemlocka, dostajesz +1 [intellect].\n[action]: <b>Pertraktacje.</b> Wykonaj test [intellect] (2). Jeśli zakończy się sukcesem, <b>([codex] 4)</b>.\n<b>Wymuszony</b> – Po tym, jak William Hemlock zostanie pokonany: odłóż go na bok, poza grę. Zmniejsz stopień zażyłości z nim w Dzienniku kampanii.",
+        "traits": "Mieszkaniec."
+    },
+    {
+        "code": "10696b",
+        "flavor": "„Zrobię, co będzie trzeba, aby ochronić dziedzictwo mojej rodziny”.",
+        "name": "William Hemlock",
+        "text": "Nieuchwytny.\n[action]: <b>Pertraktacje.</b> Wykonaj test [intellect] (5). Jeśli test zakończy się sukcesem, odłóż Williama Hemlocka na bok, poza grę.",
+        "traits": "Humanoid. Mieszkaniec. Elitarny."
+    },
+    {
+        "code": "10697",
+        "name": "River Hawthorne",
+        "subname": "Znana w Nowym Jorku",
+        "text": "Dopóki kontrolujesz River Hawthorne, dostajesz +1 [willpower].\n[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] lub [intellect] (3). Jeśli zakończy się sukcesem, <b>([codex] 5)</b>.\n<b>Wymuszony</b> – Po tym, jak River Hawthorne zostanie pokonana: odłóż ją na bok, poza grę. Zmniejsz stopień zażyłości z nią w Dzienniku kampanii.",
+        "traits": "Mieszkaniec."
+    },
+    {
+        "code": "10697b",
+        "name": "River Hawthorne",
+        "text": "Powściągliwy. Łowca.\nPierwsza dobrana karta podstępu w każdej rundzie w lokalizacji River Hawthorne zyskuje słowo kluczowe Mroczna fala.\n[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] (5). Jeśli test zakończy się sukcesem, odłóż River Hawthorne na bok, poza grę.",
+        "traits": "Humanoid. Mieszkaniec. Elitarny."
+    },
+    {
+        "code": "10698",
+        "name": "Gideon Mizrah",
+        "subname": "Doświadczony marynarz",
+        "text": "Dopóki kontrolujesz Gideona Mizraha, masz 1 dodatkową strefę drobiazgu.\n[action][action]: <b>Pertraktacje.</b> <b>([codex] 6)</b>.\n<b>Wymuszony</b> – Po tym, jak Gideon Mizrah zostanie pokonany: odłóż go na bok, poza grę. Zmniejsz stopień zażyłości z nim w Dzienniku kampanii.",
+        "traits": "Mieszkaniec."
+    },
+    {
+        "code": "10698b",
+        "name": "Gideon Mizrah",
+        "text": "Mściwy.\n<b>Wymuszony</b> – Po tym, jak Gideon Mizrah zaatakuje cię: odrzuć 1 losową kartę z twojej ręki.\n[action][action][action]: <b>Pertraktacje.</b> Odłóż Gideona Mizraha na bok, poza grę.",
+        "traits": "Humanoid. Mieszkaniec. Elitarny."
+    },
+    {
+        "code": "10699",
+        "name": "Judith Park",
+        "subname": "Twardzielka",
+        "text": "Dopóki kontrolujesz Judith Park, możesz wykonać dodatkową akcję w swojej turze, która może zostać użyta tylko na walkę.\n[action] Wydaj X żetonów zasobów, gdzie X to numer obecnego dnia: <b>Pertraktacje.</b> <b>([codex] 7)</b>.\n<b>Wymuszony</b> – Po tym, jak Judith Park zostanie pokonana: odłóż ją na bok, poza grę. Zmniejsz stopień zażyłości z nią w Dzienniku kampanii.",
+        "traits": "Mieszkaniec."
+    },
+    {
+        "code": "10699b",
+        "flavor": "„Nie zmuszaj mnie do tego”.",
+        "name": "Judith Park",
+        "text": "Łowca. Mściwy.\n[action] Wydaj 5 żetonów zasobów: <b>Pertraktacje.</b> Odłóż Judith Park na bok, poza grę.",
+        "traits": "Humanoid. Mieszkaniec. Elitarny."
+    },
+    {
+        "code": "10700",
+        "name": "Theo Peters",
+        "subname": "Złota rączka",
+        "text": "Dopóki kontrolujesz Theo Petersa, możesz wykonać dodatkową akcję w swojej turze, która może zostać użyta tylko na ruch.\n[action] Wybierz i odrzuć X kart ze swojej ręki, gdzie X to numer obecnego dnia: <b>Pertraktacje.</b> <b>([codex] 8)</b>.\n<b>Wymuszony</b> – Po tym, jak Theo Peters zostanie pokonany: odłóż go na bok, poza grę. Zmniejsz stopień zażyłości z nim w Dzienniku kampanii.",
+        "traits": "Mieszkaniec."
+    },
+    {
+        "code": "10700b",
+        "flavor": "„Wszyscy jesteśmy rodziną. Wszyscy z wyjątkiem ciebie!”",
+        "name": "Theo Peters",
+        "text": "Nieuchwytny. Czujny.\n[action] Odrzuć 3 losowe karty z twojej ręki: <b>Pertraktacje.</b> Odłóż Theo Petersa na bok, poza grę.",
+        "traits": "Humanoid. Mieszkaniec. Elitarny."
+    },
+    {
+        "code": "10701",
+        "name": "Bertie Musgrave",
+        "subname": "Prawdziwy esteta",
+        "text": "Dopóki kontrolujesz Bertiego Musgrave’a, dostajesz +1 wytrzymałości i +1 poczytalności.\n[fast] Otrzymaj 1 obrażenie lub 1 punkt przerażenia i wyczerp Bertiego Musgrave’a: <b>Pertraktacje.</b> Dobierz 1 kartę <b>([codex] Ω)</b>.\n<b>Wymuszony</b> – Po tym, jak Bertie Musgrave zostanie pokonany: odłóż go na bok, poza grę.",
+        "traits": "Sprzymierzeniec. Miskatonic. Asystent."
+    },
+    {
+        "code": "10701b",
+        "name": "Bertie Musgrave",
+        "text": "Powściągliwy. Wędrujący (lokalizacja Matki Rachel).\n<b>Wymuszony</b> – Kiedy obrażenia miałyby zostać przypisane do wroga z cechą [[Mieszkaniec]] w lokalizacji Bertiego Musgrave’a i jest on przygotowany: zamiast tego przypisz je do Bertiego Musgrave’a.\n<b>Wymuszony</b> – Po tym, jak Bertie Musgrave zostanie pokonany: <b>([codex] Ω)</b>.",
+        "traits": "Humanoid. Miskatonic."
+    },
+    {
+        "code": "10702",
+        "flavor": "„Jeśli przetrwają tylko najsilniejsi, zamierzam przeżyć”.",
+        "name": "Dr Rosa Marquez",
+        "subname": "Ekspertka w swojej dziedzinie",
+        "text": "Dopóki kontrolujesz Dr Rosę Marquez, dostajesz +1 [intellect] i +1 [agility].\n[reaction] Po tym, jak odkryjesz ostatni żeton wskazówki w twojej lokalizacji: <b>([codex] Θ).</b>",
+        "traits": "Sprzymierzeniec. Miskatonic. Podróżnik.",
+        "slot": "Sprzymierzeniec"
+    },
+    {
+        "code": "10703",
+        "flavor": "„Zmiana jest nieunikniona. Pytanie brzmi, jak sobie z nią poradzimy”.",
+        "name": "Helen Peters",
+        "subname": "Najstarsza siostra",
+        "text": "<b>(Dzień [day])</b> Dostajesz +1 [combat]. <b>(Noc [night])</b> Dostajesz +1 [agility].\n[reaction] Po tym, jak wejdziesz do lokalizacji, wyczerp Helen Peters i zadaj jej 1 obrażenie: wybierz nie-[[Elitarnego]] wroga w twojej lokalizacji i automatycznie się mu wymknij.",
+        "traits": "Sprzymierzeniec. Łowca.",
+        "slot": "Sprzymierzeniec"
+    },
+    {
+        "code": "10704",
+        "name": "Dolina",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to numer obecnego dnia.\n[cultist]: +1. Jeśli to próba pertraktacji, automatycznie kończy się sukcesem.\n[tablet]: –2. Jeśli masz na ręce mniej niż 3 karty, zamiast tego traktuj modyfikator tego żetonu jako 0.\n[elder_thing]: –1. Jeśli to próba pertraktacji, odkryj kolejny żeton.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to o 1 więcej niż numer obecnego dnia.\n[cultist]: –1. Jeśli to próba pertraktacji, zamiast tego traktuj modyfikator tego żetonu jako +1.\n[tablet]: –4. Jeśli masz na ręce mniej niż 2 karty, zamiast tego traktuj modyfikator tego żetonu jako –2.\n[elder_thing]: –3. Jeśli to próba pertraktacji, odkryj kolejny żeton."
+    },
+    {
+        "code": "10705a",
+        "flavor": "Podobno pani Olmstead ma na wszystko oko.",
+        "name": "Pensjonat",
+        "subname": "Dzień [day]",
+        "text": "[action]: Rozpytujesz na temat Doliny <b>([codex] 9)</b>.\n[action]: Wylecz 1 obrażenie lub 1 punkt przerażenia. (Limit raz na grę).",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10705b",
+        "name": "Pensjonat",
+        "subname": "Noc [night]",
+        "text": "Pierwsza karta spotkania dobrana w każdej rundzie w tej lokalizacji zyskuje słowo kluczowe Mroczna fala.\n[action]: Wykonaj test [willpower] (3), następnie [agility] (2), następnie [combat] (1). Jeśli każdy z tych testów zakończył się sukcesem, dobierz 3 karty. Następnie, jeśli obecny akt to Los Doliny (w. IV), zapamiętaj, że „badacze znaleźli benzynę”.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10706a",
+        "flavor": "Ozdobione licznymi wizerunkami drzewo jest najwyższym obiektem w Dolinie.",
+        "name": "Rozdroże",
+        "subname": "Dzień [day]",
+        "text": "[action]: Pytasz mieszkańców o Dolinę <b>([codex] 10)</b>.\n[fast] Jeśli w grze jest dokładnie 1 lub 2 badaczy, podczas twojej tury: <b>Ruch</b> <i>(do połączonej lokalizacji)</i>. (Limit grupowy raz na rundę).",
+        "traits": "Dolina Hemlock. Centralna."
+    },
+    {
+        "code": "10706b",
+        "name": "Rozdroże",
+        "subname": "Noc [night]",
+        "text": "Podczas fazy wrogów każdy wróg z cechą [[Rozbity]] na Rozdrożu traci słowo kluczowe Powściągliwy.\n[reaction] Po tym, jak z sukcesem wymkniesz się wrogowi z cechą [[Rozbity]] na Rozdrożu o 3 lub więcej, jeśli obecny akt to Los Doliny (w. IV): zapamiętaj, że „droga jest wolna”.",
+        "traits": "Dolina Hemlock. Centralna."
+    },
+    {
+        "code": "10707a",
+        "flavor": "Kaplica wygląda jak wyciągnięta z baśni.",
+        "name": "Kaplica w Hemlock",
+        "subname": "Dzień [day]",
+        "text": "[action]: Podchodzisz do zarośniętej kaplicy na szczycie wzgórza <b>([codex] 11)</b>.\n[action]: Przeszukaj 9 wierzchnich kart twojej talii w poszukiwaniu karty z cechą [[Zaklęcie]] i dobierz ją. Potasuj twoją talię. (Limit raz na grę).",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10707b",
+        "name": "Kaplica w Hemlock",
+        "subname": "Noc [night]",
+        "text": "<b>Wymuszony</b> – Po tym, jak zostanie odkryty ostatni żeton wskazówki z Kaplicy w Hemlock: umieść 1 żeton wskazówki na każdej lokalizacji w grze. (Maksymalnie raz na grę).\n[action]: Wylecz 1 punkt przerażenia. Cofnij kartę z cechą [[Zaklęcie]] z twojego stosu kart odrzuconych na twoją rękę. (Limit raz na grę).",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10708a",
+        "flavor": "Poranna bryza niesie do Doliny świeży zapach łubinu, astra, krwawnika i wiązówki.",
+        "name": "Stary młyn",
+        "subname": "Dzień [day]",
+        "text": "[reaction] Po tym, jak odkryjesz żeton wskazówki w Starym młynie: <b>([codex] 12)</b>.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10708b",
+        "name": "Stary młyn",
+        "subname": "Noc [night]",
+        "text": "[action]: Wykonaj test [agility] (8). Jeśli test zakończy się sukcesem, wylecz 2 obrażenia (jeśli zakończy się porażką, zamiast tego możesz wydać 2 [per_investigator] żetonów wskazówek, aby automatycznie zakończył się sukcesem). Następnie, jeśli obecny akt to Los Doliny (w. IV), zapamiętaj, że „znaleziono próbki”.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10709a",
+        "flavor": "Ponura fasada starego domu to ostatni ślad dawnej świetności budynku. Najwyraźniej miejscowi unikają tej posiadłości.",
+        "name": "Dom Atwoodów",
+        "subname": "Dzień [day]",
+        "text": "[action]: Podchodzisz do starego domostwa <b>([codex] 13)</b>.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10709b",
+        "name": "Dom Atwoodów",
+        "subname": "Noc [night]",
+        "text": "<b>Wymuszony</b> – Po tym, jak podczas badania Domu Atwoodów twój test umiejętności zakończy się porażką: otrzymujesz 1 punkt przerażenia.\n[action]: Wykonaj test [willpower] (8). Jeśli test zakończy się sukcesem, wylecz 2 punkty przerażenia (jeśli zakończy się porażką, zamiast tego możesz wydać 2 [per_investigator] żetonów wskazówek, aby automatycznie zakończył się sukcesem). Następnie, jeśli obecny akt to Los Doliny (w. IV), zapamiętaj, że „odzyskano notatki badawcze”.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10710a",
+        "flavor": "W sklepie wielobranżowym panuje tłok, a miejscowi i goście kupują zapasy na nadchodzącą Ucztę.",
+        "name": "Sklep wielobranżowy Tada",
+        "subname": "Dzień [day]",
+        "text": "[action]: <b>Pertraktacje.</b> Targujesz się i rozmawiasz z miejscowymi <b>([codex] 14)</b>.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10710b",
+        "flavor": "Z wnętrza sklepu unosi się nieprzyjemny zapach.",
+        "name": "Sklep wielobranżowy Tada",
+        "subname": "Noc [night]",
+        "text": "Wrogowie w Sklepie wielobranżowym Tada dostają +1 do walki.\n[reaction] Po tym, jak na tej lokalizacji zostanie umieszczona podpałka: umieść 1 dodatkową podpałkę. (Limit grupowy raz na rundę).",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10711a",
+        "flavor": "Obok szkoły prowadzi kilka dróg biegnących w kierunku południowego krańca Wyspy Hemlock.",
+        "name": "Miejscowa szkoła",
+        "subname": "Dzień [day]",
+        "text": "[action]: Przeglądasz szkolną bibliotekę <b>([codex] 15)</b>.\n[action]: Przeszukaj twoją talię w poszukiwaniu atutu z cechą [[Księga]] i dobierz ją. Potasuj twoją talię. (Limit raz na grę).",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10711b",
+        "flavor": "Świetliki tańczą w powietrzu wokół szkoły.",
+        "name": "Miejscowa szkoła",
+        "subname": "Noc [night]",
+        "text": "Wrogowie w Miejscowej szkole dostają +1 do wymykania się.\n[action]: Wykonaj test [willpower] lub [agility] (3). Jeśli test zakończy się sukcesem, wylecz 1 obrażenie lub 1 punkt przerażenia z badacza lub atutu z cechą [[Sprzymierzeniec]] w tej lokalizacji. (Limit raz na rundę).",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10712a",
+        "flavor": "Długi budynek nazywany ze względu na swój rozmiar „Stodołą” jest miejscem uczt, tańców i innych społecznych wydarzeń w Dolinie.",
+        "name": "Stodoła",
+        "subname": "Dzień [day]",
+        "text": "[action]: Oglądasz wspólną halę i pytasz o miejscową usługę dostawy <b>([codex] 16)</b>.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10712b",
+        "name": "Stodoła",
+        "subname": "Noc [night]",
+        "text": "Dopóki wróg się porusza, jego lokalizacja jest uznawana za połączoną ze Stodołą.\n[action]: Wykonaj test [intellect] (3), następnie [combat] (2), następnie [agility] (1). Jeśli każdy z tych testów zakończył się sukcesem, zyskujesz 5 żetonów zasobów. Następnie, jeśli obecny akt to Los Doliny (w. IV), zapamiętaj, że „badacze znaleźli furgonetkę Theo”.",
+        "traits": "Dolina Hemlock."
+    },
+    {
+        "code": "10713",
+        "flavor": "Kamień jest mocno wytarty i gładki.",
+        "name": "Kamień spokoju",
+        "subname": "Symbol bezpieczeństwa",
+        "text": "Szybka.\n[reaction] Kiedy efekt karty scenariusza odrzuca Kamień spokoju z twojej ręki: dobierz 3 karty. (Limit raz na grę).",
+        "traits": "Przedmiot. Amulet. Błogosławiony.",
+        "slot": "Drobiazg"
+    },
+    {
+        "code": "10714",
+        "flavor": "Tradycyjna lalka Abenaków przypominająca Matkę Rachel.",
+        "name": "Lalka z liści kukurydzy",
+        "subname": "Symbol niewinności",
+        "text": "Szybka. Zużywalny (3 prośby).\n[reaction] Kiedy w twojej lokalizacji zostanie odkryty żeton [skull] lub [tablet], wydaj 1 prośbę i wyczerp Lalkę z liści kukurydzy: zamiast tego traktuj dany żeton jako [cultist].",
+        "traits": "Przedmiot. Amulet.",
+        "slot": "Drobiazg"
+    },
+    {
+        "code": "10715",
+        "name": "Pamiętnik pani Pearl",
+        "subname": "Złowroga relacja",
+        "text": "<b>(Dzień [day])</b> Dostajesz +1 [intellect]. <b>(Noc [night])</b> Dostajesz +1 [willpower].\n[reaction] Po tym, jak badacz w twojej lokalizacji dobierze z talii spotkań kartę z cechą [[Zaraza]] lub [[Moc]], wyczerp Pamiętnik pani Pearl: dany badacz dobiera 1 kartę.",
+        "traits": "Przedmiot. Księga.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "10716",
+        "flavor": "Te ścieżki wydają się dość bezpieczne... ale czy rzeczywiście są?",
+        "name": "Sucha jama",
+        "text": "<b>(Dzień [day])</b> [fast]: <b>Ruch</b> <i>(do połączonej lokalizacji)</i>. (Limit grupowy raz na rundę).\n<b>(Noc [night]) Wymuszony</b> – Po tym, jak zakończysz twoją turę w Suchej jamie: otrzymujesz 1 punkt przerażenia.",
+        "traits": "Jaskinia. Mrok.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10717",
+        "flavor": "Formacje skalne przypominają rozrośnięty gaj spowity trującym czerwonym gazem.",
+        "name": "Las alkaliczny",
+        "text": "<b>Wymuszony</b> – Po tym, jak odkryjesz Las alkaliczny: musisz otrzymać 1 bezpośredni punkt przerażenia albo odrzucić 2 losowe karty z twojej ręki.",
+        "traits": "Jaskinia. Mrok.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10718",
+        "flavor": "W lustrzanych ścianach odbija się twoja popękana twarz.",
+        "name": "Opalizujące przejście",
+        "text": "<b>Wymuszony</b> – Po tym, jak podczas badania Opalizującego przejścia twój test umiejętności zakończy się porażką: wybierz i odrzuć 1 kartę z twojej ręki.",
+        "traits": "Jaskinia.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10719",
+        "flavor": "Grube, silne korzenie porastają szczelnie otaczające tunele.",
+        "name": "Zarośnięty tunel",
+        "text": "Dopóki na Zarośniętym tunelu znajdują się jakieś żetony wskazówek, musisz wydać 1 dodatkową akcję, aby poruszyć się z Zarośniętego tunelu.",
+        "traits": "Jaskinia. Mrok.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10720",
+        "flavor": "Formacje przypominają wielorzędowe zęby rekina i są równie ostre.",
+        "name": "Mineralny tunel",
+        "text": "Dopóki badasz Mineralny tunel, dostaje +1 do wartości zasłony za każdą kartę na twojej ręce (maksymalnie +6 zasłony na poziomie łatwym/standardowym).",
+        "traits": "Jaskinia. Mrok.",
+        "back_name": "Jaskinia",
+        "back_flavor": "Szliśmy tak, zda się, przez wieki, aż wreszcie ujrzałem, że korytarz wiodący niczym sztolnia w najgłębszy, najtajniejszy mrok nie jest już wcale jednolity, bowiem z nieznanych, najczarniejszych czeluści dochodzą doń boczne chodniki czy przekopy.\n– H. P. Lovecraft, Święto"
+    },
+    {
+        "code": "10721",
+        "name": "Kryształowy pasożyt",
+        "text": "Łowca. Mściwy.\n<b>(Dzień [day]) Wymuszony</b> – Po tym, jak Kryształowy pasożyt zaatakuje: wylecz z niego 2 obrażenia.\n<b>(Noc [night])</b> Kryształowy pasożyt dostaje +2 do walki i +1 do wartości obrażeń za każde 2 obrażenia, które się na nim znajdują.",
+        "traits": "Potwór. Insekt. Zaraza."
+    },
+    {
+        "code": "10722",
+        "name": "Srebrzysta zaraza",
+        "text": "<b>Odkrycie</b> – Umieść Srebrzystą zarazę w grze, w twoim obszarze zagrożenia. Limit 1 na badacza.\n<b>Wymuszony</b> – Po tym, jak dobierzesz 1 lub więcej kart z twojej talii: umieść 1 żeton zasobu na Srebrzystej zarazie, jako blask.\n<b>Wymuszony</b> – Jeśli na Srebrzystej zarazie znajduje się łącznie 6 blasków: umieść odłożoną na bok kopię Kryształowego pasożyta w grze, w twojej lokalizacji. Usuń Srebrzystą zarazę z gry.",
+        "traits": "Moc. Zaraza."
+    },
+    {
+        "code": "10723",
+        "name": "Zwapnienie",
+        "text": "<b>Odkrycie</b> – Umieść Zwapnienie w grze, w twoim obszarze zagrożenia. Limit 1 na badacza.\n<b>Wymuszony</b> – Za pierwszym razem, gdy się poruszysz w każdej rundzie: otrzymujesz 1 bezpośrednie obrażenie.\n[action]: Wykonaj test [agility] (3). Jeśli twój test zakończy się sukcesem, odrzuć Zwapnienie. (Możesz otrzymać 1 bezpośrednie obrażenie, aby ten test automatycznie zakończył się sukcesem).",
+        "traits": "Niebezpieczeństwo. Zaraza."
+    },
+    {
+        "code": "10724",
+        "name": "Miazmatyczny cień",
+        "text": "Powściągliwy. Łowca. <b>(Noc [night])</b> Nieuchwytny.\nNie może otrzymywać obrażeń inaczej niż przy pomocy kart z cechą [[Zaklęcie]], [[Relikwia]], [[Nauka]] lub kart spotkań.\n<b>Wymuszony</b> – Kiedy odrzucisz 1 lub więcej kart z ręki w lokalizacji Miazmatycznego cienia, jeśli jest przygotowany: wchodzi z tobą w zwarcie i wykonuje natychmiastowy atak.",
+        "traits": "Potwór. Kolor."
+    },
+    {
+        "code": "10725",
+        "name": "Obce podszepty",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (3). Za każdy punkt, o który twój test zakończył się porażką, musisz wybrać:\n- Otrzymujesz 1 obrażenie, które może zostać przypisane tylko do atutu, który kontrolujesz.\n- Otrzymujesz 1 punkt przerażenia, który może zostać przypisany tylko do atutu, który kontrolujesz.\n- Odrzuć 1 losową kartę z twojej ręki.",
+        "traits": "Moc. Kolor."
+    },
+    {
+        "code": "10726",
+        "flavor": "Na skórze pojawiają się guzkowate, łuszczące się narośle przypominające łuski lub szczątkowe paznokcie.",
+        "name": "Dziwne mutacje",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (5). Obniż trudność tego testu o 1 za każdy punkt przerażenia na tobie. Jeśli twój test zakończy się porażką, musisz otrzymać 2 punkty przerażenia albo odrzucić 2 losowe karty z twojej ręki.",
+        "traits": "Moc."
+    },
+    {
+        "code": "10727",
+        "name": "Grzybicza zgnilizna",
+        "text": "<b>Odkrycie</b> – Dołącz Grzybiczą zgniliznę do kontrolowanego przez ciebie atutu z cechą [[Przedmiot]], do którego nie dołączono Grzybiczej zgnilizny. Jeśli nie możesz tego zrobić, Grzybicza zgnilizna zyskuje słowo kluczowe Mroczna fala.\nTraktuj pole tekstowe atutu, do którego dołączono tę kartę, jakby było puste (z wyjątkiem [[cech]]).\n[action]: Wykonaj test [combat] (3). Jeśli twój test zakończy się sukcesem, odrzuć Grzybiczą zgniliznę. W przeciwnym razie otrzymujesz 1 obrażenie.",
+        "traits": "Niebezpieczeństwo. Zaraza."
+    },
+    {
+        "code": "10728",
+        "flavor": "Rany nie chcą się goić i wydzielają ostry, chemiczny zapach.",
+        "name": "Wyczerpanie",
+        "text": "<b>Odkrycie</b> – Wykonaj test [combat] (5). Obniż trudność tego testu o 1 za każde obrażenie na tobie. Jeśli twój test zakończy się porażką, musisz otrzymać 2 obrażenia albo wybrać kartę z najwyższym wydrukowanym kosztem na twojej ręce i odrzucić ją.",
+        "traits": "Niebezpieczeństwo. Zaraza."
+    },
+    {
+        "code": "10729",
+        "name": "Wyschnięcie",
+        "text": "<b>Odkrycie</b> – Umieść Wyschnięcie w grze, obok talii tajemnic.\nJako dodatkowy koszt zagrania karty przez badacza, musi on otrzymać 1 obrażenie.\n<b>Wymuszony</b> – Koniec rundy: odrzuć z gry 1 kopię Wyschnięcia. (Maksymalnie raz na rundę).",
+        "traits": "Zaraza."
+    },
+    {
+        "code": "10730",
+        "name": "Empirejska światłość",
+        "text": "<b>(Dzień [day]) Odkrycie</b> – Wykonaj test [willpower] (2). Zwiększ trudność tego testu o 2, jeśli masz na ręce 5 lub więcej kart. Jeśli test zakończy się porażką, wybierz i odrzuć 2 karty z twojej ręki.\n<b>(Noc [night]) Odkrycie</b> – Odrzuć 1 losową kartę z twojej ręki. Wykonaj test [willpower] (X). X to wydrukowany koszt danej karty. Jeśli test zakończy się porażką, otrzymujesz 2 punkty przerażenia.",
+        "traits": "Moc. Kolor."
+    },
+    {
+        "code": "10731",
+        "flavor": "Kogo widzisz za zasłoną?",
+        "name": "Urzekający blask",
+        "text": "Mroczna fala.\n<b>Odkrycie</b> – Umieść Urzekający blask w grze, w twoim obszarze zagrożenia. Limit 1 na badacza.\n<b>Wymuszony</b> – Jeśli nie masz na ręce żadnych kart: otrzymujesz 5 punktów przerażenia i odrzuć Urzekający blask.",
+        "traits": "Moc. Kolor."
+    },
+    {
+        "code": "10732",
+        "name": "Trujący kwiat",
+        "text": "Mściwy.\n<b>(Dzień [day])</b> Trujący kwiat dostaje +1 do wytrzymałości i +1 do wartości obrażeń za każde znajdujące się na nim zarośla.\n<b>(Noc [night])</b> Trujący kwiat dostaje +1 do walki i +1 do wartości obrażeń za każde znajdujące się na nim zarośla.\n<b>Wymuszony</b> – Koniec rundy: umieść 1 żeton zasobu na Trującym kwiecie, jako zarośla.",
+        "traits": "Stworzenie. Flora. Zmutowany."
+    },
+    {
+        "code": "10733",
+        "flavor": "Lepiej nie próbuj go głaskać.",
+        "name": "Leśny obserwator",
+        "text": "Powściągliwy. <b>(Noc [night])</b> Nieuchwytny.\n<b>Rozstawienie</b> – Dowolna lokalizacja (pusta, jeśli to możliwe).\n<b>Wymuszony</b> – Po tym, jak Leśny obserwator wejdzie do gry: umieść na nim 1 żeton zagłady.",
+        "traits": "Stworzenie. Flora. Zmutowany."
+    },
+    {
+        "code": "10734",
+        "flavor": "Połowa ciała majestatycznego stworzenia została zastąpiona przez tkankę przewodzącą przypominającą korę.",
+        "name": "Jeleń ze ślimaczym porożem",
+        "text": "Nieuchwytny. <b>(Noc [night])</b> Łowca.\nKażdy badacz w lokalizacji Jelenia ze ślimaczym porożem i każdej połączonej lokalizacji dostaje –2 do wszystkich umiejętności podczas fazy Mitów.",
+        "traits": "Stworzenie. Potwór. Flora. Zmutowany."
+    },
+    {
+        "code": "10735",
+        "name": "Rozkwit",
+        "text": "<b>Odkrycie</b> – Wybierz najbliższego wroga z cechą [[Flora]] i wylecz z niego wszystkie obrażenia (jeśli dany wróg jest [[Elitarny]], zamiast tego wylecz z niego 2 [per_investigator] obrażeń). Jeśli w wyniku tego efektu nie zostały wyleczone żadne obrażenia, odrzucaj karty z wierzchu talii spotkań, dopóki nie odrzucisz karty z cechą [[Flora]], i dobierz ją.",
+        "traits": "Moc."
+    },
+    {
+        "code": "10736",
+        "name": "Ściana cierni",
+        "text": "<b>Odkrycie</b> – Dołącz Ścianę cierni do najbliższej lokalizacji, do której nie dołączono Ściany cierni.\n<b>(Dzień [day]) Wymuszony</b> – Kiedy poruszysz się do lokalizacji, do której dołączono tę kartę: otrzymujesz 2 obrażenia. Odrzuć Ścianę cierni.\n<b>(Noc [night]) Wymuszony</b> – Kiedy poruszysz się do lokalizacji, do której dołączono tę kartę, lub ją opuścisz: otrzymujesz 1 obrażenie.",
+        "traits": "Niebezpieczeństwo. Flora."
+    },
+    {
+        "code": "10737",
+        "flavor": "...wydaje się, że nawet roślinożercy rozwinęli niezwykłą zdolność planowania, koordynowania i polowania.\n– Dr Rosa Marquez, <i>Dziennik grupy badawczej, 1926</i>",
+        "name": "Zew dziczy",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (3). Jeśli twój test zakończy się porażką, wybierz najbliższego wroga. Dany wróg atakuje cię. Jeśli twój test zakończył się porażką i nie wybrałeś żadnego wroga, zamiast tego otrzymujesz 2 obrażenia.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "10738",
+        "flavor": "„...a ich zarodniki mają zapach gnijącego mięsa”.\n– Dr Rosa Marquez, <i>Dziennik grupy badawczej, 1926</i>",
+        "name": "Czarny muchomor",
+        "text": "<b>(Dzień [day])</b> Powściągliwy. <b>(Noc [night])</b> Masywny.\n<b>Wymuszony</b> – Po tym, jak odkryjesz żeton wskazówki w lokalizacji Czarnego muchomora lub w połączonej lokalizacji, jeśli jest przygotowany: otrzymujesz 1 bezpośredni punkt przerażenia.",
+        "traits": "Flora. Zmutowany."
+    },
+    {
+        "code": "10739",
+        "flavor": "Porosty ożywiają obdarte z mięśni kości.",
+        "name": "Porośnięte zwłoki",
+        "text": "<b>(Dzień [day])</b> Porośnięte zwłoki nie mogą się poruszać. <b>(Noc [night])</b> Łowca. Czujny.\n<b>Wymuszony</b> – Po tym, jak Porośnięte zwłoki zaatakują: wylecz z nich 1 obrażenie.",
+        "traits": "Humanoid. Potwór. Flora. Zmutowany."
+    },
+    {
+        "code": "10740",
+        "name": "Zarodniki psychotropowe",
+        "text": "<b>Odkrycie</b> – Umieść Zarodniki psychotropowe w grze, w twoim obszarze zagrożenia. Limit 1 na badacza.\n<b>Wymuszony</b> – Za pierwszym razem w każdej rundzie, gdy dobierzesz 1 lub więcej kart z twojej talii: otrzymujesz 1 bezpośredni punkt przerażenia.\n[action]: Wykonaj test [intellect] (3). Jeśli twój test zakończy się sukcesem, odrzuć Zarodniki psychotropowe. (Możesz otrzymać 1 bezpośredni punkt przerażenia, aby ten test automatycznie zakończył się sukcesem).",
+        "traits": "Niebezpieczeństwo. Flora."
+    },
+    {
+        "code": "10741",
+        "name": "Nagła mutacja",
+        "text": "<b>Odkrycie</b> – Dołącz do najbliższego nie-[[Elitarnego]] wroga. Jeśli nie możesz tego zrobić, przeszukaj talię spotkań i stos odrzuconych kart spotkań w poszukiwaniu wroga z cechą [[Zmutowany]] i dobierz go.\n<b>Wymuszony</b> – Kiedy wróg, do którego dołączono tę kartę, zostanie pokonany: odrzucaj karty z wierzchu talii spotkań, dopóki nie odrzucisz wroga, i rozstaw danego wroga w tej lokalizacji.",
+        "traits": "Moc. Kolor."
+    },
+    {
+        "code": "10742",
+        "flavor": "Ze wszystkich gatunków przetrwa nie ten, który jest najsilniejszy ani najinteligentniejszy. Przetrwa ten, który potrafi się najlepiej dostosować.\n– Karol Darwin",
+        "name": "Nienaturalny rozrost",
+        "text": "<b>Odkrycie</b> – Umieść 1 żeton zagłady na najbliższym wrogu, na którym nie ma żetonów zagłady. Jeśli w wyniku tego efektu nie umieszczono żadnego żetonu zagłady, odrzuć 2 losowe karty z twojej ręki.",
+        "traits": "Klątwa."
+    },
+    {
+        "code": "10743",
+        "name": "Pali się!",
+        "text": "<b>Odkrycie</b> – Dołącz Pali się! do najbliższej lokalizacji, do której nie jest dołączona żadna kopia Pali się! (połączonej z lokalizacją z dołączoną kopią Pali się!, jeśli to możliwe).\n[action]: Wykonaj test [agility] (4). Jeśli test zakończy się sukcesem, odrzuć Pali się!.\n<b>Wymuszony</b> – Koniec rundy: każda karta z wartością wytrzymałości znajdująca się w tej lokalizacji otrzymuje 1 bezpośrednie obrażenie.",
+        "traits": "Niebezpieczeństwo."
+    }
+]

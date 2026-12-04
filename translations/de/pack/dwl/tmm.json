@@ -8,22 +8,22 @@
     {
         "code": "02106",
         "name": "Bruder Xavier",
-        "subname": "Pure of Spirit",
-        "text": "Du bekommst +1 [willpower].\nBruder Xavier darf Schaden und/oder Horror zugewiesen werden, der anderen Ermittlern an deinem Ort zugefügt worden ist.\nSobald Bruder Xavier besiegt ist: Füge einem Gegner an deinem Ort 2 Schaden zu.",
+        "subname": "Rein im Geist",
+        "text": "Du bekommst +1 [willpower].\nBruder Xavier darf Schaden und/oder Horror zugewiesen werden, der anderen Ermittlern an deinem Ort zugefügt worden ist.\n[reaction] Sobald Bruder Xavier besiegt ist: Füge einem Gegner an deinem Ort 2 Schaden zu.",
         "traits": "Verbündeter.",
         "slot": "Verbündeter"
     },
     {
         "code": "02107",
         "name": "„Ich habe einen Plan!“",
-        "text": "<b>Kampf</b>. Dieser Angriff verwendet [intellect]. Du fügst für diesen Angriff +1 Schaden für jeden Hinweis zu, den du hast (maximal +3 Schaden).",
+        "text": "<b>Kampf.</b> Dieser Angriff verwendet [intellect]. Du fügst für diesen Angriff +1 Schaden für jeden Hinweis zu, den du hast (maximal +3 Schaden).",
         "traits": "Erkenntnis. Taktik.",
         "flavor": "Das ist der schlechteste Plan, den ich je gehört habe. Also, worauf warten wir noch?"
     },
     {
         "code": "02108",
         "name": "Spurensucher",
-        "text": "[free] Falls du in deinem Zug nicht mit einem Gegner in einen Kampf verwickelt bist, erschöpfe Spurensucher: Bewege dich auf einen verbundenen Ort.",
+        "text": "[fast] Falls du in deinem Zug nicht mit einem Gegner in einen Kampf verwickelt bist, erschöpfe Spurensucher: Bewege dich auf einen verbundenen Ort.",
         "traits": "Talent.",
         "flavor": "Forscher, die hinter dem Grauen her sind, halten sich gerne in ungewöhnlichen fernen Gegenden auf.\nH.P. Lovecraft, „Das Bild im Haus“"
     },
@@ -63,7 +63,7 @@
     {
         "code": "02114",
         "name": "Feuerlöscher",
-        "text": "[action]: <b>Kampf.</b>. Du bekommst für diesen Angriff +1 [combat].\n[action] Schicke Feuerlöscher ins Exil: <b>Entkommen</b>. Du bekommst für diese Probe +3 [agility]. Falls die Probe gelingt, entkommst du auch jedem anderen Gegner, der mit dir in einen Kampf verwickelt ist.",
+        "text": "[action]: <b>Kampf.</b> Du bekommst für diesen Angriff +1 [combat].\n[action] Schicke Feuerlöscher ins Exil: <b>Entkommen.</b> Du bekommst für diese Probe +3 [agility]. Falls die Probe gelingt, entkommst du auch jedem anderen Gegner, der mit dir in einen Kampf verwickelt ist.",
         "traits": "Gegenstand. Werkzeug. Nahkampf.",
         "slot": "Hand"
     },
@@ -76,14 +76,14 @@
     {
         "code": "02116",
         "name": "Tabakpfeife",
-        "text": "Anwendungen (3 Vorräte).\n[free] Gib 1 Vorrat aus, erschöpfe Tabakpfeife und nimm 1 Schaden: Heile 1 Horror.",
+        "text": "Anwendungen (3 Vorräte).\n[fast] Gib 1 Vorrat aus, erschöpfe Tabakpfeife und nimm 1 Schaden: Heile 1 Horror.",
         "traits": "Gegenstand.",
-        "flavor": "Eine gute Pfeife beruhigt auch die angespannsten Nerven."
+        "flavor": "Eine gute Pfeife beruhigt auch die angespanntesten Nerven."
     },
     {
         "code": "02117",
         "name": "Schmerzmittel",
-        "text": "Anwendungen (3 Vorräte).\n[free] Gib 1 Vorrat aus, erschöpfe Schmerzmittel und nimm 1 Horror: Heile 1 Schaden.",
+        "text": "Anwendungen (3 Vorräte).\n[fast] Gib 1 Vorrat aus, erschöpfe Schmerzmittel und nimm 1 Horror: Heile 1 Schaden.",
         "traits": "Gegenstand.",
         "flavor": "Die empfohlene Dosierung nicht überschreiten."
     }

@@ -1,0 +1,25 @@
+[
+    {
+        "code": "90081",
+        "name": "Ojciec Mateo",
+        "subname": "Ksiądz",
+        "text": "[fast] Podczas twojej tury: zapieczętuj żeton [bless] na badaczu w twojej lokalizacji, na którym nie ma zapieczętowanego żetonu [bless]. (Limit raz na rundę).\n[reaction] Kiedy badacz miałby odkryć żeton chaosu: zamiast tego rozpatrz żeton [bless] zapieczętowany na tym badaczu. Uwolnij ten żeton.\nEfekt [elder_sign]: +1. Rozpatrz zdolność [fast] Ojca Mateo, ignorując jej limit.",
+        "traits": "Wyznawca. Stróż.",
+        "back_flavor": "Życie Matea Castile nie należało do najłatwiejszych, odkąd został księdzem. Przez ostatnie dziesięciolecia sytuacja w Meksyku była niestabilna. Ojciec Mateo próbował pogodzić swoją wiarę z pragmatycznymi obawami przed represjami, ponieważ państwo zakazywało ewangelizacji. Jednak nie to wystawiło jego wiarę na najcięższą próbę. Okoliczne morderstwa i porwania nie miały charakteru politycznego, jak podejrzewał. W sercu nadciągającej wojny rozkwita koszmarny i odrażający kult. Mateo zastanawia się, jak łaskawy i miłosierny Bóg może pozwalać na istnienie tego, co ujrzał tamtej nocy.",
+        "back_text": "<b>Rozmiar talii</b>: 30.\n<b>Opcje tworzenia talii</b>: karty Mistyka ([mystic]) o poziomie 0–3, karty z cechą [[Błogosławiony]] o poziomie 0–5, karty neutralne o poziomie 0–5, do 5 innych kart ze słowem kluczowym Pieczęć o poziomie 0–5.\n<b>Wymogi tworzenia talii</b> (nie wliczane do wielkości talii): Kodeks Wieczności, Węże Yiga, 1 losowe podstawowe osłabienie."
+    },
+    {
+        "code": "90082",
+        "name": "Kodeks Wieczności",
+        "subname": "finis omnium nunc est",
+        "text": "Tylko talia Ojca Mateo. Zaawansowana. Pieczęć ([elder_sign] lub maksymalnie 3 [bless]).\nDostajesz +1 do każdej z twoich umiejętności, dopóki znajduje się tu zapieczętowany żeton.\n[reaction] Kiedy badacz w twojej lokalizacji miałby odkryć żeton chaosu z worka chaosu: zamiast tego dany badacz rozpatruje zapieczętowany tu żeton, a następnie go uwalnia. (Limit raz na test).",
+        "traits": "Przedmiot. Relikwia. Księga. Błogosławiony.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "90083",
+        "name": "Węże Yiga",
+        "text": "Zaawansowana. <b>Polowanie</b> – Tylko Ojciec Mateo. Łowca.\n<b>Odkrycie</b> – Przeszukaj worek chaosu i wszystkie obszary gry w poszukiwaniu żetonu [elder_sign] oraz wszystkich żetonów [bless] i zapieczętuj je na Wężach Yiga.",
+        "traits": "Humanoid. Potwór. Wężowy."
+    }
+]

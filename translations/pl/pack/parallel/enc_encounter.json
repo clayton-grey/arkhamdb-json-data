@@ -1,0 +1,33 @@
+[
+    {
+        "code": "90094",
+        "name": "Urzekający bis",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to liczba taktów.\n[cultist]: –2. Jeśli test zakończy się porażką, musisz albo wydać 1 wskazówkę, albo otrzymać 1 obrażenie.\n[tablet]: –3 (zamiast tego –5, jeśli wśród kontrolowanych przez ciebie kart są karty z 3 lub więcej klas).\n[elder_thing]: –2. Jeśli Złowrogi solista znajduje się w twojej lokalizacji, odkryj kolejny żeton.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to o 1 więcej niż liczba taktów.\n[cultist]: –3. Jeśli test zakończy się porażką, musisz wydać 1 wskazówkę i otrzymać 1 obrażenie.\n[tablet]: –4 (zamiast tego –6, jeśli wśród kontrolowanych przez ciebie kart są karty z 3 lub więcej klas).\n[elder_thing]: –3. Jeśli Złowrogi solista znajduje się w twojej lokalizacji, zamiast tego test automatycznie kończy się porażką."
+    },
+    {
+        "code": "90095",
+        "flavor": "Teatr jest zamknięty i cichy, tak jak od tamtych dni, gdy wystawiano widmową inscenizację <i>Króla w Żółci</i>. Gdy rozglądasz się po otoczeniu, znów to słyszysz – nawiedzające skrzypce. Ktoś tu jest i podtrzymuje pamięć o tamtym przedstawieniu.",
+        "name": "Nawiedzenie Teatru Warda",
+        "text": "[fast] Jeśli znajdujesz się w lokalizacji Złowrogiego solisty, odrzuć z twojej ręki po 1 karcie z każdej klasy ([guardian], [seeker], [rogue], [mystic] i [survivor]): <b>Pertraktacje.</b> Automatycznie wymknij się Złowrogiemu soliście. Do końca rundy traktuj pole tekstowe Złowrogiego solisty tak, jakby było puste (z wyjątkiem [[Cech]]).",
+        "back_name": "Tren Mgieł Carcosy",
+        "back_flavor": "Solista podąża twoim śladem, zawsze obecny i wciąż grający tę szaleńczą pieśń. Czujesz, jak nuty zakorzeniają się w twoim umyśle, grożąc, że wyrwą cię z teatru i przeniosą do innego świata – takiego, który, jak sądzisz, już kiedyś odwiedziłeś…",
+        "back_text": "Umieść 1 żeton zasobu na karcie pomocy scenariusza, jako takt. Następnie, jeśli jest tam 5 lub więcej taktów, każdy badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej.\nW przeciwnym razie każdy badacz musi wykonać test [willpower] (3). Każdy badacz, którego test zakończy się porażką, otrzymuje 1 punkt przerażenia i odkłada na bok 1 kontrolowany przez siebie atut nie-osłabienie bez słowa kluczowego Trwały. Następnie wtasuj każdy atut odłożony na bok w wyniku tego efektu do talii rekwizytów. Jeśli test każdego badacza zakończy się porażką, usuń 1 [per_investigator] obrażeń ze Złowrogiego solisty.\nUmieszczaj wskazówki na każdej odkrytej lokalizacji, do jej wartości wskazówek.\nWtasuj stos odrzuconych kart spotkań do talii spotkań. Przywróć tę tajemnicę do Tajemnicy 1a."
+    },
+    {
+        "code": "90096",
+        "flavor": "Solista stoi na scenie, a jego tyczkowate ramiona poruszają się z mechaniczną precyzją, gdy gra na skrzypcach. Jego twarz spowija cień, lecz jego pieśń podąża za tobą po całym teatrze.",
+        "name": "Odetnij się od przeszłości",
+        "text": "[fast] Badacze znajdujący się w tej samej lokalizacji z cechą [[Prywatna]] wydają, jako grupa, 1 [per_investigator] wskazówek: <b>Pertraktacje.</b> Odkryj 3 wierzchnie karty talii rekwizytów i wybierz badacza, który dobierze 1 z nich. Potasuj pozostałe karty i umieść je na spodzie talii rekwizytów.\n<b>Cel</b> – Jeśli Złowrogi solista znajduje się w puli zwycięstwa, talia postępuje.",
+        "back_name": "Ostatni ukłon",
+        "back_flavor": "Solista osuwa się przed tobą i pada na podłogę w kłębie gryzącego, czarnego dymu i żarzących się iskier, cuchnąc kalafonią. Skóra cię piecze, a oczy łzawią, zmuszając cię do odwrócenia wzroku. Kaszlesz i machasz rękami, by rozwiać dym, aż w końcu ten się rozprasza. Po soliście nie ma ani śladu. W teatrze znów panuje cisza, podobnie jak w twoim umyśle. Jakiekolwiek niedokończone sprawy wiązały się z tą sceną, wydają się teraz zamknięte. Odwracasz się i wracasz do przedsionka, gotów na dobre zostawić Teatr Warda za sobą.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "90097",
+        "name": "Złowrogi solista",
+        "subname": "Trubadur z Carcosy",
+        "text": "Czujny. Powściągliwy. Nieuchwytny. Łowca.\nJako dodatkowy koszt zagrania nie-neutralnej karty w lokalizacji Złowrogiego solisty musisz otrzymać 1 punkt przerażenia.\n<b>Wymuszony</b> – Na koniec fazy wrogów, jeśli Złowrogi solista jest przygotowany: każdy badacz znajdujący się w lokalizacji Złowrogiego solisty lub każdej połączonej lokalizacji otrzymuje 1 bezpośredni punkt przerażenia.",
+        "traits": "Potwór. Elitarny."
+    }
+]

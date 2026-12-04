@@ -4,14 +4,14 @@
         "flavor": "« Si tu souffles encore une fois dans ce truc, je te le fais manger. »",
         "name": "Sifflet Antiémeute",
         "text": "Vous avez le droit d'effectuer une action supplémentaire lors de votre tour qui ne peut être utilisée que pour <b>Engager</b>.",
-        "traits": "Objet. Outil",
+        "traits": "Objet. Outil.",
         "slot": "Accessoire"
     },
     {
         "code": "07109",
-        "flavor": "Lita étrécit ses yeux et raffermit sa prise. Ils ne partiront pas. Pas cette fois. Plus jamais",
+        "flavor": "Lita étrécit ses yeux et raffermit sa prise. Ils ne partiront pas. Pas cette fois. Plus jamais.",
         "name": "Chasse Vertueuse",
-        "text": "<b>Engager</b>. Choisissez un ennemi éloigné de 2 lieux ou moins. Déplacez-vous (d'un lieu à la fois) jusqu'au lieu de cet ennemi, engagez-le et ajoutez à la réserve du Chaos un nombre de pions [bless] égal à la valeur d'horreur de cet enenmi.",
+        "text": "<b>Engager</b>. Choisissez un ennemi éloigné de 2 lieux ou moins. Déplacez-vous (d'un lieu à la fois) jusqu'au lieu de cet ennemi, engagez-le et ajoutez à la réserve du Chaos un nombre de pions [bless] égal à la valeur d'horreur de cet ennemi.",
         "traits": "Tactique. Béni."
     },
     {

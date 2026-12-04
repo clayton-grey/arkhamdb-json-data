@@ -42,5 +42,13 @@
     {
         "code": "treachery",
         "name": "Traîtrise"
+    },
+    {
+        "code": "key",
+        "name": "Clef"
+    },
+    {
+        "code": "enemy_location",
+        "name": "Lieu-Ennemi"
     }
 ]

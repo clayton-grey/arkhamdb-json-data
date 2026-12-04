@@ -1,0 +1,25 @@
+[
+    {
+        "code": "90081",
+        "name": "Pater Mateo",
+        "subname": "Der Priester",
+        "text": "[fast] Während deines Zuges: Versiegle einen [bless]-Marker auf einem Ermittler an deinem Ort ohne einen auf ihm versiegelten [bless]-Marker. (Nur ein Mal pro Runde.)\n[reaction] Sobald ein Ermittler einen Chaosmarker enthüllen würde: Handle stattdessen den auf ihm versiegelten [bless]-Marker ab. Setze jenen Marker frei.\n[elder_sign]-Effekt: +1. Handle Pater Mateos [fast]-Fähigkeit ab, ignoriere dabei die oben genannte Beschränkung.",
+        "traits": "Glaubender. Wärter.",
+        "back_flavor": "Das Leben von Mateo Castile ist seit seiner Priesterweihe nicht immer leicht gewesen. In den letzten Jahrzehnten haben Instabilität und Konflikte Mexiko erschüttert. Pater Mateo hat sich bemüht seinen Glauben mit dem pragmatischen Anliegen des Predigers in Einklang zu bringen, auch wenn das Gesetz ihm das verbietet. Aber es war etwas anderes, das Mateos Glauben in seinen Grundfesten erschüttert hat. Anders als er zuerst vermutet hatte, waren die Morde und Entführungen in seinem Umfeld nicht politisch motiviert. Ein grausamer und furchterregender Kult gedeiht in dem sich zusammenbrauenden Krieg. Mateo fragt sich, wie ein gütiger und liebender Gott die Dinge zulassen kann, die er in jener Nacht sah.",
+        "back_text": "<b>Deckgröße</b>: 30.\n<b>Deckbau-Optionen</b>: Mystikerkarten ([mystic]) Stufe 0-3, [[Gesegnet]]-Karten Stufe 0-5, Neutrale Karten Stufe 0-5, bis zu fünf Karten mit \"versiegeln\" Stufe 0-5.\n<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße): Der Kodex der Zeitalter, Schlangen des Yig, 1 zufällige Grundschwäche."
+    },
+    {
+        "code": "90082",
+        "name": "Der Kodex der Zeitalter",
+        "subname": "finis omnium nunc est",
+        "text": "Nur für das Deck von Pater Mateo. Weiterentwickelt. Versiegeln ([elder_sign] oder bis zu 3 [bless]).\nDu bekommst +1 auf alle deine Fertigkeiten, solange ein Marker auf dieser Karte versiegelt ist.\n[reaction] Sobald ein Ermittler an deinem Ort einen Chaosmarker aus dem Chaosbeutel enthüllen würde: Dieser Ermittler handelt stattdessen einen Marker ab, der hier versiegelt worden ist. Dann setze diesen Marker frei. (Nur ein Mal pro Probe.)",
+        "traits": "Gegenstand. Relikt. Buch. Gesegnet.",
+        "slot": "Hand"
+    },
+    {
+        "code": "90083",
+        "name": "Schlangen des Yig",
+        "text": "Weiterentwickelt. <b>Beute</b> - Nur Pater Mateo. Jäger.\n<b>Enthüllung</b> - Durchsuche den Chaosbeutel und alle Spielzonen nach dem [elder_sign]-Chaosmarker und jedem [bless]-Marker und versiegle sie auf den Schlangen des Yig.",
+        "traits": "Humanoid. Monster. Schlange."
+    }
+]

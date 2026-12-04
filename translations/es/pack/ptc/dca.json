@@ -28,7 +28,7 @@
         "code": "03308",
         "name": "Óbolo de Caronte",
         "subname": "El pago del barquero",
-        "text": "Permanente. Excepcional.\nAl obtener experiencia durante la resolución de un escenario, si no fuiste derrotado durante ese escenario, obtienes 2 puntos de experiencia adicionales. si fuiste derrotado durante ese escenario, <b>mueres</b>.",
+        "text": "Permanente. Excepcional.\nAl obtener experiencia durante la resolución de un escenario, si no fuiste derrotado durante ese escenario, obtienes 2 puntos de experiencia adicionales. Si fuiste derrotado durante ese escenario, <b>mueres</b>.",
         "traits": "Objeto. Reliquia."
     },
     {
@@ -47,7 +47,7 @@
     {
         "code": "03311",
         "name": "Distorsión temporal",
-        "text": "Rápido. Juega esta carta inmediatamente después de que un investigador que esté en tu Lugar termine de resolver una acción durante su turno.\nDeshaz esa acción <em>(haz que el estado del juego vuelva a ser exactamente igual a como era antes de que se realizara esa acción, incluyendo el coste de ésta).</em>",
+        "text": "Rápido. Juega esta carta inmediatamente después de que un investigador que esté en tu Lugar termine de resolver una acción durante su turno.\nDeshaz esa acción <em>(haz que el estado del juego vuelva a ser exactamente igual a como era antes de que se realizara la acción, excepto haber jugado Distorsión temporal y su coste).</em>",
         "traits": "Hechizo. Paradoja."
     },
     {

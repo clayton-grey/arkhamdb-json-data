@@ -4,6 +4,10 @@
         "name": "Podstawka"
     },
     {
+        "code": "core_ch2",
+        "name": "Podstawka 2026"
+    },
+    {
         "code": "dwl",
         "name": "Dziedzictwo Dunwich"
     },
@@ -12,12 +16,20 @@
         "name": "Na krawędzi Ziemi"
     },
     {
+        "code": "fhv",
+        "name": "Uczta w Dolinie Hemlock"
+    },
+    {
         "code": "investigator",
-        "name": "Talie Początkowe Badaczy"
+        "name": "Talie początkowe badaczy"
+    },
+    {
+        "code": "investigator_decks_ch2",
+        "name": "Talie badaczy"
     },
     {
         "code": "parallel",
-        "name": "Parallel"
+        "name": "Badacze z równoległego świata"
     },
     {
         "code": "promotional",
@@ -29,26 +41,42 @@
     },
     {
         "code": "return",
-        "name": "Powrót do..."
+        "name": "Powrót..."
+    },
+    {
+        "code": "scenario_packs_ch2",
+        "name": "Scenariusze"
     },
     {
         "code": "side_stories",
-        "name": "Scenariusze Poboczne"
+        "name": "Historie poboczne"
+    },
+    {
+        "code": "small_campaign_expansions",
+        "name": "Małe rozszerzenie kampanijne"
     },
     {
         "code": "tcu",
-        "name": "Przerwany Krąg"
+        "name": "Przerwany krąg"
+    },
+    {
+        "code": "tdc",
+        "name": "Zatopione Miasto"
     },
     {
         "code": "tde",
-        "name": "Pożeracze Snów"
+        "name": "Pożeracze snów"
     },
     {
         "code": "tfa",
-        "name": "Zapomniana Era"
+        "name": "Zapomniana era"
     },
     {
         "code": "tic",
         "name": "Zmowa nad Innsmouth"
+    },
+    {
+        "code": "tsk",
+        "name": "Szkarłatne klucze"
     }
 ]

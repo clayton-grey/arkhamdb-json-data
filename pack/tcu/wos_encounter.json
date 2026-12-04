@@ -1,6 +1,6 @@
 [
     {
-        "back_text": "Hard / Expert\n[skull]: -X. X is the number of copies of Unfinished Business in the victory display. Reveal another token.\n[cultist]: -4. Until the end of the rount, each Heretic enemy in play gets +1 fight and +1 evade.\n[tablet]: -4. If you fail, trigger the forced ability on a copy of Unfinished Business in your threat area as if it were the end of the round.\n[elder_thing]: -2. If this is an attack or evasion attempt, resolve each haunted ability on your location.",
+        "back_text": "Hard / Expert\n[skull]: -X. X is the number of copies of Unfinished Business in the victory display. Reveal another token.\n[cultist]: -4. Until the end of the round, each Heretic enemy in play gets +1 fight and +1 evade.\n[tablet]: -4. If you fail, trigger the forced ability on a copy of Unfinished Business in your threat area as if it were the end of the round.\n[elder_thing]: -2. If this is an attack or evasion attempt, resolve each haunted ability on your location.",
         "code": "05161",
         "double_sided": true,
         "encounter_code": "the_wages_of_sin",
@@ -10,7 +10,7 @@
         "pack_code": "wos",
         "position": 161,
         "quantity": 1,
-        "text": "Easy / Standard\n[skull]: -X. X is 1 higher than the number of copies of Unfinished Business in the victory display.\n[cultist]: -3. Until the end of the round, each Heretic enemy in play gets +1 fight and +1 evade.\n[tablet]: -3. If you fail, trigger the forced ability on a copy of Unfinished Business in yout threat area as if it were the end of the round.\n[elder_thing]: -2. If you fail and this is an attack or evasion attempt, resolve each haunted ability on your location.",
+        "text": "Easy / Standard\n[skull]: -X. X is 1 higher than the number of copies of Unfinished Business in the victory display.\n[cultist]: -3. Until the end of the round, each Heretic enemy in play gets +1 fight and +1 evade.\n[tablet]: -3. If you fail, trigger the forced ability on a copy of Unfinished Business in your threat area as if it were the end of the round.\n[elder_thing]: -2. If you fail and this is an attack or evasion attempt, resolve each haunted ability on your location.",
         "type_code": "scenario"
     },
     {
@@ -41,6 +41,7 @@
         "double_sided": true,
         "encounter_code": "the_wages_of_sin",
         "encounter_position": 3,
+        "errata_date": "2019-09-27",
         "faction_code": "mythos",
         "flavor": "Hangman’s Hill is plunged into darkness as the spectral mist invades every inch of the woods and the chapel. Somewhere in the mist, the watcher spies its prey with eyes as empty as graves.",
         "illustrator": "Lenka Šimečková",
@@ -48,7 +49,7 @@
         "pack_code": "wos",
         "position": 163,
         "quantity": 1,
-        "text": "Locations cannot be flipped over.",
+        "text": "Locations cannot be flipped to their non-[[Spectral]] side.",
         "stage": 2,
         "type_code": "agenda"
     },
@@ -61,6 +62,7 @@
         "double_sided": true,
         "encounter_code": "the_wages_of_sin",
         "encounter_position": 4,
+        "errata_date": "2019-09-27",
         "faction_code": "mythos",
         "flavor": "You have come to Hangman’s Hill to investigate reports of ghost sightings and strange activity in the woods the last few nights, and to learn more about the witches who once hid in Arkham’s past - witches who have since emerged from the shadows in pursuit of some unholy purpose.",
         "illustrator": "Alexander Tooth",
@@ -68,13 +70,13 @@
         "pack_code": "wos",
         "position": 164,
         "quantity": 1,
-        "text": "Locations cannot be flipped over.",
+        "text": "Locations cannot be flipped to their [[Spectral]] side.",
         "stage": 1,
         "type_code": "act"
     },
     {
         "back_name": "Was it Worth It?",
-        "back_flavor": "When the last of the ghosts vanishes, she leaves behind a remembrance: something which does not fade along with the rest of her ephemeral form. Curious, you step forward and examine the object. It is a corn husk doll wearing a black cloak, with locks of hair made of red-dyed yarn. You're not sure what significance the doll holds, if any... nonetheless, a pyrrhic truth speaks to you from its expressionless face.\n<u>\"Was it worth it?\"</u> The doll seems to say.",
+        "back_flavor": "When the last of the ghosts vanishes, she leaves behind a remembrance: something which does not fade along with the rest of her ephemeral form. Curious, you step forward and examine the object. It is a corn husk doll wearing a black cloak, with locks of hair made of red-dyed yarn. You're not sure what significance the doll holds, if any... nonetheless, a pyrrhic truth speaks to you from its expressionless face.\n<i>\"Was it worth it?\"</i> The doll seems to say.",
         "back_text": "In your Campaign Log, under \"Mementos Discovered,\" record <i>Corn Husk Doll</i>.\n<b>(→R1)</b>",
         "clues": null,
         "code": "05165",
@@ -88,7 +90,7 @@
         "pack_code": "wos",
         "position": 165,
         "quantity": 1,
-        "text": "[free]: Flip your location over. (Group limit once per round at each location.)\nClues cannot be discovered at non-[[Spectral]] locations.\n<b>Objective</b> - Banish as many Heretics as you can. If there are 4 copies of Unfinished Business in the victory display, advance.",
+        "text": "[fast]: Flip your location over. (Group limit once per round at each location.)\nClues cannot be discovered at non-[[Spectral]] locations.\n<b>Objective</b> - Banish as many Heretics as you can. If there are 4 copies of Unfinished Business in the victory display, advance.",
         "stage": 2,
         "type_code": "act"
     },
@@ -152,7 +154,7 @@
         "encounter_code": "the_wages_of_sin",
         "encounter_position": 7,
         "faction_code": "mythos",
-        "flavor": "Few creatures call the wooded fields surrounding Hangman's Hill home. Patches of dark, pointed witchweed blossoms have choked out all other flora, and wisps of thin grey fog seep through the air, like long fingers reaching out for something to grasp.",
+        "flavor": "Few creatures call the wooded fields surrounding Hangman's Hill home. Patches of dark, pointed witchweed blossoms have choked out all other flora, and wisps of thin grey fog seep through the air, like long fingers reaching out for something to grasp.",
         "illustrator": "Dual Brush Studios",
         "name": "Haunted Fields",
         "pack_code": "wos",
@@ -438,7 +440,7 @@
         "position": 175,
         "quantity": 1,
         "shroud": 4,
-        "text": "<b>Forced</b> - After you draw a non-weakness card from your deck while at Chapel Attic: Place that card facedown beneath Chapel Attic, out of play.\n [reaction] After you successfully investigate Chapel Attic: Add each card beneath it to its owner's hand.",
+        "text": "<b>Forced</b> - After you draw a non-weakness card from your deck while at Chapel Attic: Place that card facedown beneath Chapel Attic, out of play.\n[reaction] After you successfully investigate Chapel Attic: Add each card beneath it to its owner's hand.",
         "type_code": "location"
     },
     {
@@ -454,7 +456,7 @@
         "position": 176,
         "quantity": 1,
         "shroud": 8,
-        "text": "While investigating Chapel Attic, add the number of cards in your hand to your skill value for the investigation.\n<b>Haunted</b> - Discard a random card from your hand (2 cards instead of you have 5 or more cards in hand).",
+        "text": "While investigating Chapel Attic, add the number of cards in your hand to your skill value for the investigation.\n<b>Haunted</b> - Discard a random card from your hand (2 cards instead if you have 5 or more cards in hand).",
         "traits": "Spectral.",
         "type_code": "location"
     },
@@ -505,7 +507,7 @@
         "pack_code": "wos",
         "position": 178,
         "quantity": 1,
-        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[free] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
+        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[fast] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
         "traits": "Monster. Geist. Witch. Spectral. Elite.",
         "type_code": "enemy"
     },
@@ -513,6 +515,7 @@
         "code": "05178b",
         "encounter_code": "the_wages_of_sin",
         "encounter_position": 21,
+        "errata_date": "2019-09-27",
         "faction_code": "mythos",
         "hidden": true,
         "name": "Unfinished Business",
@@ -520,7 +523,7 @@
         "position": 178,
         "quantity": 1,
         "flavor": "BRING ME TO HIM... I WISH TO SEE MY LOVE AGAIN...",
-        "text": "<blockquote><i>The thing moans and wails with sorrow, in between hollow, echoing sobs. There must be some way you can bring it peace.</i></blockquote>\nKeep this card in your threat area (this side faceup).\n<b>Forced</b> - At the end of the round: You must either take 1 horror or flip this card back to its enemy side.\n[action] If you are at Chapel Crypt and it has no clues on it: Test [intellect] or [combat] (4). If you succeed, the ghost is \"banished\" (resolve the text below).\n<hr><b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>You find a nameless coffin and remove the lid. The spirit weeps as it reaches out to touch the body inside, remembering the love it once held in its heart.</i></blockquote>\nAdd this card to the victory display.",
+        "text": "<blockquote><i>The thing moans and wails with sorrow, in between hollow, echoing sobs. There must be some way you can bring it peace.</i></blockquote>\nKeep this card in your threat area (this side faceup). If you are eliminated, flip it over.\n<b>Forced</b> - At the end of the round: You must either take 1 horror or flip this card back to its enemy side.\n[action] If you are at Chapel Crypt and it has no clues on it: Test [intellect] or [combat] (4). If you succeed, the ghost is \"banished\" (resolve the text below).\n<hr><b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>You find a nameless coffin and remove the lid. The spirit weeps as it reaches out to touch the body inside, remembering the love it once held in its heart.</i></blockquote>\nAdd this card to the victory display.",
         "type_code": "story",
         "victory": 1
     },
@@ -540,7 +543,7 @@
         "pack_code": "wos",
         "position": 178,
         "quantity": 1,
-        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[free] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
+        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[fast] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
         "traits": "Monster. Geist. Witch. Spectral. Elite.",
         "type_code": "enemy"
     },
@@ -548,6 +551,7 @@
         "code": "05178d",
         "encounter_code": "the_wages_of_sin",
         "encounter_position": 22,
+        "errata_date": "2019-09-27",
         "faction_code": "mythos",
         "hidden": true,
         "name": "Unfinished Business",
@@ -555,7 +559,7 @@
         "position": 178,
         "quantity": 1,
         "flavor": "BURN... LET IT BURN... LET IT ALL BURN...",
-        "text": "<blockquote><i>The charred ghost thrashes and howls in agony, as though in a constant state of torment. You cannot ease its suffering, but perhaps you can bring it justice.</i></blockquote>\nKeep this card in your threat area (this side faceup).\n<b>Forced</b> - At the end of the round: You must either take 1 damage or flip this card back to its enemy side.\n[action] If you are at The Gallows and it has no clues on it: Test [willpower] or [agility] (4). If you succeed, the ghost is \"banished\" (resolve the text below).\n<hr><b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>The fire spreads quickly, consuming the old wooden platform hungrily. The spirit's form twitches with a strange satisfaction.</i></blockquote>\nAdd this card to the victory display.",
+        "text": "<blockquote><i>The charred ghost thrashes and howls in agony, as though in a constant state of torment. You cannot ease its suffering, but perhaps you can bring it justice.</i></blockquote>\nKeep this card in your threat area (this side faceup). If you are eliminated, flip it over.\n<b>Forced</b> - At the end of the round: You must either take 1 damage or flip this card back to its enemy side.\n[action] If you are at The Gallows and it has no clues on it: Test [willpower] or [agility] (4). If you succeed, the ghost is \"banished\" (resolve the text below).\n<hr><b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>The fire spreads quickly, consuming the old wooden platform hungrily. The spirit's form twitches with a strange satisfaction.</i></blockquote>\nAdd this card to the victory display.",
         "type_code": "story",
         "victory": 1
     },
@@ -575,7 +579,7 @@
         "pack_code": "wos",
         "position": 178,
         "quantity": 1,
-        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[free] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
+        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[fast] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
         "traits": "Monster. Geist. Witch. Spectral. Elite.",
         "type_code": "enemy"
     },
@@ -583,6 +587,7 @@
         "code": "05178f",
         "encounter_code": "the_wages_of_sin",
         "encounter_position": 23,
+        "errata_date": "2019-09-27",
         "faction_code": "mythos",
         "hidden": true,
         "name": "Unfinished Business",
@@ -590,7 +595,7 @@
         "position": 178,
         "quantity": 1,
         "flavor": "THEY STOLE IT FROM ME... GIVE IT BACK TO ME...",
-        "text": "<blockquote><i>The spirit searches its surroundings frantically and grasps at you with desperate eyes. It must have lost something important - but what?</i></blockquote>\nKeep this card in your threat area (this side faceup).\n<b>Forced</b> - At the end of the round: You must either lose 2 resources or flip this card back to its enemy side.\n[action] If you are at Chapel Attic and it has no clues on it: Test [intellect] or [agility] (4). If you succeed, the ghost is \"banished\" (resolve the text below).\n<hr><b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>In an old cobwebbed trunk, you find all sorts of items belonging to the deceased. The sight of a crow skull amulet dipped in metal causes the ghost to gasp. \"I'm sorry, sister, I'm sorry...\" it weeps.</i></blockquote>\nAdd this card to the victory display.",
+        "text": "<blockquote><i>The spirit searches its surroundings frantically and grasps at you with desperate eyes. It must have lost something important - but what?</i></blockquote>\nKeep this card in your threat area (this side faceup). If you are eliminated, flip it over.\n<b>Forced</b> - At the end of the round: You must either lose 2 resources or flip this card back to its enemy side.\n[action] If you are at Chapel Attic and it has no clues on it: Test [intellect] or [agility] (4). If you succeed, the ghost is \"banished\" (resolve the text below).\n<hr><b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>In an old cobwebbed trunk, you find all sorts of items belonging to the deceased. The sight of a crow skull amulet dipped in metal causes the ghost to gasp. \"I'm sorry, sister, I'm sorry...\" it weeps.</i></blockquote>\nAdd this card to the victory display.",
         "type_code": "story",
         "victory": 1
     },
@@ -610,7 +615,7 @@
         "pack_code": "wos",
         "position": 178,
         "quantity": 1,
-        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[free] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
+        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[fast] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
         "traits": "Monster. Geist. Witch. Spectral. Elite.",
         "type_code": "enemy"
     },
@@ -618,6 +623,7 @@
         "code": "05178h",
         "encounter_code": "the_wages_of_sin",
         "encounter_position": 24,
+        "errata_date": "2019-09-27",
         "faction_code": "mythos",
         "hidden": true,
         "name": "Unfinished Business",
@@ -625,7 +631,7 @@
         "position": 178,
         "quantity": 1,
         "flavor": "MY BONES... WHAT HAVE THEY DONE TO MY BONES...",
-        "text": "<blockquote><i>The wraith is mangled and corrupted nearly beyond recognition. Something has torn through its insides and ripped its soul to shreds.</i></blockquote>\nKeep this card in your threat area (this side faceup).\n<b>Forced</b> - At the end of the round: You must either choose and discard 2 cards from your hand or flip this card back to its enemy side.\n[action] If you are at Heretics' Graves and it has no clues on it: Test [willpower] or [combat] (4). If you succeed, the ghost is \"banished\" (resolve the text below).\n<hr><b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>Digging up the bones was hard work, but as the spirit peers into its open grave, you can see its humanoid shape clearly for the first time.</i></blockquote>\nAdd this card to the victory display.",
+        "text": "<blockquote><i>The wraith is mangled and corrupted nearly beyond recognition. Something has torn through its insides and ripped its soul to shreds.</i></blockquote>\nKeep this card in your threat area (this side faceup). If you are eliminated, flip it over.\n<b>Forced</b> - At the end of the round: You must either choose and discard 2 cards from your hand or flip this card back to its enemy side.\n[action] If you are at Heretics' Graves and it has no clues on it: Test [willpower] or [combat] (4). If you succeed, the ghost is \"banished\" (resolve the text below).\n<hr><b>Do not read until this ghost is \"banished.\"</b>\n<blockquote><i>Digging up the bones was hard work, but as the spirit peers into its open grave, you can see its humanoid shape clearly for the first time.</i></blockquote>\nAdd this card to the victory display.",
         "type_code": "story",
         "victory": 1
     },
@@ -645,7 +651,7 @@
         "pack_code": "wos",
         "position": 178,
         "quantity": 1,
-        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[free] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
+        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[fast] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
         "traits": "Monster. Geist. Witch. Spectral. Elite.",
         "type_code": "enemy"
     },
@@ -680,7 +686,7 @@
         "pack_code": "wos",
         "position": 178,
         "quantity": 1,
-        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[free] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
+        "text": "Heretic gets +2 [per_investigator] health.\nWhile Heretic is at a non-[[Spectral]] location, it gains aloof and cannot be engaged or damaged.\n[fast] Spend 1 clue: <b>Parley.</b> Look at Heretic's other side <i>(without resolving its text)</i>.\n<b>Forced</b> - After Heretic is defeated: Flip it over and resolve the text on its other side.",
         "traits": "Monster. Geist. Witch. Spectral. Elite.",
         "type_code": "enemy"
     },

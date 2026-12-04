@@ -1,19 +1,31 @@
 [
     {
+        "code": "a_light_in_the_fog",
+        "name": "Światło pośród mgieł"
+    },
+    {
         "code": "a_phantom_of_truth",
         "name": "Widmo Prawdy"
     },
     {
         "code": "a_thousand_shapes_of_horror",
-        "name": "Koszmar Tysiąca Wcieleń"
+        "name": "Koszmar tysiąca wcieleń"
+    },
+    {
+        "code": "abominable_contessa",
+        "name": "Upiorna hrabina"
     },
     {
         "code": "abyssal_gifts",
-        "name": "Dary Otchłani"
+        "name": "Dary otchłani"
     },
     {
         "code": "abyssal_tribute",
-        "name": "Hołd dla Otchłani"
+        "name": "Hołd dla otchłani"
+    },
+    {
+        "code": "afflicted",
+        "name": "Naznaczeni"
     },
     {
         "code": "agents_of_atlach_nacha",
@@ -28,8 +40,16 @@
         "name": "Agenci Cthulhu"
     },
     {
+        "code": "agents_of_dagon",
+        "name": "Agenci Dagona"
+    },
+    {
         "code": "agents_of_hastur",
         "name": "Agenci Hastura"
+    },
+    {
+        "code": "agents_of_hydra",
+        "name": "Agenci Hydry"
     },
     {
         "code": "agents_of_nyarlathotep",
@@ -40,6 +60,18 @@
         "name": "Agenci Shub-Niggurath"
     },
     {
+        "code": "agents_of_the_colour",
+        "name": "Agenci Koloru"
+    },
+    {
+        "code": "agents_of_the_outside",
+        "name": "Agenci Zewnętrzych"
+    },
+    {
+        "code": "agents_of_the_unknown",
+        "name": "Agenci Nieznanego"
+    },
+    {
         "code": "agents_of_yig",
         "name": "Agenci Yiga"
     },
@@ -48,8 +80,20 @@
         "name": "Agenci Yog-Sothotha"
     },
     {
+        "code": "agents_of_yuggoth",
+        "name": "Agenci z Yuggoth"
+    },
+    {
+        "code": "agents_of_zburamoarte",
+        "name": "Agenci Zburamourte"
+    },
+    {
         "code": "alien_interference",
-        "name": "Ingerencja Obcych"
+        "name": "Ingerencja obcych"
+    },
+    {
+        "code": "alien_machinery",
+        "name": "Pozaziemska machina"
     },
     {
         "code": "all_or_nothing",
@@ -57,23 +101,39 @@
     },
     {
         "code": "ancient_evils",
-        "name": "Pradawne Zło"
+        "name": "Pradawne zło"
     },
     {
         "code": "anettes_coven",
         "name": "Sabat Anette"
     },
     {
+        "code": "arcane_lock",
+        "name": "Tajemny zamek"
+    },
+    {
         "code": "arkham",
-        "name": "Maski Północy"
+        "name": "Maski północy"
+    },
+    {
+        "code": "arkham_ch2",
+        "name": "Arkham"
+    },
+    {
+        "code": "arkham_sewers",
+        "name": "Ścieki"
     },
     {
         "code": "armitages_fate",
         "name": "Los Armitage'a"
     },
     {
+        "code": "ashen_pilgrims",
+        "name": "Pielgrzymi popiołu"
+    },
+    {
         "code": "at_deaths_doorstep",
-        "name": "U Progu Śmierci"
+        "name": "U progu śmierci"
     },
     {
         "code": "bad_blood",
@@ -84,24 +144,32 @@
         "name": "Pech"
     },
     {
+        "code": "bad_weather",
+        "name": "Zła pogoda"
+    },
+    {
         "code": "bayou",
         "name": "Zalewisko"
     },
     {
         "code": "beast_thralls",
-        "name": "Bestie"
+        "name": "Niewolnicy-bestie"
     },
     {
         "code": "before_the_black_throne",
         "name": "Przed Czarnym Tronem"
     },
     {
+        "code": "beyond_the_beyond",
+        "name": "Na końcu wszystkiego"
+    },
+    {
         "code": "beyond_the_gates_of_sleep",
-        "name": "Przez Wrota Snu"
+        "name": "Przez wrota snu"
     },
     {
         "code": "beyond_the_threshold",
-        "name": "Za Progiem"
+        "name": "Za progiem"
     },
     {
         "code": "bishops_thralls",
@@ -109,23 +177,51 @@
     },
     {
         "code": "black_stars_rise",
-        "name": "Noc Czarnych Gwiazd"
+        "name": "Noc czarnych gwiazd"
+    },
+    {
+        "code": "blight",
+        "name": "Zaraza"
     },
     {
         "code": "blob",
-        "name": "The Blob That Ate Everything"
+        "name": "Śluz, który pożarł wszystko"
     },
     {
         "code": "blob_epic_multiplayer",
-        "name": "Epic Multiplayer"
+        "name": "Epicki tryb wieloosobowy"
     },
     {
         "code": "blob_single_group",
-        "name": "Single Group"
+        "name": "Tryb pojedynczej grupy"
+    },
+    {
+        "code": "blob_that_ate_everything_else",
+        "name": "The Blob That Ate Everything Else"
+    },
+    {
+        "code": "blood_blight",
+        "name": "Zarażenie krwi"
+    },
+    {
+        "code": "blood_money",
+        "name": "Krwawa forsa"
+    },
+    {
+        "code": "blood_moon",
+        "name": "Krwawy księżyc"
     },
     {
         "code": "blood_on_the_altar",
-        "name": "Krew na Ołtarzu"
+        "name": "Krew na ołtarzu"
+    },
+    {
+        "code": "bloodthirst",
+        "name": "Żądza krwi"
+    },
+    {
+        "code": "bloodthirsty_spirits",
+        "name": "Krwiożercze duchy"
     },
     {
         "code": "brotherhood_of_the_beast",
@@ -140,32 +236,88 @@
         "name": "Byakhee"
     },
     {
+        "code": "bystanders",
+        "name": "Gapie"
+    },
+    {
+        "code": "children_of_blood",
+        "name": "Dzieci krwi"
+    },
+    {
+        "code": "children_of_paradise",
+        "name": "Dzieci raju"
+    },
+    {
         "code": "chilling_cold",
-        "name": "Przejmujący Chłód"
+        "name": "Przejmujący chłód"
+    },
+    {
+        "code": "chilling_mists",
+        "name": "Przejmująca mgła"
     },
     {
         "code": "city_of_sins",
-        "name": "Miasto Grzechu"
+        "name": "Miasto grzechów"
+    },
+    {
+        "code": "city_of_the_damned",
+        "name": "Miasto potępionych"
     },
     {
         "code": "city_of_the_elder_things",
         "name": "Miasto Starszych Istot"
     },
     {
+        "code": "cleanup_crew",
+        "name": "Ekipa sprzątająca"
+    },
+    {
+        "code": "congress_of_the_keys",
+        "name": "Zgromadzenie Kluczy"
+    },
+    {
         "code": "corsairs",
         "name": "Korsarze"
     },
     {
+        "code": "cosmic_evils",
+        "name": "Kosmiczne zło"
+    },
+    {
+        "code": "cosmic_journey",
+        "name": "Kosmiczna wyprawa"
+    },
+    {
+        "code": "cosmic_legacy",
+        "name": "Kosmiczne dziedzictwo"
+    },
+    {
+        "code": "court_of_the_ancients",
+        "name": "Dziedziniec Starożytnych"
+    },
+    {
+        "code": "creatures_in_the_ice",
+        "name": "Stworzenia w lodzie"
+    },
+    {
+        "code": "creatures_of_the_deep",
+        "name": "Stwory z głębin"
+    },
+    {
         "code": "creatures_of_the_underworld",
-        "name": "Istoty z Podziemi"
+        "name": "Istoty z podziemi"
     },
     {
         "code": "creeping_cold",
-        "name": "Przeszywający Chłód"
+        "name": "Przeszywający chłód"
+    },
+    {
+        "code": "crimson_conspiracy",
+        "name": "Karmazynowa konspiracja"
     },
     {
         "code": "cult_of_pnakotus",
-        "name": "Cult of Pnakotus"
+        "name": "Kult Pnakotus"
     },
     {
         "code": "cult_of_the_yellow_sign",
@@ -176,24 +328,72 @@
         "name": "Kult Umôrdhotha"
     },
     {
+        "code": "cultists_ch2",
+        "name": "Kultyści"
+    },
+    {
         "code": "curtain_call",
-        "name": "Po Opadnięciu Kurtyny"
+        "name": "Po opadnięciu kurtyny"
+    },
+    {
+        "code": "dancing_mad",
+        "name": "Szaleńczy twist"
     },
     {
         "code": "dark_rituals",
-        "name": "Mroczne Rytuały"
+        "name": "Mroczne rytuały"
     },
     {
         "code": "dark_side_of_the_moon",
-        "name": "Ciemna Strona Księżyca"
+        "name": "Ciemna strona Księżyca"
+    },
+    {
+        "code": "dark_veiling",
+        "name": "Zasłona mroku"
+    },
+    {
+        "code": "day_of_rain",
+        "name": "Deszczowy dzień"
+    },
+    {
+        "code": "day_of_rest",
+        "name": "Dzień odpoczynku"
+    },
+    {
+        "code": "day_of_the_feast",
+        "name": "Dzień Uczty"
+    },
+    {
+        "code": "dead_ends",
+        "name": "Ślepe zaułki"
+    },
+    {
+        "code": "dead_heat",
+        "name": "Morderczy upał"
+    },
+    {
+        "code": "deadly_weather",
+        "name": "Mordercza pogoda"
+    },
+    {
+        "code": "dealings_in_the_dark",
+        "name": "Szemrane interesy"
+    },
+    {
+        "code": "death_of_stars",
+        "name": "Śmierć gwiazd"
     },
     {
         "code": "decay",
-        "name": "Zgnilizna i Nieczystość"
+        "name": "Zgnilizna i nieczystości"
     },
     {
         "code": "decaying_reality",
-        "name": "Rozklad Rzeczywistości"
+        "name": "Rozkład rzeczywistości"
+    },
+    {
+        "code": "deep_ones",
+        "name": "Istoty z Głębin"
     },
     {
         "code": "delusions",
@@ -201,11 +401,15 @@
     },
     {
         "code": "delusory_evils",
-        "name": "Zwodnicze Zło"
+        "name": "Zwodnicze zło"
     },
     {
         "code": "descent_into_the_pitch",
-        "name": "W odmętach Smoły"
+        "name": "W odmętach smoły"
+    },
+    {
+        "code": "devil_reef",
+        "name": "Diabelska rafa"
     },
     {
         "code": "dim_carcosa",
@@ -216,16 +420,28 @@
         "name": "Zaginięcia w Posiadłości Świtu"
     },
     {
+        "code": "dogs_of_war",
+        "name": "Psy wojny"
+    },
+    {
+        "code": "domination",
+        "name": "Dominacja"
+    },
+    {
         "code": "doomed_expedition",
-        "name": "Doomed Expedition"
+        "name": "Przeklęta ekspedycja"
     },
     {
         "code": "dreamers_curse",
-        "name": "Klątwa Śniącego"
+        "name": "Klątwa śniącego"
     },
     {
         "code": "dreamlands",
         "name": "Krainy Snów"
+    },
+    {
+        "code": "dreams",
+        "name": "Sny"
     },
     {
         "code": "dunwich",
@@ -233,15 +449,31 @@
     },
     {
         "code": "echoes_of_the_past",
-        "name": "Echa Przeszłości"
+        "name": "Echa przeszłości"
+    },
+    {
+        "code": "elder_mist",
+        "name": "Prastara mgła"
+    },
+    {
+        "code": "elder_things",
+        "name": "Starsze Istoty"
+    },
+    {
+        "code": "eldritch_lore",
+        "name": "Nadprzyrodzona wiedza"
+    },
+    {
+        "code": "enthralling_encore",
+        "name": "Urzekający bis"
     },
     {
         "code": "epic_multiplayer",
-        "name": "Epicki Tryb Wieloosobowy"
+        "name": "Epicki tryb wieloosobowy"
     },
     {
         "code": "erratic_fear",
-        "name": "Niepochamowany Strach"
+        "name": "Niepohamowany strach"
     },
     {
         "code": "essex_county_express",
@@ -249,11 +481,11 @@
     },
     {
         "code": "evil_portents",
-        "name": "Przepowiednia Złego"
+        "name": "Przepowiednia złego"
     },
     {
         "code": "excelsior_management",
-        "name": "Kierownictwo Hotelu"
+        "name": "Kierownictwo hotelu"
     },
     {
         "code": "expedition",
@@ -265,7 +497,7 @@
     },
     {
         "code": "extracurricular_activity",
-        "name": "Zajęcia Pozalekcyjne"
+        "name": "Zajęcia pozalekcyjne"
     },
     {
         "code": "eztli",
@@ -276,16 +508,64 @@
         "name": "Zdradzieckie miraże"
     },
     {
+        "code": "fate_of_the_vale",
+        "name": "Los Doliny"
+    },
+    {
+        "code": "film_fatale",
+        "name": "Film Fatale"
+    },
+    {
+        "code": "fire",
+        "name": "Pali się!"
+    },
+    {
+        "code": "fire_ch2",
+        "name": "Pali się!"
+    },
+    {
         "code": "flood",
         "name": "Powódź na Dole"
     },
     {
+        "code": "flooded_caverns",
+        "name": "Zalane jaskinie"
+    },
+    {
         "code": "flux",
-        "name": "Strumień Czasu"
+        "name": "Strumień czasu"
+    },
+    {
+        "code": "flying_terrors",
+        "name": "Latające koszmary"
+    },
+    {
+        "code": "fog_over_innsmouth",
+        "name": "Mgła nad Innsmouth"
     },
     {
         "code": "for_the_greater_good",
-        "name": "Dla Większego Dobra"
+        "name": "Dla większego dobra"
+    },
+    {
+        "code": "forgotten_island",
+        "name": "Zapomniana wyspa"
+    },
+    {
+        "code": "fortune_and_folly",
+        "name": "Szczęście i szaleństwo"
+    },
+    {
+        "code": "fortunes_chosen",
+        "name": "Wybrańcy Fortuny"
+    },
+    {
+        "code": "friends_in_low_places",
+        "name": "Szemrani przyjaciele"
+    },
+    {
+        "code": "gangs_of_arkham",
+        "name": "Gangi Arkham"
     },
     {
         "code": "ghouls",
@@ -293,11 +573,19 @@
     },
     {
         "code": "ghouls_of_umôrdhoth",
-        "name": "Ghoule of Umôrdhotha"
+        "name": "Ghoule Umôrdhotha"
+    },
+    {
+        "code": "globetrotting",
+        "name": "Podróżnictwo"
     },
     {
         "code": "guardians_of_time",
-        "name": "Strażnicy Czasu"
+        "name": "Strażnicy czasu"
+    },
+    {
+        "code": "hallucinations",
+        "name": "Omamy"
     },
     {
         "code": "hasturs_envoys",
@@ -312,44 +600,124 @@
         "name": "Nawiedzenia"
     },
     {
+        "code": "hazards_of_antarctica",
+        "name": "Niebezpieczeństwa Antarktydy"
+    },
+    {
         "code": "heart_of_the_elders",
         "name": "Serce Starszych"
     },
     {
+        "code": "heirlooms",
+        "name": "Spuścizna"
+    },
+    {
+        "code": "hemlock_house",
+        "name": "Dom Hemlocków"
+    },
+    {
+        "code": "hexcraft",
+        "name": "Praktyki magiczne"
+    },
+    {
         "code": "hideous_abominations",
-        "name": "Ochydne Wynaturzenia"
+        "name": "Ohydne wynaturzenia"
+    },
+    {
+        "code": "horror_in_high_gear",
+        "name": "Na wysokich obrotach"
+    },
+    {
+        "code": "horrors_in_the_rock",
+        "name": "Koszmary z jaskini"
+    },
+    {
+        "code": "hunted",
+        "name": "Łowy"
+    },
+    {
+        "code": "ice_and_death",
+        "name": "Lód i śmierć"
+    },
+    {
+        "code": "impending_evils",
+        "name": "Nadchodzące zło"
     },
     {
         "code": "in_the_clutches_of_chaos",
-        "name": "W Szponach Chaosu"
+        "name": "W szponach chaosu"
     },
     {
         "code": "in_the_labyrinths_of_lunacy",
-        "name": "Labirynty Obłędu"
+        "name": "Labirynty obłędu"
+    },
+    {
+        "code": "in_too_deep",
+        "name": "Zbyt głęboko"
     },
     {
         "code": "inexorable_fate",
-        "name": "Nieunikniony Los"
+        "name": "Nieunikniony los"
+    },
+    {
+        "code": "infected",
+        "name": "Zarażeni"
     },
     {
         "code": "inhabitants_of_carcosa",
         "name": "Mieszkańcy Carcosy"
     },
     {
+        "code": "into_the_maelstrom",
+        "name": "W głab wiru"
+    },
+    {
         "code": "knyan",
         "name": "K'n-yan"
     },
     {
+        "code": "laid_to_rest",
+        "name": "Pochowany"
+    },
+    {
+        "code": "left_behind",
+        "name": "Zdani na siebie"
+    },
+    {
         "code": "locked_doors",
-        "name": "Zamknięte Drzwi"
+        "name": "Zamknięte drzwi"
+    },
+    {
+        "code": "lost_in_the_night",
+        "name": "Zagubieni pośród nocy"
     },
     {
         "code": "lost_in_time_and_space",
-        "name": "Zagubieni w Czasie i Przestrzeni"
+        "name": "Zagubieni w czasie i przestrzeni"
+    },
+    {
+        "code": "machinations_through_time",
+        "name": "Machinacje w czasie"
+    },
+    {
+        "code": "machinations_through_time_epic_multiplayer",
+        "name": "Epicki tryb wieloosobowy"
+    },
+    {
+        "code": "machinations_through_time_single_group",
+        "name": "Tryb pojedynczej grupy"
+    },
+    {
+        "code": "mad_science",
+        "name": "Szalona nauka"
     },
     {
         "code": "maddening_delusions",
-        "name": "Szaleńcze Urojenia"
+        "name": "Szaleńcze urojenia"
+    },
+    {
+        "code": "malfunction",
+        "name": "Usterka"
     },
     {
         "code": "memorials_of_the_lost",
@@ -357,11 +725,31 @@
     },
     {
         "code": "merging_realities",
-        "name": "Fuzja Rzeczywistości"
+        "name": "Fuzja rzeczywistości"
+    },
+    {
+        "code": "miasma",
+        "name": "Miazmat"
     },
     {
         "code": "migo_incursion",
-        "name": "Mi-Go Incursion"
+        "name": "Najazd Mi-Go"
+    },
+    {
+        "code": "migo_incursion_2",
+        "name": "Mi-Go Incursion II"
+    },
+    {
+        "code": "misinformation",
+        "name": "Dezinformacja"
+    },
+    {
+        "code": "miskatonic_university",
+        "name": "Uniwersytet Miskatonic"
+    },
+    {
+        "code": "mongrels",
+        "name": "Kundle"
     },
     {
         "code": "murder_at_the_excelsior_hotel",
@@ -369,7 +757,23 @@
     },
     {
         "code": "music_of_the_damned",
-        "name": "Muzyka Potępionych"
+        "name": "Muzyka potępionych"
+    },
+    {
+        "code": "mutations",
+        "name": "Mutacje"
+    },
+    {
+        "code": "myconids",
+        "name": "Mykonidy"
+    },
+    {
+        "code": "mysteries_abound",
+        "name": "Potężne tajemnice"
+    },
+    {
+        "code": "nameless_horrors",
+        "name": "Nienazwane koszmary"
     },
     {
         "code": "naomis_crew",
@@ -377,19 +781,55 @@
     },
     {
         "code": "neurotic_fear",
-        "name": "Paraliżujący Strach"
+        "name": "Paraliżujący strach"
+    },
+    {
+        "code": "new_horizons",
+        "name": "New Horizons"
     },
     {
         "code": "nightgaunts",
-        "name": "Dzieci Nocy"
+        "name": "Dzieci nocy"
+    },
+    {
+        "code": "obsidian_canyons",
+        "name": "Obsydianowe kaniony"
+    },
+    {
+        "code": "on_thin_ice",
+        "name": "Po cienkim lodzie"
+    },
+    {
+        "code": "one_last_job",
+        "name": "Ostatnie zlecenie"
+    },
+    {
+        "code": "outsiders",
+        "name": "Zewnętrzni"
+    },
+    {
+        "code": "penguins",
+        "name": "Pingwiny"
     },
     {
         "code": "pentagram",
-        "name": "Mroczny Kult"
+        "name": "Mroczny kult"
+    },
+    {
+        "code": "people_of_arkham",
+        "name": "Mieszkańcy Arkham"
+    },
+    {
+        "code": "pilgrims",
+        "name": "Pielgrzymi"
     },
     {
         "code": "pillars_of_judgment",
-        "name": "Kolumny Osądu"
+        "name": "Kolumny osądu"
+    },
+    {
+        "code": "plan_in_shambles",
+        "name": "Plan w rozsypce"
     },
     {
         "code": "pnakotic_brotherhood",
@@ -397,15 +837,23 @@
     },
     {
         "code": "point_of_no_return",
-        "name": "Nie Ma Odwrotu"
+        "name": "Nie ma odwrotu"
     },
     {
         "code": "poison",
         "name": "Trucizna"
     },
     {
+        "code": "preyed_upon",
+        "name": "Żerowanie"
+    },
+    {
+        "code": "queen_of_ash",
+        "name": "Królowa popiołu"
+    },
+    {
         "code": "rainforest",
-        "name": "Lasy Deszczowe"
+        "name": "Lasy deszczowe"
     },
     {
         "code": "rats",
@@ -413,15 +861,39 @@
     },
     {
         "code": "read_or_die",
-        "name": "Przeczytaj lub zgiń"
+        "name": "Przeczytaj lub zgiń"
     },
     {
         "code": "realm_of_death",
-        "name": "Kraina Śmierci"
+        "name": "Królestwo śmierci"
+    },
+    {
+        "code": "red_coterie",
+        "name": "Czerwona Koteria"
+    },
+    {
+        "code": "red_tide_rising",
+        "name": "Czerwony przypływ"
+    },
+    {
+        "code": "reeking_decay",
+        "name": "Gnijący rozkład"
+    },
+    {
+        "code": "refractions",
+        "name": "Refrakcja"
+    },
+    {
+        "code": "relics_of_the_past",
+        "name": "Relikty przeszłości"
+    },
+    {
+        "code": "residents",
+        "name": "Mieszkańcy"
     },
     {
         "code": "resurgent_evils",
-        "name": "Powracające Zło"
+        "name": "Powracające zło"
     },
     {
         "code": "return_cult",
@@ -432,68 +904,88 @@
         "name": "Powrót Widma Prawdy"
     },
     {
+        "code": "return_to_at_deaths_doorstep",
+        "name": "Powrót U progu śmierci"
+    },
+    {
+        "code": "return_to_before_the_black_throne",
+        "name": "Powrót Przed Czarnym Tronem"
+    },
+    {
         "code": "return_to_black_stars_rise",
-        "name": "Powrót Nocy Czarnych Gwiazd"
+        "name": "Powrót Nocy czarnych gwiazd"
     },
     {
         "code": "return_to_blood_on_the_altar",
-        "name": "Powrót Krwi na Ołtarzu"
+        "name": "Powrót Krwi na ołtarzu"
     },
     {
         "code": "return_to_curtain_call",
-        "name": "Powrót po Opadnięciu Kurtyny"
+        "name": "Powrót Po opadnięciu kurtyny"
     },
     {
         "code": "return_to_dim_carcosa",
         "name": "Powrót Mgieł Carcosy"
     },
     {
+        "code": "return_to_disappearance_at_the_twilight_estate",
+        "name": "Powrót Zaginięć w Posiadłości Świtu"
+    },
+    {
         "code": "return_to_echoes_of_the_past",
-        "name": "Powrót Ech Przeszłości"
+        "name": "Powrót Ech przeszłości"
     },
     {
         "code": "return_to_extracurricular_activities",
-        "name": "Powrót Zajęć Pozalekcyjnych"
+        "name": "Powrót Zajęć pozalekcyjnych"
+    },
+    {
+        "code": "return_to_for_the_greater_good",
+        "name": "Powrót Dla większego dobra"
     },
     {
         "code": "return_to_heart_of_the_elders",
-        "name": "Return to Heart of the Elders"
+        "name": "Powrót Serca Starszych"
+    },
+    {
+        "code": "return_to_in_the_clutches_of_chaos",
+        "name": "Powrót W szponach chaosu"
     },
     {
         "code": "return_to_knyan",
-        "name": "Return to K'n-yan"
+        "name": "Powrót K'n-yan"
     },
     {
         "code": "return_to_lost_in_time_and_space",
-        "name": "Powrót Zagubienych w Czasie i Przestrzeni"
+        "name": "Powrót Zagubionych w czasie i przestrzeni"
     },
     {
         "code": "return_to_pillars_of_judgment",
-        "name": "Return to Pillars of Judgment"
+        "name": "Powrót Kolumn osądu"
     },
     {
         "code": "return_to_shattered_aeons",
-        "name": "Return to Shattered Aeons"
+        "name": "Powrót Rozbitej wieczności"
     },
     {
         "code": "return_to_the_boundary_beyond",
-        "name": "Return to the Boundary Beyond"
+        "name": "Powrót Poza granicami czasu"
     },
     {
         "code": "return_to_the_city_of_archives",
-        "name": "Return to the City of Archives"
+        "name": "Powrót Miasta Archiwów"
     },
     {
         "code": "return_to_the_depths_of_yoth",
-        "name": "Return to the Depths of Yoth"
+        "name": "Powrót Czeluści Yoth"
     },
     {
         "code": "return_to_the_devourer_below",
-        "name": "Powrót Pożeracza z Otchłani"
+        "name": "Powrót Pożeracza z otchłani"
     },
     {
         "code": "return_to_the_doom_of_eztli",
-        "name": "Return to the Doom of Eztli"
+        "name": "Powrót Zguby Eztli"
     },
     {
         "code": "return_to_the_essex_county_express",
@@ -505,7 +997,7 @@
     },
     {
         "code": "return_to_the_house_always_wins",
-        "name": "Powrót Kasyno Zawsze Wygrywa"
+        "name": "Powrót Kasyno zawsze wygrywa"
     },
     {
         "code": "return_to_the_last_king",
@@ -513,7 +1005,7 @@
     },
     {
         "code": "return_to_the_midnight_masks",
-        "name": "Powrót Masek Północy"
+        "name": "Powrót Masek północy"
     },
     {
         "code": "return_to_the_miskatonic_museum",
@@ -525,31 +1017,63 @@
     },
     {
         "code": "return_to_the_rainforest",
-        "name": "Return to the Rainforest"
+        "name": "Powrót Lasów deszczowych"
+    },
+    {
+        "code": "return_to_the_secret_name",
+        "name": "Powrót Sekretnego imienia"
     },
     {
         "code": "return_to_the_unspeakable_oath",
-        "name": "Powrót Nieopisywalnej Przysięgi"
+        "name": "Powrót Nieopisywalnej przysięgi"
     },
     {
         "code": "return_to_the_untamed_wilds",
-        "name": "Return to the Untamed Wilds"
+        "name": "Powrót Dzikich ostępów"
+    },
+    {
+        "code": "return_to_the_wages_of_sin",
+        "name": "Powrót Zapłaty za grzechy"
+    },
+    {
+        "code": "return_to_the_witching_hour",
+        "name": "Powrót Godziny duchów"
     },
     {
         "code": "return_to_threads_of_fate",
-        "name": "Return to Threads of Fate"
+        "name": "Powrót Nici losu"
     },
     {
         "code": "return_to_turn_back_time",
-        "name": "Return to Turn Back Time"
+        "name": "Powrót Cofnąć czas"
     },
     {
         "code": "return_to_undimensioned_and_unseen",
-        "name": "Powrót Bezwymiarowych i Niewidzialnych"
+        "name": "Powrót Bezwymiarowych i niewidzialnych"
+    },
+    {
+        "code": "return_to_union_and_disillusion",
+        "name": "Powrót Zjednoczenia i zwątpienia"
     },
     {
         "code": "return_to_where_doom_awaits",
-        "name": "Powrót Gdzie Czeka Zagłada"
+        "name": "Powrót Gdzie czeka zagłada"
+    },
+    {
+        "code": "riddles_and_rain",
+        "name": "Deszczowa zagadka"
+    },
+    {
+        "code": "rising_tide",
+        "name": "Przypływ"
+    },
+    {
+        "code": "river_of_blood",
+        "name": "Rzeka krwi"
+    },
+    {
+        "code": "rlyeh",
+        "name": "R'lyeh"
     },
     {
         "code": "rougarou",
@@ -557,27 +1081,71 @@
     },
     {
         "code": "ruins",
-        "name": "Zapomniane Ruiny"
+        "name": "Zapomniane ruiny"
     },
     {
         "code": "sands_of_egypt",
         "name": "Piaski Egiptu"
     },
     {
+        "code": "sanguine_secrets",
+        "name": "Szkarłatne sekrety"
+    },
+    {
+        "code": "sanguine_shadows",
+        "name": "Krwawe cienie"
+    },
+    {
+        "code": "scarlet_sorcery",
+        "name": "Szkarłatna magia"
+    },
+    {
         "code": "secret_doors",
-        "name": "Sekretne Drzwi"
+        "name": "Sekretne drzwi"
+    },
+    {
+        "code": "secret_war",
+        "name": "Sekretna wojna"
     },
     {
         "code": "secrets_of_the_universe",
-        "name": "Tajemnice Wszechświata"
+        "name": "Tajemnice wszechświata"
+    },
+    {
+        "code": "seeping_nightmares",
+        "name": "Sączące się koszmary"
+    },
+    {
+        "code": "sepulchre_of_the_sleeper",
+        "name": "Grobowiec Śniącego"
     },
     {
         "code": "serpents",
         "name": "Węże"
     },
     {
+        "code": "shades_of_suffering",
+        "name": "Odcienie cierpienia"
+    },
+    {
+        "code": "shadow_of_a_doubt",
+        "name": "Cień zwątpienia"
+    },
+    {
         "code": "shattered_aeons",
-        "name": "Rozbita Wieczność"
+        "name": "Rozbita wieczność"
+    },
+    {
+        "code": "shattered_memories",
+        "name": "Zniszczone wspomnienia"
+    },
+    {
+        "code": "shoggoths",
+        "name": "Shoggothy"
+    },
+    {
+        "code": "silence_and_mystery",
+        "name": "Cisza i tajemnica"
     },
     {
         "code": "silver_twilight_lodge",
@@ -585,31 +1153,91 @@
     },
     {
         "code": "single_group",
-        "name": "Tryb Pojedyńczej Grupy"
+        "name": "Tryb pojedynczej grupy"
     },
     {
         "code": "sins_of_the_past",
-        "name": "Grzechy Przeszłości"
+        "name": "Grzechy przeszłości"
+    },
+    {
+        "code": "smoke_and_mirrors",
+        "name": "Dym i lustra"
     },
     {
         "code": "sorcery",
         "name": "Czarnoksięstwo"
     },
     {
+        "code": "spatial_anomaly",
+        "name": "Anomalia przestrzenna"
+    },
+    {
         "code": "spectral_predators",
-        "name": "Widmowi Drapieżcy"
+        "name": "Widmowi drapieżcy"
     },
     {
         "code": "spiders",
         "name": "Pająki"
     },
     {
+        "code": "spreading_corruption",
+        "name": "Szerzące się zepsucie"
+    },
+    {
+        "code": "spreading_flames",
+        "name": "Pełzające płomienie"
+    },
+    {
+        "code": "stalked",
+        "name": "Prześladowanie"
+    },
+    {
+        "code": "star_spawn",
+        "name": "Gwiezdny pomiot"
+    },
+    {
+        "code": "stirring_in_the_deep",
+        "name": "Ruchy w głębi"
+    },
+    {
+        "code": "stowaways",
+        "name": "Gapowicze"
+    },
+    {
+        "code": "strange_happenings",
+        "name": "Dziwne wypadki"
+    },
+    {
         "code": "stranger",
-        "name": "The Nieznajomy"
+        "name": "Nieznajomy"
     },
     {
         "code": "striking_fear",
-        "name": "Paniczny Strach"
+        "name": "Paniczny strach"
+    },
+    {
+        "code": "swarm_of_assimilation",
+        "name": "Rój asymilacji"
+    },
+    {
+        "code": "syzygy",
+        "name": "Koniunkcja"
+    },
+    {
+        "code": "tasks",
+        "name": "Zadania"
+    },
+    {
+        "code": "tdc_expedition",
+        "name": "Ekspedycja"
+    },
+    {
+        "code": "tdc_flood",
+        "name": "Powódź"
+    },
+    {
+        "code": "tekeli_li",
+        "name": "Tekeli-li"
     },
     {
         "code": "tekelili",
@@ -617,15 +1245,19 @@
     },
     {
         "code": "temporal_hunters",
-        "name": "Temporal Hunters"
+        "name": "Łowcy czasu"
     },
     {
         "code": "tentacles",
-        "name": "Pożeracz z Otchłani"
+        "name": "Pożeracz z otchłani"
     },
     {
         "code": "terror_of_the_vale",
         "name": "Koszmar z Doliny"
+    },
+    {
+        "code": "the_apiary",
+        "name": "Pasieka"
     },
     {
         "code": "the_beyond",
@@ -633,11 +1265,15 @@
     },
     {
         "code": "the_boundary_beyond",
-        "name": "Poza Granicami Czasu"
+        "name": "Poza granicami czasu"
     },
     {
         "code": "the_city_of_archives",
-        "name": "Miasto Archiwów"
+        "name": "Miasto archiwów"
+    },
+    {
+        "code": "the_crash",
+        "name": "Katastrofa"
     },
     {
         "code": "the_depths_of_yoth",
@@ -648,16 +1284,76 @@
         "name": "Kult Pożeracza"
     },
     {
+        "code": "the_doom_of_arkham_part_1",
+        "name": "Zagłada Arkham część I"
+    },
+    {
+        "code": "the_doom_of_arkham_part_2",
+        "name": "Zagłada Arkham część II"
+    },
+    {
+        "code": "the_drowned_quarter",
+        "name": "Zatopiona dzielnica"
+    },
+    {
         "code": "the_eternal_slumber",
-        "name": "Wieczny Sen"
+        "name": "Wieczny sen"
+    },
+    {
+        "code": "the_final_day",
+        "name": "Ostatni dzień"
+    },
+    {
+        "code": "the_first_day",
+        "name": "Pierwszy dzień"
+    },
+    {
+        "code": "the_forest",
+        "name": "Las"
+    },
+    {
+        "code": "the_grand_vault",
+        "name": "Wielka krypta"
+    },
+    {
+        "code": "the_great_seal",
+        "name": "Wielka pieczęć"
+    },
+    {
+        "code": "the_heart_of_madness",
+        "name": "Serce szaleństwa"
     },
     {
         "code": "the_house_always_wins",
-        "name": "Kasyno Zawsze Wygrywa"
+        "name": "Kasyno zawsze wygrywa"
+    },
+    {
+        "code": "the_inescapable",
+        "name": "Nieunikniony"
+    },
+    {
+        "code": "the_lair_of_dagon",
+        "name": "Leże Dagona"
     },
     {
         "code": "the_last_king",
         "name": "Ostatni Król"
+    },
+    {
+        "code": "the_locals",
+        "name": "Mieszkańcy"
+    },
+    {
+        "code": "the_longest_night",
+        "name": "Najdłuższa noc"
+    },
+    {
+        "code": "the_lost_sister",
+        "name": "Zaginiona siostra"
+    },
+    {
+        "code": "the_midwinter_gala",
+        "name": "Zimowa Gala"
     },
     {
         "code": "the_miskatonic_museum",
@@ -669,35 +1365,67 @@
     },
     {
         "code": "the_pallid_mask",
-        "name": "Blada Maska"
+        "name": "Blada maska"
+    },
+    {
+        "code": "the_pit_of_despair",
+        "name": "Jama rozpaczy"
     },
     {
         "code": "the_search_for_kadath",
         "name": "Poszukiwania Kadath"
     },
     {
+        "code": "the_second_day",
+        "name": "Drugi dzień"
+    },
+    {
         "code": "the_secret_name",
-        "name": "Sekretne Imię"
+        "name": "Sekretne imię"
+    },
+    {
+        "code": "the_silent_heath",
+        "name": "Ciche pustkowie"
+    },
+    {
+        "code": "the_thing_in_the_depths",
+        "name": "Istota z głębin"
+    },
+    {
+        "code": "the_twisted_hollow",
+        "name": "Niezwykła dziupla"
     },
     {
         "code": "the_unspeakable_oath",
-        "name": "Nieopisywalna Przysięga"
+        "name": "Nieopisywalna przysięga"
+    },
+    {
+        "code": "the_vale",
+        "name": "Dolina"
+    },
+    {
+        "code": "the_vanishing_of_elina_harper",
+        "name": "Zniknięcie Eliny Harper"
     },
     {
         "code": "the_wages_of_sin",
-        "name": "Zaplata za Grzechy"
+        "name": "Zapłata za grzechy"
     },
     {
         "code": "the_watcher",
         "name": "Obserwator"
     },
     {
+        "code": "the_western_wall",
+        "name": "Zachodni Mur"
+    },
+    {
         "code": "the_witching_hour",
-        "name": "Godzina Duchów"
+        "name": "Godzina duchów"
     },
     {
         "code": "threads_of_fate",
-        "name": "Nici Losu"
+        "name": "Nici losu"
     },
     {
         "code": "to_the_forbidden_peaks",
@@ -708,28 +1436,48 @@
         "name": "Zgromadzenie"
     },
     {
+        "code": "torment",
+        "name": "Udręka"
+    },
+    {
+        "code": "transfiguration",
+        "name": "Przeobrażenie"
+    },
+    {
         "code": "trapped_spirits",
-        "name": "Uwięzione Dusze"
+        "name": "Uwięzione dusze"
     },
     {
         "code": "traps",
-        "name": "Śmiertelne Pułapki"
+        "name": "Śmiertelne pułapki"
     },
     {
         "code": "turn_back_time",
         "name": "Cofnąć Czas"
     },
     {
+        "code": "undersea_creatures",
+        "name": "Podmorskie istoty"
+    },
+    {
         "code": "undimensioned_and_unseen",
-        "name": "Bezwymiarowe i Niewidzialne"
+        "name": "Bezwymiarowe i niewidzialne"
     },
     {
         "code": "union_and_disillusion",
-        "name": "Zjednoczenie i Zwątpienie"
+        "name": "Zjednoczenie i zwątpienie"
     },
     {
         "code": "unknown",
         "name": "Nieznane"
+    },
+    {
+        "code": "unspeakable_fate",
+        "name": "Niewypowiedziany los"
+    },
+    {
+        "code": "unstable_realm",
+        "name": "Niestabilny wymiar"
     },
     {
         "code": "venice",
@@ -741,11 +1489,15 @@
     },
     {
         "code": "venomous_hate",
-        "name": "Venomous Hate"
+        "name": "Jadowita nienawiść"
+    },
+    {
+        "code": "vermin",
+        "name": "Szkodniki"
     },
     {
         "code": "vile_experiments",
-        "name": "Podłe Eksperymenty"
+        "name": "Podłe eksperymenty"
     },
     {
         "code": "vortex",
@@ -753,23 +1505,31 @@
     },
     {
         "code": "waking_nightmare",
-        "name": "Koszmar na Jawie"
+        "name": "Koszmar na jawie"
+    },
+    {
+        "code": "war_of_the_outer_gods",
+        "name": "Wojna Bogów Zewnętrzych"
     },
     {
         "code": "weaver_of_the_cosmos",
-        "name": "Tkaczka Kosmosu"
+        "name": "Tkaczka kosmosu"
     },
     {
         "code": "where_doom_awaits",
-        "name": "Gdzie Czeka Zagłada"
+        "name": "Gdzie czeka zagłada"
     },
     {
         "code": "where_the_gods_dwell",
-        "name": "Gdzie Mieszkają Bogowie"
+        "name": "Gdzie mieszkają bogowie"
     },
     {
         "code": "whippoorwills",
-        "name": "Lelki Kozodoje"
+        "name": "Lelki kozodoje"
+    },
+    {
+        "code": "whippoorwills_ch2",
+        "name": "Lelki kozodoje"
     },
     {
         "code": "whispers_of_hypnos",
@@ -777,11 +1537,19 @@
     },
     {
         "code": "wilds",
-        "name": "Dzikie Ostępy"
+        "name": "Dzikie ostępy"
     },
     {
         "code": "witchcraft",
-        "name": "Czarna Magia"
+        "name": "Czarna magia"
+    },
+    {
+        "code": "without_a_trace",
+        "name": "Bez śladu"
+    },
+    {
+        "code": "written_in_rock",
+        "name": "Wyryte w skale"
     },
     {
         "code": "yog_sothoths_emissaries",

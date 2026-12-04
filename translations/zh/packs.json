@@ -1,5 +1,9 @@
 [
     {
+        "code": "aof",
+        "name": "Aura of Faith"
+    },
+    {
         "code": "aon",
         "name": "孤注一擲"
     },
@@ -14,6 +18,10 @@
     {
         "code": "bbt",
         "name": "黑色王座"
+    },
+    {
+        "code": "blbe",
+        "name": "The Blob That Ate Everything ELSE!"
     },
     {
         "code": "blob",
@@ -53,7 +61,7 @@
     },
     {
         "code": "def",
-        "name": "Devil Reef"
+        "name": "魔鬼礁石"
     },
     {
         "code": "dre",
@@ -61,7 +69,7 @@
     },
     {
         "code": "dsm",
-        "name": "Dark Side of the Moon"
+        "name": "月之暗面"
     },
     {
         "code": "dwl",
@@ -84,6 +92,18 @@
         "name": "崇高利益"
     },
     {
+        "code": "fhvc",
+        "name": "鐵杉谷盛宴劇本擴充"
+    },
+    {
+        "code": "fhvp",
+        "name": "鐵杉谷盛宴調查員擴充"
+    },
+    {
+        "code": "fof",
+        "name": "時運與愚行"
+    },
+    {
         "code": "guardians",
         "name": "深淵守衛"
     },
@@ -92,20 +112,24 @@
         "name": "哈維·沃爾特斯"
     },
     {
+        "code": "hfa",
+        "name": "Hunting for Answers"
+    },
+    {
         "code": "hhg",
-        "name": "Horror in High Gear"
+        "name": "全速恐懼"
     },
     {
         "code": "hote",
         "name": "久遠腹地"
     },
     {
-        "code": "hoth",
-        "name": "Hour of the Huntress"
+        "code": "hotel",
+        "name": "艾肖希爾酒店謀殺案"
     },
     {
-        "code": "hotel",
-        "name": "埃賽希爾酒店謀殺案"
+        "code": "hoth",
+        "name": "Hour of the Huntress"
     },
     {
         "code": "icc",
@@ -117,11 +141,11 @@
     },
     {
         "code": "itd",
-        "name": "In Too Deep"
+        "name": "深陷危局"
     },
     {
         "code": "itm",
-        "name": "Into the Maelstrom"
+        "name": "暗潮之下"
     },
     {
         "code": "jac",
@@ -129,7 +153,7 @@
     },
     {
         "code": "lif",
-        "name": "A Light in the Fog"
+        "name": "霧中之光"
     },
     {
         "code": "litas",
@@ -137,19 +161,35 @@
     },
     {
         "code": "lod",
-        "name": "The Lair of Dagon"
+        "name": "達貢巢穴"
     },
     {
         "code": "lol",
         "name": "The Labyrinths of Lunacy"
     },
     {
+        "code": "ltr",
+        "name": "安魂鎮息"
+    },
+    {
+        "code": "mtt",
+        "name": "時間騙局"
+    },
+    {
         "code": "nat",
         "name": "納撒尼爾·曹"
     },
     {
+        "code": "otr",
+        "name": "On the Road Again"
+    },
+    {
+        "code": "pap",
+        "name": "Pistols and Pearls"
+    },
+    {
         "code": "pnr",
-        "name": "Point of No Return"
+        "name": "無歸之地"
     },
     {
         "code": "promo",
@@ -160,8 +200,20 @@
         "name": "卡爾克薩之路"
     },
     {
+        "code": "ptr",
+        "name": "Path of the Righteous"
+    },
+    {
+        "code": "rcore",
+        "name": "基礎遊戲修訂版"
+    },
+    {
         "code": "rod",
         "name": "死亡閱讀"
+    },
+    {
+        "code": "rop",
+        "name": "Relics of the Past"
     },
     {
         "code": "rtdwl",
@@ -176,8 +228,12 @@
         "name": "重返卡爾克薩之路"
     },
     {
+        "code": "rtr",
+        "name": "赤潮升湧"
+    },
+    {
         "code": "rttcu",
-        "name": "Return to the Circle Undone"
+        "name": "重返萬象無終"
     },
     {
         "code": "rttfa",
@@ -185,7 +241,7 @@
     },
     {
         "code": "sfk",
-        "name": "The Search for Kadath"
+        "name": "尋覓卡達斯"
     },
     {
         "code": "sha",
@@ -197,7 +253,7 @@
     },
     {
         "code": "tbb",
-        "name": "界線彼端"
+        "name": "界限彼端"
     },
     {
         "code": "tcoa",
@@ -208,8 +264,16 @@
         "name": "萬象無終"
     },
     {
+        "code": "tdcc",
+        "name": "The Drowned City Campaign Expansion"
+    },
+    {
+        "code": "tdcp",
+        "name": "The Drowned City Investigator Expansion"
+    },
+    {
         "code": "tde",
-        "name": "The Dream-Eaters"
+        "name": "食夢者"
     },
     {
         "code": "tdg",
@@ -237,7 +301,11 @@
     },
     {
         "code": "tic",
-        "name": "The Innsmouth Conspiracy"
+        "name": "印斯茅斯暗潮"
+    },
+    {
+        "code": "tmg",
+        "name": "The Midwinter Gala"
     },
     {
         "code": "tmm",
@@ -253,7 +321,15 @@
     },
     {
         "code": "tsh",
-        "name": "A Thousand Shapes of Horror"
+        "name": "萬千駭形"
+    },
+    {
+        "code": "tskc",
+        "name": "緋紅密鑰劇本擴充"
+    },
+    {
+        "code": "tskp",
+        "name": "緋紅密鑰調查員擴充"
     },
     {
         "code": "tsn",
@@ -277,7 +353,7 @@
     },
     {
         "code": "wgd",
-        "name": "Where the Gods Dwell"
+        "name": "神居之所"
     },
     {
         "code": "win",
@@ -285,7 +361,7 @@
     },
     {
         "code": "woc",
-        "name": "Weaver of the Cosmos"
+        "name": "編織宇宙"
     },
     {
         "code": "wog",

@@ -1,0 +1,481 @@
+[
+    {
+        "code": "07041",
+        "name": "Jama rozpaczy",
+        "text": "Łatwy / Standardowy\n[skull]: –1 (zamiast tego –2, jeśli twoja lokalizacja jest częściowo zalana; –3, jeśli twoja lokalizacja jest całkowicie zalana).\n[cultist]: –2. Jeśli test zakończy się porażką i twoja lokalizacja jest zalana, otrzymujesz 1 obrażenie.\n[tablet]: –2. Jeśli test zakończy się porażką i kontrolujesz klucz, otrzymujesz 1 punkt przerażenia.\n[elder_thing]: –3. Jeśli test zakończy się porażką i Amalgam znajduje się w głębinach, umieść go w grze, w zwarciu z tobą.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –2 (zamiast tego –3, jeśli twoja lokalizacja jest częściowo zalana; –4, jeśli twoja lokalizacja jest całkowicie zalana).\n[cultist]: –2. Jeśli twoja lokalizacja jest zalana, otrzymujesz 1 obrażenie.\n[tablet]: –2. Jeśli kontrolujesz klucz, otrzymujesz 1 punkt przerażenia.\n[elder_thing]: –3. Jeśli Amalgam jest w głębinach, umieść go w grze, w zwarciu z tobą."
+    },
+    {
+        "code": "07042",
+        "flavor": "Na ziemi przed wami leży martwy łosoś, a jego pokryta łuskami skóra zaczyna gnić. Z wszechobecnych wodorostów i mokrych ścian można wywnioskować, że ta jaskinia jeszcze niedawno znajdowała się pod wodą. Ile zostało wam czasu do następnego przypływu?",
+        "name": "Przebudzenie",
+        "text": "<b>Wymuszony</b> – Kiedy rozpoczyna się twoja tura, jeśli znajdujesz się w całkowicie zalanej lokalizacji, walczysz o każdy oddech: kiedy twoja tura się kończy, jeśli podczas twojej tury nie wszedłeś do niezalanej lub częściowo zalanej lokalizacji, otrzymujesz 5 bezpośrednich obrażeń.",
+        "back_name": "Nadchodzi przypływ",
+        "back_flavor": "Wasze najgorsze koszmary stają się rzeczywistością. Kałuże wody, które przedtem ledwo sięgały wam do kostek, zaczynają się podnosić i łączyć ze sobą. Próbujecie znaleźć wyższy teren, ale wasze wysiłki spełzają na niczym. W ciągu zaledwie kilku minut poziom wody podniósł się do kolan i nie wygląda na to, żeby miał na tym poprzestać.",
+        "back_text": "Podnieś poziom zalania każdej odkrytej lokalizacji.\nDo końca gry, za każdym razem, gdy zostanie ujawniona lokalizacja, podnieś jej poziom zalania.\nPołóż tę kartę obok talii aktów jako przypomnienie i talia postępuje do tajemnicy 2a."
+    },
+    {
+        "code": "07043",
+        "flavor": "Każdy wasz ruch wywołuje głośny chlupot falującej wokół wody. Jeśli jej poziom wody nadal będzie się podnosił, jaskinia zostanie całkowicie zalana w ciągu kilku godzin.",
+        "name": "Woda się podnosi",
+        "text": "<b>Wymuszony</b> – Kiedy rozpoczyna się twoja tura, jeśli znajdujesz się w całkowicie zalanej lokalizacji, walczysz o każdy oddech: kiedy twoja tura się kończy, jeśli podczas twojej tury nie wszedłeś do niezalanej lub częściowo zalanej lokalizacji, otrzymujesz 5 bezpośrednich obrażeń.",
+        "back_name": "Czas przypływu",
+        "back_flavor": "Wpadacie w panikę, gdy widzicie, że poziom wody w jaskini wciąż się podnosi. Wkrótce chodzenie po mokrym dnie staje się niemożliwe i musicie zacząć płynąć. Wiele tuneli jest już całkowicie zalanych. Jeśli szybko się stąd nie wydostaniecie, wkrótce nie będzie już miejsc, aby zaczerpnąć powietrza.",
+        "back_text": "Każda odkryta lokalizacja staje się całkowicie zalana.\nDo końca gry, za każdym razem, gdy zostanie ujawniona lokalizacja, zostaje ona całkowicie zalana.\nPołóż tę kartę obok talii aktów jako przypomnienie (zastępuje ona tajemnicę 1b) i talia postępuje do tajemnicy 3a."
+    },
+    {
+        "code": "07044",
+        "flavor": "Poza kilkoma skalnymi półkami cały system jaskiń znajduje się pod powierzchnią morskiej wody. Musicie znaleźć wyjście i to szybko…",
+        "name": "Ofiara dla Głębin",
+        "text": "<b>Wymuszony</b> – Kiedy rozpoczyna się twoja tura, jeśli znajdujesz się w całkowicie zalanej lokalizacji, walczysz o każdy oddech: kiedy twoja tura się kończy, jeśli podczas twojej tury nie wszedłeś do niezalanej lub częściowo zalanej lokalizacji, otrzymujesz 5 bezpośrednich obrażeń.",
+        "back_name": "Brak powietrza",
+        "back_flavor": "Wasze płuca rozpaczliwie łakną powietrza. Serca walą wam jak oszalałe. W miarę przypływu prąd wciąga was coraz głębiej pod powierzchnię lodowatej wody. Świat niknie z waszych oczu, gdy walczycie o ostatni oddech.",
+        "back_text": "Każdy badacz, który przetrwał, zostaje pokonany i otrzymuje 1 punkt traumy fizycznej."
+    },
+    {
+        "code": "07045",
+        "flavor": "Budzicie się w podmokłej jaskini, a wasze umysły zostały pozbawione wszelkich wspomnień… i nie jesteście sami. Cokolwiek tu mieszka, nie może być przyjazne. Musicie wydostać się z tego miejsca i wrócić do cywilizacji.",
+        "name": "Jama",
+        "back_name": "Znajoma twarz",
+        "back_flavor": "Znajdujecie ścieżkę, która prowadzi w głąb tego dziwnego systemu jaskiń. Postanawiacie sprawdzić, dokąd prowadzi, jednak dźwięk płynącej za wami wody przyspiesza bicie waszych serc. Kiedy odwracacie się w stronę dźwięku, prawie mdlejecie na widok tego, co widzicie. To ogromna hybryda wielu twarzy i kształtów – niektóre ludzkie, niektóre wodne, ale wszystkie zniekształcone i odrażające. Kiedy istota zbliża się, napotykacie zmrożone spojrzenie jednej z wchodzącej w skład stwora twarzy i zdajecie sobie sprawę, że ją rozpoznajecie.",
+        "back_text": "Rozstaw odłożonego na bok wroga Amalgam w zwarciu z głównym badaczem.\nDo talii spotkań należy wtasować stos odrzuconych kart spotkań oraz każdą odłożoną na bok kopię Ślepoczucia i Z głębin.\nPotasuj wszystkie odłożone na bok lokalizacje Podmokły tunel (w tym odłożone na bok lokalizacje Ołtarz Dagona, Komora z posągami i Zapieczętowane wyjście) i stwórz z nich talię podmokłych tuneli. Umieszczaj lokalizacje z wierzchu talii podmokłych tuneli w grze poniżej, na lewo i na prawo każdej odkrytej lokalizacji.\nPrzeczytaj <b>Wspomnienie I</b> z Księgi kampanii."
+    },
+    {
+        "code": "07046",
+        "flavor": "Co to do diabła za miejsce i dlaczego zostaliście tu uwięzieni? Musicie znaleźć wyjście, ale być może w czeluściach tej jamy kryje się więcej waszych wspomnień...",
+        "name": "Ucieczka",
+        "text": "<b>Wymuszony</b> – Po tym, jak zostanie odkryta lokalizacja: umieść lokalizacje z wierzchu talii podmokłych tuneli w grze poniżej, na lewo i na prawo danej lokalizacji.\n<b>Cel</b> – Musi istnieć jakieś wyjście z tego miejsca. Jeśli każdy ocalały badacz zrezygnował, talia postępuje.",
+        "back_name": "Do brzegu",
+        "back_flavor": "Tunel ciągnie się dalej bez końca. Wasze płuca ogarnia bolesny skurcz. Wstrzymujecie oddech znacznie dłużej, niż wydawało się wam to w ogóle możliwe. Przez chwilę zastanawiacie się, czy powinniście zawrócić, ale prawdopodobnie cała jaskinia i tak znajduje się już pod powierzchnią wody. Nawet gdyby tak nie było, z pewnością nie przeżylibyście zbyt długo w starciu ze stworzeniami, które zamieszkują jej wnętrza. Nie, nie możecie się cofnąć. Waszą jedyną nadzieją jest przeć naprzód.\nMija kolejna minuta. Tunel staje się coraz węższy, a prąd wydaje się przybierać na sile. Macie wrażenie, że walące serca za chwilę rozsadzą wasze klatki piersiowe. W końcu wynurzacie się z lodowatej wody morskiej i wydostajecie się z jaskini, opadając bezwładnie na skalisty brzeg.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "07047",
+        "name": "Nieznana komora",
+        "text": "<b>Wymuszony</b> – Po tym, jak zostanie odkryta Nieznana komora: wylosuj 1 z odłożonych na bok zakrytych kluczy i umieść go bez podglądania na Nieznanej komorze.",
+        "traits": "Jaskinia.",
+        "back_flavor": "Tunel przed wami rozgałęzia się na trzy mniejsze, spowite całkowitą ciemnością. Powietrze wypełnia odrażający odór gnijących ryb."
+    },
+    {
+        "code": "07048",
+        "name": "Wypełniona kośćmi jama",
+        "text": "Za każdy klucz kontrolowany przez dowolnego badacza na Wypełnionej kośćmi jamie, dostaje ona –1 do wartości zasłony.\n[fast] Jeśli na Wypełnionej kośćmi jamie nie ma żadnych żetonów wskazówek i kontrolujesz żółty klucz: zauważasz dziwne wgłębienie w stawie szkieletu, które wydaje się pasować kształtem do żółtego klucza. Przeczytaj <b>Wspomnienie II</b> z Księgi kampanii.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07049",
+        "name": "Rybi cmentarz",
+        "text": "<b>Wymuszony</b> – Po tym, jak zakończysz twoją turę na Rybim cmentarzu, jeśli nie kontrolujesz żadnego klucza: otrzymujesz 1 punkt przerażenia.\n[fast] Jeśli na Rybim cmentarzu nie ma żadnych żetonów wskazówek i kontrolujesz czerwony klucz: wewnątrz stosu na wpół zgniłych rybich wnętrzności znajdujesz dziwną figurkę, do której idealnie pasuje czerwony klucz. Przeczytaj <b>Wspomnienie III</b> z Księgi kampanii.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07050",
+        "name": "Ołtarz Dagona",
+        "text": "[action] Jeśli badacze znajdujący się na Ołtarzu Dagona kontrolują niebieski klucz lub 3 lub więcej innych kluczy, mogą wydać, jako grupa, 2 [per_investigator] żetonów wskazówek: przejmij kontrolę nad odłożonym na bok zielonym kluczem.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07051",
+        "name": "Komora z posągami",
+        "text": "<b>Wymuszony</b> – Po tym, jak zostanie odkryta Komora z posągami: umieść na niej odłożony na bok niebieski klucz.\n[fast] Jeśli na Komorze z posągami nie ma żadnych żetonów wskazówek i kontrolujesz fioletowy klucz: fioletowy klucz otwiera kamienne drzwi na odległym końcu komory, za którymi kryje się kapliczka z dwoma wyglądającymi znajomo posągami: jednym z białego marmuru, drugim z onyksu. Przeczytaj <b>Wspomnienie IV</b> z Księgi kampanii.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07052",
+        "name": "Zapieczętowane wyjście",
+        "text": "[action] Jeśli dowolny badacz na Zapieczętowanym wyjściu kontroluje zielony klucz: <b>Rezygnacja.</b> Odsuwasz kratę i płyniesz przez tunel ku wolności. Kiedy rezygnujesz, odłóż wszystkie twoje żetony wskazówek do puli żetonów i umieść wszystkie twoje klucze na tej lokalizacji.\n<b>Wymuszony</b> – Po tym, jak Zapieczętowane wyjście zostanie odkryte: zostaje ono całkowicie zalane.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07053",
+        "name": "Amalgam",
+        "text": "Łowca.\n[reaction] Po tym, jak uda ci się wymknąć Amalgamowi z sukcesem o 2 lub więcej: przejmij kontrolę nad znajdującym się na nim 1 kluczem.\n<b>Wymuszony</b> – Po tym, jak Amalgam wejdzie z tobą w zwarcie, jeśli kontrolujesz klucz: umieść na Amalgamie 1 z twoich kluczy albo Amalgam atakuje cię.\n<b>Wymuszony</b> – Kiedy Amalgam zostanie pokonany: umieść go w głębinach.",
+        "traits": "Potwór. Wynaturzenie. Istota z Głębin. Elitarny."
+    },
+    {
+        "code": "07054",
+        "name": "Ślepoczucie",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (3). Jeśli test zakończył się porażką i Amalgam...\n- ...jest w grze, przygotowuje się, porusza się bezpośrednio do twojej lokalizacji, wchodzi z tobą w zwarcie i wykonuje natychmiastowy atak.\n- ...jest w głębinach, umieść go w grze w zwarciu z tobą. Wykonuje natychmiastowy atak.",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "07055",
+        "name": "Z głębin",
+        "text": "<b>Odkrycie</b> – Jeśli Amalgam jest w głębinach, umieść go w grze w zwarciu z tobą. W przeciwnym razie, umieść Amalgama w głębinach i Z głębin zyskuje słowo kluczowe Mroczna fala.",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "07056",
+        "name": "Zniknięcie Eliny Harper",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to numer aktualnej tajemnicy.\n[cultist]: –2. Jeśli test zakończy się porażką, umieść 1 żeton zagłady na najbliższym wrogu.\n[tablet]: –3. Jeśli test zakończy się porażką, otrzymujesz 1 punkt przerażenia.\n[elder_thing]: –4. Jeśli test zakończy się porażką, umieść na twojej lokalizacji 1 z twoich żetonów wskazówek.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X jest większy o 1 od numeru aktualnej tajemnicy.\n[cultist]: –2. Umieść 1 żeton zagłady na najbliższym wrogu (zamiast tego 2 żetony zagłady, jeśli test zakończył się porażką).\n[tablet]: –3. Otrzymujesz 1 punkt przerażenia (zamiast tego 1 punkt przerażenia i 1 obrażenie, jeśli test zakończył się porażką).\n[elder_thing]: –4. Umieść 1 z twoich żetonów wskazówek na twojej lokalizacji (zamiast tego 2 żetony wskazówek, jeśli test zakończył się porażką)."
+    },
+    {
+        "code": "07057",
+        "flavor": "„Ukradkowość i tajemniczość władały tym milczącym, wymarłym miastem, a jednocześnie przez cały czas nie mogłem się pozbyć uczucia, że przebiegłe i nigdy niezamykające się oczy śledzą mnie zewsząd i czyhają”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Postępujący rozkład",
+        "text": "<b>Wymuszony</b> – Jeśli został pokonany wróg z cechą [[Podejrzany]] inny niż porywacz: przejmij kontrolę nad każdym żetonem wskazówki znajdującym się na danym wrogu. Zanotuj w Dzienniku kampanii, że <i>(nazwa wroga) jest żądny/a zemsty</i>.",
+        "back_name": "Śledzeni",
+        "back_text": "<blockquote><i>Wrogość miasteczka Innsmouth narasta z każdym dniem. Mieszkańcy są zainteresowani waszą obecnością, a być może nawet bardziej powodem waszej wizyty.</i></blockquote>\nDo talii spotkań należy wtasować stos odrzuconych kart spotkań oraz odłożoną na bok Skrzydlatą istotę i oba Polujące Skrzydlate Dziecięcia Nocy.\n<hr><b>Jeśli w sekcji „Odzyskane wspomnienia” w Dzienniku kampanii jest zanotowana <i>decyzja o trzymaniu się razem</i>:</b>\n<blockquote><i>Po kilku dniach śledztwa spotykacie się z agentem Dawsonem, aby wymienić się zdobytymi informacjami. Pokazuje wam szmaragdową figurkę przedstawiającą jakiegoś wodnego potwora, w którego środku zatopiony został kawałek bursztynu w kształcie serca. Po wielu dniach spędzonych na śledztwie i poznawaniu tego ponurego miejsca stwór wydaje się wam dziwnie znajomy. „Cieszę się, że wprowadziłem was w tę sprawę” – mówi Dawson. – „Z każdą godziną wygląda to coraz mniej na robotę mafiozów. Od tej pory powinniśmy trzymać się razem”.</i></blockquote>\nNależy wybrać badacza, który przejmie kontrolę nad odłożonym na bok atutem fabularnym Thomasem Dawsonem. Do końca tego scenariusza nie zajmuje on żadnej strefy sprzymierzeńca."
+    },
+    {
+        "code": "07058",
+        "flavor": "„Nie orientowałem się, jak szeroki zakres ma pościg ani też jaki mu przyświeca cel”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Rosnące podejrzenia",
+        "text": "<b>Wymuszony</b> – Jeśli został pokonany wróg z cechą [[Podejrzany]] inny niż porywacz: przejmij kontrolę nad każdym żetonem wskazówki znajdującym się na danym wrogu. Zanotuj w Dzienniku kampanii, że <i>(nazwa wroga) jest żądny/a zemsty</i>.\n<i>(Wskazówka: Jeśli nie sformułujecie oskarżenia, zanim ta tajemnica postąpi, skończy wam się czas!)</i>",
+        "back_name": "Wypędzeni",
+        "back_flavor": "Gdy w Innsmouth ponownie zapada noc, wracacie do waszego pokoju, i okazuje się, że został on całkowicie splądrowany. Wasze bagaże zostały doszczętnie zniszczone, a ich zawartość rozrzucona. Znaczna część waszego sprzętu została skradziona. Na ścianie nabazgrano czarną farbą ostrzeżenie:\nINTRUZI TONĄ W GŁĘBINACH\nMoże lepiej przez jakiś czas się nie wychylać...",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "07059",
+        "flavor": "„Zwolniłem szaleńczy pęd, nim jeszcze znalazłem się przed jakimś budynkiem, ponieważ od lewej strony usłyszałem larum zorganizowanego pościgu. Na Federal Street rozległy się kroki i jakieś gardłowe głosy, dochodził też warkot motoru”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Szaleńczy pościg",
+        "text": "<b>Wymuszony</b> – Jeśli został pokonany wróg z cechą [[Podejrzany]] inny niż porywacz: przejmij kontrolę nad każdym żetonem wskazówki znajdującym się na danym wrogu. Zanotuj w Dzienniku kampanii, że <i>(nazwa wroga) jest żądny/a zemsty</i>.",
+        "back_name": "Wypędzeni",
+        "back_flavor": "Gdy w Innsmouth ponownie zapada noc, wracacie do waszego pokoju, i okazuje się, że został on całkowicie splądrowany. Wasze bagaże zostały doszczętnie zniszczone, a ich zawartość rozrzucona. Znaczna część waszego sprzętu została skradziona. Na ścianie nabazgrano czarną farbą ostrzeżenie:\nINTRUZI TONĄ W GŁĘBINACH\nMoże lepiej przez jakiś czas się nie wychylać...",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "07060",
+        "flavor": "Następnego ranka rozstajecie się z agentem Dawsonem i rozpoczynacie poszukiwania jego zaginionej agentki…",
+        "name": "Poszukiwania Agentki Harper",
+        "text": "[fast] Badacze wydają, jako grupa, X [per_investigator] żetonów wskazówek: <b>Pertraktacje.</b> Odkryj X wierzchnich kart z talii tropów (do maksymalnie 3) i dobierz 1 z nich. Wtasuj pozostałe z nich oraz wierzchnią kartę z talii spotkań do talii tropów. (Limit grupowy raz na rundę).\n<b>Cel</b> – Możesz spowodować postęp talii na końcu dowolnej rundy. <i>(Wskazówka: Kiedy spowodujecie postęp talii, będziecie musieli kogoś oskarżyć. Dlatego spowodujcie postęp talii, kiedy będziecie uważać, że udało wam się zawęzić krąg podejrzanych i kryjówek)</i>.",
+        "back_name": "Oskarżenie",
+        "back_flavor": "Nadszedł czas, abyście odkryli karty. Prześledziliście kroki agentki Harper najlepiej, jak potrafiliście, i wiele się dowiedzieliście o Innsmouth i jego mieszkańcach. Być może dzięki tym informacjom jesteście w stanie zawęzić miejsce, w którym znajduje się Harper. Ale jeśli nie będziecie wystarczająco szybcy i zdecydowani, porywacz z pewnością odkryje, że jesteście na jego tropie. Macie tylko jedną szansę, aby zrobić to dobrze. Jedną szansę na zlokalizowanie Harper i zaskoczenie jej porywacza. Jeśli się pomylicie, wrócicie do punktu wyjścia… lub gorzej.",
+        "back_text": "Przeczytaj <b>Antrakt scenariusza: Oskarżenie</b> w Księdze kampanii."
+    },
+    {
+        "code": "07061",
+        "flavor": "Wszystkie dowody prowadzą do tego miejsca. Musicie uratować Agentkę Harper za wszelką cenę!",
+        "name": "Ratunek",
+        "text": "Porywacz traci słowo kluczowe Powściągliwy, dostaje +1 [per_investigator] do wytrzymałości i nie można z nim pertraktować.\n<b>Cel</b> – Jeśli porywacz znajduje się w puli zwycięstwa albo na lokalizacji Eliny Harper nie ma żadnych żetonów wskazówek, talia postępuje (jeśli w grze jest 2 lub więcej badaczy, zamiast tego muszą zostać spełnione oba warunki).",
+        "back_name": "Znaleźliśmy ją!",
+        "back_flavor": "Agentka Harper uśmiecha się do was z ulgą, gdy rozwiązujecie ją i pomagacie jej wstać. „Nie wiem, kim jesteście, ale dziękuję. Tak swoją drogą, miałam wszystko pod kontrolą”. Chichocze z własnego żartu. Pomimo swojej sytuacji agentka emanuje pewnością siebie świadczącą o tym, że nie pierwszy raz znalazła się w śmiertelnym niebezpieczeństwie. Przedstawiacie się i mówicie, że zostaliście zatrudnieni, by ją odnaleźć. „Cóż, w takim razie cieszę się, że tu jesteście. Pojawiliście się w samą porę. A teraz, jeśli nie macie nic przeciwko, mam pewne niedokończone sprawy z moim współpracownikiem” – mówi głosem pełnym oburzenia. – „Chcecie się przyłączyć?”",
+        "back_text": "- Jeśli porywaczem był Brian Burnham, przejdź do <b>(→Z2)</b>.\n- Jeśli porywaczką była Othera Gilman, przejdź do <b>(→Z3)</b>.\n- Jeśli porywaczką była Joyce Little, przejdź do <b>(→Z4)</b>.\n- Jeśli porywaczem był Barnabas Marsh, przejdź do <b>(→Z5)</b>.\n- Jeśli porywaczem był Zadok Allen, przejdź do <b>(→Z6)</b>.\n- Jeśli porywaczem był Robert Friendly, przejdź do <b>(→Z7)</b>."
+    },
+    {
+        "code": "07062a",
+        "name": "Na tropie Agentki Harper",
+        "text": "<b><u>Możliwi porywacze</u></b>\nBrian Burnham\nOthera Gilman\nJoyce Little\nBarnabas Marsh\nZadok Allen\nRobert Friendly\n<b><u>Możliwe kryjówki</u></b>\nWięzienie w Innsmouth\nNadbrzeżne slumsy\nZaułek Konowała\nDom przy Water Street\nEzoteryczny Zakon Dagona\nSkwer New Church Green"
+    },
+    {
+        "code": "07062b",
+        "name": "Wściekły tłum",
+        "text": "Łowca. Masywny. Mściwy.\nWściekły tłum dostaje +4 [per_investigator] do wytrzymałości.\nWściekły tłum nie może wykonywać ataków towarzyszących.",
+        "traits": "Humanoid. Elitarny."
+    },
+    {
+        "code": "07063",
+        "flavor": "„Kiedyś ta rafineria była ogromna, a jej właściciel, stary Marsh, musi być bogatszy niż Krezus”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Rafineria Marsha",
+        "text": "[action][action]: dobierz 4 karty. (Limit raz na grę).",
+        "traits": "Innsmouth.",
+        "back_flavor": "„Stwierdził, że rafineria Marsha to dziwne miejsce – stara budowla przy niższych wodospadach na rzece Manuxet. Wszystko, co mówił, zgadzało się z tym, co już przedtem słyszałem. Księgi handlowe zaniedbane, żadnych rachunków z przeprowadzonych transakcji. Zawsze otaczano tajemnicą źródło, z którego pochodzi złoto Marsha oczyszczane w tej rafinerii”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07064",
+        "flavor": "„W niektórych oknach Gilman House paliło się słabe światło, wydawało mi się, że słyszę wewnątrz jakieś bezładne głosy”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Hotel Gilman House",
+        "text": "[action]: wylecz 2 obrażenia lub 2 punkty przerażenia (lub dowolną ich kombinację o sumie 2). (Limit raz na grę).",
+        "traits": "Innsmouth.",
+        "back_flavor": "„Jest w Innsmouth hotel, nazywa się Gilman House, ale nie wydaje mi się, aby był coś wart. Nie radziłbym się w nim zatrzymywać”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07065",
+        "flavor": "„Nikt nie potrzebował mi objaśniać, że to jest centrum Innsmouth”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Rynek w Innsmouth",
+        "text": "[action]: <b>Rezygnacja.</b> Postanawiacie na chwilę się wycofać.\n[fast] Wydaj 2 żetony zasobów: <b>Ruch.</b> Porusz się do połączonej lokalizacji z cechą [[Innsmouth]].",
+        "traits": "Innsmouth. Centralna.",
+        "back_flavor": "„Z jednej strony tego placu wyłożonego kocimi łbami ciągnęła się w prostej linii rzeka; z drugiej znajdowało się półkole budynków z cegły o spadzistych dachach, zbudowanych najprawdopodobniej około 1800 roku, skąd rozchodziło się promieniście kilka ulic na południowy wschód, południe i południowy zachód. Z rzadka stojące latarnie były raczej niskie, o słabym świetle...”\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07066",
+        "flavor": "„...niech pan spróbuje łowić u nich, to zobaczy pan, jaką robią nagonkę na człowieka.”\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Przystań w Innsmouth",
+        "text": "<b>Wymuszony</b> – Po tym, jak uda ci się zbadać Przystań w Innsmouth z sukcesem o 3 lub więcej: podejrzyj wierzchnią kartę z talii tropów. Następnie potasuj talię tropów. (Limit grupowy raz na rundę).",
+        "traits": "Innsmouth.",
+        "back_flavor": "„Przystań, z dawna zasypana piaskiem, otoczona była starym, kamiennym falochronem; na nim to zacząłem odróżniać małe figurki siedzących rybaków, a na samym końcu fundamenty stojącej tu niegdyś latarni morskiej. Wewnątrz falochronu utworzył się piaszczysty cypel, na nim zaś spostrzegłem kilka przysiadłych chat, płaskodenne łodzie i porozrzucane więcierze do łowienia homarów”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07067",
+        "name": "Sklep spożywczy First National",
+        "text": "[action]: przeszukaj 6 wierzchnich kart twojej talii w poszukiwaniu karty z cechą [[Przedmiot]] i dodaj ją na twoją rękę. Potasuj twoją talię. (Limit raz na grę).",
+        "traits": "Innsmouth.",
+        "back_flavor": "„Trudno byłoby mi powiedzieć, jakimi motywami się kierowałem, ale na pierwszy plan wybrałem sklep spożywczy, którego personel nie przypominał miejscowych ludzi, i tam postanowiłem się czegoś dowiedzieć”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07068",
+        "flavor": "„Most przy Fish Street, zgodnie z naszkicowanym planem, był w ruinie”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Most przy Fish Street",
+        "text": "[action][action]: zyskaj 4 żetony zasobów. (Limit raz na grę).",
+        "traits": "Innsmouth.",
+        "back_flavor": "„Fish Street była równie opustoszała jak Main Street, różniła się jednak tym, że zbudowane z cegły i kamienia magazyny zachowały się w doskonałym stanie”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>"
+    },
+    {
+        "code": "07069",
+        "name": "Księgarenka",
+        "text": "<b>Wymuszony</b> – Po tym, jak podczas badania Księgarenki twój test umiejętności zakończy się porażką: wtasuj wierzchnią kartę talii spotkań do talii tropów.",
+        "traits": "Innsmouth.",
+        "back_flavor": "Będąca rzadkim muśnięciem ciepła w tym ponurym mieście, „Księgarenka” stanowi labirynt regałów uginających się pod ciężarem książek."
+    },
+    {
+        "code": "07070",
+        "flavor": "„A więc był to dawny budynek wolnomularzy, przejęty teraz przez wyznawców nikczemnego kultu”.\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Ezoteryczny Zakon Dagona",
+        "text": "<b>Odkrycie</b> – Umieść Ezoteryczny Zakon Dagona w grze.\n<b>Wymuszony</b> – Po tym, jak zostanie odkryty ostatni pozostały żeton wskazówki z Ezoterycznego Zakonu Dagona: usuń z gry wierzchnią kartę z talii tropów (bez podglądania jej).",
+        "traits": "Innsmouth. Kryjówka."
+    },
+    {
+        "code": "07071",
+        "flavor": "„Lepiej tam nie rzucać się zanadto w oczy, zwłaszcza na północ od rzeki...”\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Zaułek Konowała",
+        "text": "<b>Odkrycie</b> – Umieść Zaułek Konowała w grze.\nKażdy wróg z cechą [[Humanoid]] znajdujący się w Zaułku Konowała dostaje +2 do walki i –2 do wymykania się.",
+        "traits": "Innsmouth. Kryjówka."
+    },
+    {
+        "code": "07072",
+        "name": "Nadbrzeżne slumsy",
+        "text": "<b>Odkrycie</b> – Umieść Nadbrzeżne slumsy w grze.\nNadbrzeżne slumsy dostają –2 do wartości zasłony za każdy znajdujący się na nich żeton zagłady.\n<b>Wymuszony</b> – Po tym, jak twój test umiejętności podczas badania Nadbrzeżnych slumsów zakończy się porażką: umieść na nich 1 żeton zagłady.",
+        "traits": "Innsmouth. Kryjówka."
+    },
+    {
+        "code": "07073",
+        "flavor": "„Nigdzie nie spotkałem żywej duszy, tylko na dalekim falochronie siedziało paru rybaków...”\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Dom przy Water Street",
+        "text": "<b>Odkrycie</b> – Umieść Dom przy Water Street w grze.\n<b>Wymuszony</b> – Po tym, jak uda ci się zbadać Dom przy Water Street z sukcesem o 3 lub więcej: dobierz wierzchnią kartę z talii spotkań albo wtasuj daną kartę do talii tropów.",
+        "traits": "Innsmouth. Kryjówka."
+    },
+    {
+        "code": "07074",
+        "name": "Więzienie w Innsmouth",
+        "text": "<b>Odkrycie</b> – Umieść Więzienie w Innsmouth w grze.\n<b>Wymuszony</b> – Kiedy pokonasz wroga w Więzieniu w Innsmouth: zamiast odrzucać danego wroga, wtasuj go do talii tropów.",
+        "traits": "Innsmouth. Kryjówka."
+    },
+    {
+        "code": "07075",
+        "flavor": "„Jest to heretycka i jakaś tajemnicza wiara...”\n– H. P. Lovecraft, <i>Widmo nad Innsmouth</i>",
+        "name": "Skwer New Church Green",
+        "text": "<b>Odkrycie</b> – Umieść Skwer New Church Green w grze.\n[action][action] Jeśli na Skwerze New Church Green nie ma żadnych żetonów wskazówek: podejrzyj wierzchnią kartę z talii tropów. Jeśli nie posiada ona wartości <b>Zwycięstwo X</b>, odrzuć ją. (Limit grupowy raz na grę).",
+        "traits": "Innsmouth. Kryjówka."
+    },
+    {
+        "code": "07076",
+        "name": "Robert Friendly",
+        "subname": "Zrzędliwy pracownik doków",
+        "text": "<b>Odkrycie</b> – Umieść Roberta Friendly w grze, w Przystani w Innsmouth i umieść na nim 1 [per_investigator] żetonów wskazówek.\nPowściągliwy.\n[action]: <b>Pertraktacje.</b> Wykonaj test [agility] (2). Jeśli test zakończy się porażką, otrzymujesz 1 obrażenie. Jeśli test zakończy się sukcesem, przejmij kontrolę nad 1 z żetonów wskazówek na Robercie Friendly. Następnie, jeśli nie ma na nim żadnych żetonów wskazówek, dodaj go do puli zwycięstwa.",
+        "traits": "Humanoid. Podejrzany. Elitarny."
+    },
+    {
+        "code": "07077",
+        "name": "Zadok Allen",
+        "subname": "Niewątpliwie pod wpływem",
+        "text": "<b>Odkrycie</b> – Umieść Zadoka Allena w grze na Moście przy Fish Street i umieść na nim 1 [per_investigator] żetonów wskazówek.\nPowściągliwy.\n[action]: <b>Pertraktacje.</b> Wykonaj test [agility] (3). Jeśli test zakończy się sukcesem, przejmij kontrolę nad 1 z żetonów wskazówek na Zadoku Allenie. Następnie, jeśli nie ma na nim żadnych żetonów wskazówek, dodaj go do puli zwycięstwa.",
+        "traits": "Humanoid. Podejrzany. Elitarny."
+    },
+    {
+        "code": "07078",
+        "name": "Brian Burnham",
+        "subname": "Chce się wycofać",
+        "text": "<b>Odkrycie</b> – Umieść Briana Burnhama w grze, w Sklepie spożywczym First National i umieść na nim 1 [per_investigator] żetonów wskazówek.\nPowściągliwy.\n[action] Odrzuć z twojej ręki karty posiadające łącznie przynajmniej 3 symbole umiejętności: <b>Pertraktacje.</b> Przejmij kontrolę nad 1 z żetonów wskazówek na Brianie Burnhamie. Następnie, jeśli nie ma na nim żadnych żetonów wskazówek, dodaj go do puli zwycięstwa.",
+        "traits": "Humanoid. Podejrzany. Elitarny."
+    },
+    {
+        "code": "07079",
+        "name": "Barnabas Marsh",
+        "subname": "Czeka go przemiana",
+        "text": "<b>Odkrycie</b> – Umieść Barnabasa Marsha w grze, w Rafinerii Marsha i umieść na nim 1 [per_investigator] żetonów wskazówek.\nPowściągliwy.\n[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] (2). Jeśli test zakończy się porażką, otrzymujesz 1 punkt przerażenia. Jeśli test zakończy się sukcesem, przejmij kontrolę nad 1 z żetonów wskazówek na Barnabasie Marshu. Następnie, jeśli nie ma na nim żadnych żetonów wskazówek, dodaj go do puli zwycięstwa.",
+        "traits": "Humanoid. Podejrzany. Elitarny."
+    },
+    {
+        "code": "07080",
+        "name": "Joyce Little",
+        "subname": "Właścicielka księgarni",
+        "text": "<b>Odkrycie</b> – Umieść Joyce Little w grze, w Księgarence i umieść na niej 1 [per_investigator] żetonów wskazówek.\nPowściągliwy.\n[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] (3). Jeśli test zakończy się sukcesem, przejmij kontrolę nad 1 z żetonów wskazówek na Joyce Little. Następnie, jeśli nie ma na niej żadnych żetonów wskazówek, dodaj ją do puli zwycięstwa.",
+        "traits": "Humanoid. Podejrzany. Elitarny."
+    },
+    {
+        "code": "07081",
+        "name": "Othera Gilman",
+        "subname": "Właścicielka hotelu",
+        "text": "<b>Odkrycie</b> – Umieść Otherę Gilman w grze, w Hotelu Gilman House i umieść na niej 1 [per_investigator] żetonów wskazówek.\nPowściągliwy.\n[action] Wydaj 3 żetony zasobów: <b>Pertraktacje.</b> Przejmij kontrolę nad 1 z żetonów wskazówek na Otherze Gilman. Następnie, jeśli nie ma na niej żadnych żetonów wskazówek, dodaj ją do puli zwycięstwa.",
+        "traits": "Humanoid. Podejrzany. Elitarny."
+    },
+    {
+        "code": "07082",
+        "name": "Thomas Dawson",
+        "subname": "Żołnierz Nowej Wojny",
+        "text": "Dostajesz +1 [willpower] i +1 [combat].\n[reaction] Po tym, jak wróg zaatakuje badacza w twojej lokalizacji, nawet jeśli dany atak został anulowany, wyczerp Thomasa Dawsona: dany badacz dobiera 1 kartę.",
+        "traits": "Sprzymierzeniec. Agencja. Weteran.",
+        "slot": "Sprzymierzeniec"
+    },
+    {
+        "code": "07083",
+        "name": "Elina Harper",
+        "subname": "Wie za dużo",
+        "text": "Dostajesz +1 [intellect] i +1 [agility].\nPierwsza akcja, którą wykonujesz w każdej turze, nie wywołuje ataków towarzyszących.",
+        "traits": "Sprzymierzeniec. Agencja. Detektyw.",
+        "slot": "Sprzymierzeniec"
+    },
+    {
+        "code": "07084",
+        "name": "Kapłan Dagona",
+        "text": "<b>Rozstawienie</b> – Dowolna pusta lokalizacja.\n<b>Wymuszony</b> – Kiedy Kapłan Dagona miałby zostać pokonany albo badacz miałby się mu wymknąć, jeśli nie ma na nim żadnych żetonów zagłady: zamiast tego wylecz z niego wszystkie obrażenia, przygotuj go i umieść na nim 1 żeton zagłady.\n<b>Wymuszony</b> – Koniec rundy, jeśli Kapłan Dagona jest przygotowany i nie ma na nim żadnych żetonów zagłady: umieść na nim 1 żeton zagłady.",
+        "traits": "Humanoid. Kultysta."
+    },
+    {
+        "code": "07085",
+        "name": "Nowicjuszka Dagona",
+        "text": "<b>Rozstawienie</b> – Dowolna pusta lokalizacja.\nDopóki na Nowicjuszce Dagona nie ma żadnych żetonów zagłady, dostaje ona +2 do walki i +2 do wymykania się.\n<b>Wymuszony</b> – Koniec rundy, jeśli Nowicjuszka Dagona jest przygotowana i nie ma na niej żadnych żetonów zagłady: umieść na niej 1 żeton zagłady.",
+        "traits": "Humanoid. Hybryda. Kultysta."
+    },
+    {
+        "code": "07086",
+        "name": "Lloigor",
+        "text": "<b>Polowanie</b> – Najmniej kart na ręce.\nPowściągliwy. Łowca.\nDopóki dowolny badacz znajdujący się w lokalizacji Lloigora nie ma żadnych kart na ręce, Lloigor traci słowo kluczowe Powściągliwy.\n<b>Wymuszony</b> – Koniec fazy wrogów: każdy badacz znajdujący się w lokalizacji Lloigora lub połączonej lokalizacji odrzuca 1 losową kartę ze swojej ręki.",
+        "traits": "Potwór."
+    },
+    {
+        "code": "07087",
+        "name": "Paranormalne przyciąganie",
+        "text": "<b>Odkrycie</b> – Jeśli nie masz na ręce żadnych kart, Paranormalne przyciąganie zyskuje słowo kluczowe Mroczna fala. W przeciwnym razie odrzuć 1 losową kartę z twojej ręki. Następnie wykonaj test [willpower] (X), gdzie X to wydrukowany koszt odrzuconej karty. Jeśli test zakończy się porażką, tracisz 1 akcję.",
+        "traits": "Moc."
+    },
+    {
+        "code": "07088",
+        "name": "Zwalista Istota z Głębin",
+        "text": "<b>Wymuszony</b> – Po tym, jak Zwalista Istota z Głębin wejdzie z tobą w zwarcie: wybierz i odrzuć 1 kartę z twojej ręki.\n<b>Wymuszony</b> – Po tym, jak dowolny badacz pokona innego wroga z cechą [[Istota z Głębin]] w dowolnej lokalizacji: przygotuj Zwalistą Istotę z Głębin i porusz ją jeden raz w kierunku lokalizacji danego badacza.",
+        "traits": "Humanoid. Potwór. Istota z Głębin."
+    },
+    {
+        "code": "07089",
+        "name": "Czyhająca istota z Głębin",
+        "text": "<b>Polowanie</b> – Najniższa [agility].\n<b>Wymuszony</b> – Po tym, jak Czyhająca istota z Głębin wejdzie z tobą w zwarcie: otrzymujesz 1 obrażenie.",
+        "traits": "Humanoid. Potwór. Istota z Głębin."
+    },
+    {
+        "code": "07090",
+        "name": "Atak istoty z Głębin",
+        "text": "<b>Odkrycie</b> – Uwolnij się ze zwarcia z każdym wrogiem z cechą [[Istota z Głębin]] w twojej lokalizacji. Każdy wróg z cechą [[Istota z Głębin]] w twojej lokalizacji i każdej połączonej lokalizacji wchodzi z tobą w zwarcie. Jeśli w wyniku tego efektu żaden wróg nie wszedł z tobą w zwarcie, przeszukaj talię spotkań i stos odrzuconych kart spotkań w poszukiwaniu wroga z cechą [[Istota z Głębin]], rozstaw go w zwarciu z tobą i potasuj talię spotkań.",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "07091",
+        "name": "Prąd głębinowy",
+        "text": "<b>Odkrycie</b> – Jeśli twoja lokalizacja jest niezalana, Prąd głębinowy zyskuje słowo kluczowe Mroczna fala. W przeciwnym razie umieść Prąd głębinowy w grze, w twoim obszarze zagrożenia.\n<b>Wymuszony</b> – Po tym, jak się poruszysz: otrzymujesz 2 obrażenia i 2 punkty przerażenia. Odrzuć Prąd głębinowy.\n[fast] Odrzuć 1 kartę z twojej ręki: wykonaj test [combat] (3) lub [agility] (3), aby spróbować przezwyciężyć fale. Jeśli test zakończy się sukcesem, odrzuć Prąd głębinowy.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "07092",
+        "name": "Przypływ",
+        "text": "<b>Odkrycie</b> – Podnieś poziom zalania najbliższej lokalizacji, której można podnieść poziom zalania. Jeśli w wyniku tego efektu nie zostanie podniesiony poziom zalania żadnej lokalizacji, Przypływ zyskuje słowo kluczowe Mroczna fala.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "07093",
+        "name": "Odpływ",
+        "text": "<b>Odkrycie</b> – Jeśli twoja lokalizacja jest niezalana, Odpływ zyskuje słowo kluczowe Mroczna fala. W przeciwnym razie wykonaj test [agility] (3) (zamiast tego 4, jeśli twoja lokalizacja jest całkowicie zalana). Jeśli test zakończy się porażką, wybierz i odrzuć 1 atut, który kontrolujesz. Jeśli nie możesz, zamiast tego tracisz 1 żeton zasobu za każdy punkt, o który test się nie powiódł.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "07094",
+        "name": "Skrzydlata istota",
+        "text": "Łowca.\nX to wartość zasłony lokalizacji, w której znajduje się Skrzydlata istota.\nSkrzydlata istota otrzymuje o 1 obrażenie mniej w wyniku ataków z wyjątkiem kart z cechą [[Dystansowa]], [[Palna]] lub [[Zaklęcie]] (do minimum 1 obrażenia).",
+        "traits": "Stworzenie. Potwór."
+    },
+    {
+        "code": "07095",
+        "name": "Mgła nad Innsmouth",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (3). Jeśli test zakończy się sukcesem, otrzymujesz 1 punkt przerażenia albo umieść Mgłę nad Innsmouth w grze, obok talii tajemnic. Jeśli test zakończy się porażką, zrób obie te rzeczy.\nKażda lokalizacja dostaje +1 do wartości zasłony.\n<b>Wymuszony</b> – Koniec rundy: odrzuć z gry 1 kopię Mgły nad Innsmouth. (Maksymalnie raz na rundę).",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "07096",
+        "name": "Makabryczna pamiątka",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (3). Jeśli podczas tego testu odkryjesz żeton [cultist], automatycznie kończy się on porażką. Jeśli test zakończy się porażką, otrzymujesz 2 punkty przerażenia.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "07097",
+        "name": "Spękana świadomość",
+        "text": "<b>Odkrycie</b> – Wykonaj test [intellect] (3). Jeśli podczas tego testu odkryjesz żeton [tablet], automatycznie kończy się on porażką. Jeśli test zakończy się porażką, otrzymujesz 2 obrażenia.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "07098",
+        "name": "Wspomnienie nicości",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (4) lub [intellect] (4). Jeśli podczas tego testu odkryjesz żeton [elder_thing], automatycznie kończy się on porażką. Za każdy punkt, o który test się nie powiódł, wybierz i odrzuć 1 kartę z twojej ręki.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "07099",
+        "flavor": "„Spraw, żeby to cholerstwo zaczęło działać, albo nigdzie nie pojedziemy!”",
+        "name": "Usterka",
+        "text": "<b>Odkrycie</b> – Dołącz do najbliższego atutu fabularnego z cechą [[Pojazd]].\nZdolności „[action]” na atucie, do którego dołączono tę kartę, nie mogą być aktywowane.\n[action]: wykonaj test [intellect] (3). Jeśli test zakończy się sukcesem, odrzuć Usterkę.",
+        "traits": "Wpadka."
+    },
+    {
+        "code": "07100",
+        "name": "Zgodność pływów",
+        "text": "Zagrożenie.\n<b>Odkrycie</b> – Wybierz lokalizację, w której znajduje się przynajmniej 1 badacz. Podnieś poziom zalania danej lokalizacji. Każdy badacz w wybranej lokalizacji otrzymuje 1 obrażenie. Jeśli w wyniku tego efektu nie zostanie podniesiony poziom zalania wybranej lokalizacji, Zgodność pływów zyskuje słowo kluczowe Mroczna fala.",
+        "traits": "Omen."
+    },
+    {
+        "code": "07101",
+        "name": "Koniunkcja",
+        "text": "Zagrożenie.\n<b>Odkrycie</b> – Musisz zdecydować (wybierz jedno):\n- Każdy badacz traci 3 żetony zasobów.\n- Każdy badacz otrzymuje 2 punkty przerażenia.\n- Umieść 1 żeton zagłady na obecnej tajemnicy (ten efekt może spowodować postęp obecnej tajemnicy).",
+        "traits": "Omen."
+    },
+    {
+        "code": "07102",
+        "name": "Podwodna jaskinia",
+        "text": "[action]: <b>Ruch.</b> Porusz się z Podwodnej jaskini do dowolnej zalanej lokalizacji z cechą [[Jaskinia]].\n<b>Wymuszony</b> – Po tym, jak Podwodna jaskinia zostanie odkryta: zostaje ona całkowicie zalana.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07103",
+        "name": "Basen pływowy",
+        "text": "Basen pływowy dostaje +1 do wartości zasłony, dopóki jest częściowo zalany, i +2 do wartości zasłony, dopóki jest całkowicie zalany.\n<b>Wymuszony</b> – Po tym, jak Basen pływowy zostanie odkryty: wylosuj 1 z odłożonych na bok zakrytych kluczy i umieść go bez podglądania na Basenie pływowym.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07104",
+        "name": "Podziemna rzeka",
+        "text": "Podziemna rzeka nie może być całkowicie zalana.\n<b>Wymuszony</b> – Po tym, jak Podziemna rzeka zostanie odkryta: podnieś jej poziom zalania.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07105",
+        "name": "Wichrzyciel z Innsmouth",
+        "text": "<b>Rozstawienie</b> – Lokalizacja z największą liczbą żetonów wskazówek.\nŁowca.\n[action] Umieść 1 z twoich żetonów wskazówek na twojej lokalizacji: <b>Pertraktacje.</b> Wyczerp Wichrzyciela z Innsmouth. Nie zostaje on przygotowany podczas następnej fazy utrzymania. Ta zdolność może zostać aktywowana przez dowolnego badacza w połączonej lokalizacji.",
+        "traits": "Humanoid. Hybryda. Przestępca."
+    },
+    {
+        "code": "07106",
+        "name": "Wygląd mieszkańca Innsmouth",
+        "text": "<b>Odkrycie</b> – Umieść Wygląd mieszkańca Innsmouth w grze, w twoim obszarze zagrożenia.\nDostajesz –1 [intellect] i –1 do poczytalności oraz zyskujesz cechę [[Istota z Głębin]].\n[action]: wykonaj test [willpower] (3). Jeśli test zakończy się sukcesem, odrzuć Wygląd mieszkańca Innsmouth.",
+        "traits": "Klątwa. Koszmar."
+    },
+    {
+        "code": "07107",
+        "name": "Podejrzani miejscowi",
+        "text": "<b>Odkrycie</b> – Wykonaj test [intellect] (3). Jeśli test zakończy się sukcesem, otrzymujesz 1 obrażenie albo umieść Podejrzanych miejscowych w grze, obok talii tajemnic. Jeśli test zakończy się porażką, zrób obie te rzeczy.\nBadacze nie mogą wykonywać Pertraktacji.\n<b>Wymuszony</b> – Koniec rundy: odrzuć z gry 1 kopię Podejrzanych miejscowych. (Maksymalnie raz na rundę).",
+        "traits": "Koszmar."
+    }
+]

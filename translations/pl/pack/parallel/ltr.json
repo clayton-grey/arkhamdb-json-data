@@ -1,0 +1,45 @@
+[
+    {
+        "code": "90049",
+        "flavor": "„Wiem, że mogę sprawić, że umarli zatańczą”.",
+        "name": "Jim Culver",
+        "subname": "Muzyk",
+        "text": "[reaction] Po tym, jak podczas wykonywanego przez ciebie testu umiejętności odkryjesz 1 lub więcej żetonów [skull] lub [curse]: uzupełnij 1 ładunek na atucie, który kontrolujesz. (Limit raz na rundę).\nEfekt [elder_sign]: +2. Możesz potraktować ten żeton, jakby był żetonem [skull] lub [curse].",
+        "traits": "Artysta. Przeklęty.",
+        "back_flavor": "Od dnia, w którym sięgnął po trąbkę ojca, jazz był dla Jima tylko utrapieniem. Ale umarli naprawdę to lubią, gdy on gra, więc Jim nie ma zamiaru przestać.",
+        "back_text": "<b>Rozmiar talii</b>: 30.\n<b>Opcje tworzenia talii</b>: Karty Mistyka ([mystic]) o poziomie 0–3, karty z cechą [[Zaklęcie]] i [[Przeklęty]] o poziomie 0–4, karty neutralne o poziomie 0–5, do 5 innych kart Ocalałego ([survivor]) o poziomie 0.\n<b>Wymogi tworzenia talii</b> (nie wliczane do wielkości talii): Trąbka Jima, Ostateczna rapsodia, Zaświaty, 1 losowe podstawowe osłabienie.\n<b>Rozmiar talii duchów</b>: 10.\n<b>Opcje tworzenia talii duchów</b>: 9 różnych atutów z cechą [[Sprzymierzeniec]] z dowolnej klasy o poziomie 0–2, Mściwy cień.\n<b>Instrukcje talii duchów</b>: Potasuj „talię duchów” osobno od reszty talii i umieść ją zakrytą obok atutu Zaświaty. Ta talia może być ulepszana niezależnie przy użyciu niewydanych punktów doświadczenia."
+    },
+    {
+        "code": "90050",
+        "name": "Trąbka Jima",
+        "subname": "Umarli mówią",
+        "text": "Tylko talia Jima Culvera. Zaawansowana.\n[reaction] Kiedy podczas wykonywanego przez ciebie testu umiejętności zostanie odkryty żeton [skull] lub [curse], wyczerp Trąbkę Jima: wylecz 1 punkt przerażenia z każdego badacza i atutu z cechą [[Sprzymierzeniec]] w twojej lub połączonej lokalizacji.",
+        "traits": "Przedmiot. Instrument. Relikwia.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "90051",
+        "flavor": "Kiedy umarli zaczynają mówić, że są czymś przerażeni, to lepiej ich wysłuchać.",
+        "name": "Ostateczna rapsodia",
+        "text": "Zaawansowana.\n<b>Odkrycie</b> – Odkryj 5 żetonów chaosu z worka chaosu. Za każdy odkryty żeton z symbolem nie-[elder_sign], nie-[bless] otrzymujesz 1 obrażenie i 1 punkt przerażenia.",
+        "traits": "Kres."
+    },
+    {
+        "code": "90052",
+        "name": "Zaświaty",
+        "subname": "Ponury świat otchłani",
+        "text": "Tylko talia Jima Culvera. Trwały.\nKażdy dołączony duch traci wszystkie wydrukowane cechy i zyskuje cechę [[Echo duszy]]. Kiedy obrażenia/punkty przerażenia miałyby zostać umieszczone na dołączonym duchu, zamiast tego muszą zostać umieszczone na Jimie Culverze.\n<b>Wymuszony</b> – Początek twojej tury: dołącz wierzchnią kartę z talii duchów do Zaświatów jako ducha. Jeśli 4 lub więcej duchów jest dołączonych do tej karty, odwróć tę kartę i rozpatrz tekst na drugiej stronie.",
+        "traits": "Sanktuarium. Widmowy."
+    },
+    {
+        "code": "90052b",
+        "name": "Zaświaty",
+        "text": "<b>Wymuszony</b> – Po jednym na raz, wybierz każdego ducha nie-osłabienie dołączonego do Zaświatów i odkryj losowy żeton z worka chaosu. Jeśli jest to...\n- ...żeton [elder_sign]: możesz wyleczyć 1 punkt przerażenia lub dołączyć kartę z wierzchu talii duchów do Zaświatów, jako ducha. <i>(Nie odkrywaj żetonów chaosu dla duchów dołączonych po rozpatrzeniu tego efektu.)</i>\n- ...żeton [auto_fail]: odrzuć tego ducha. Otrzymujesz 1 bezpośrednie obrażenie lub punkt przerażenia.\n- ...żeton [skull]: odrzuć tego ducha. Wylecz 1 punkt przerażenia.\n- ...żeton [cultist], [elder_thing], [tablet] lub [curse]: musisz albo odrzucić tego ducha, albo otrzymujesz 1 bezpośrednie obrażenie.\n- ...dowolny inny żeton: odrzuć tego ducha.\nOdwróć tę kartę z powrotem na stronę atutu.\n<hr><b>Przypomnienie</b>: <i>Duchy dołączone do Zaświatów znajdują się w grze, ale zachowują tylko swoje nazwy i pola tekstowe. Duchy nie zajmują żadnej strefy i nie posiadają wytrzymałości ani poczytalności. Kiedy unikalny duch zostaje dołączony do Zaświatów, każdy inny atut, który dzieli tę samą nazwę i jest już w grze, zostaje odrzucony. Duchy są zawsze odrzucane na</i> <b>spód</b> <i>talii duchów.</i>"
+    },
+    {
+        "code": "90053",
+        "name": "Mściwy cień",
+        "text": "Łowca. <b>Polowanie</b> – Tylko Jim Culver.\nMożesz walczyć lub wymykać się temu wrogowi, kiedy jest dołączony do Zaświatów (tak jakby był z tobą w zwarciu). Jeśli test zakończy się sukcesem, odrzuć go. Jeśli test zakończy się porażką, rozstaw go w zwarciu z tobą.\n<b>Wymuszony</b> – Kiedy dołączysz ducha do Zaświatów przez ich efekt Wymuszony: Mściwy cień atakuje cię <i>(nawet jeśli nie znajduje się w twojej lokalizacji)</i>.",
+        "traits": "Potwór. Echo duszy."
+    }
+]

@@ -170,13 +170,14 @@
         "type_code": "act"
     },
     {
+        "back_subname": "Unfettered by Reality",
         "clues": 0,
         "code": "02320",
         "double_sided": true,
         "encounter_code": "lost_in_time_and_space",
         "encounter_position": 10,
         "faction_code": "mythos",
-        "back_flavor": "You gape in disbelief at the swirling colors and alien angles surrounding you. This is true madness. ",
+        "back_flavor": "You gape in disbelief at the swirling colors and alien angles surrounding you. This is true madness.",
         "illustrator": "Alexander Tooth",
         "name": "Another Dimension",
         "pack_code": "litas",

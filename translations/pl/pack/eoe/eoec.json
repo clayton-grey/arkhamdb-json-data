@@ -1,0 +1,1901 @@
+[
+    {
+        "code": "08501",
+        "name": "Lód i śmierć",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to połowa wartości schronienia twojej lokalizacji (zaokrąglając do góry).\n[cultist]: –2. Jeśli test zakończy się porażką, wtasuj wierzchnią kartę z talii Tekeli-li do twojej talii bez podglądania jej (jeśli nie możesz tego zrobić, otrzymujesz 1 punkt przerażenia).\n[tablet]: –3. Za każdy punkt, o który test się nie powiódł (porażka), odrzuć wierzchnią kartę z twojej talii. Dobierz każde odrzucone w ten sposób osłabienie.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to wartość schronienia twojej lokalizacji.\n[cultist]: –2. Za każdy punkt, o który twój test się nie powiódł (porażka), wtasuj wierzchnią kartę z talii Tekeli-li do twojej talii bez podglądania jej (za każdą kartę, której nie możesz wtasować, otrzymujesz 1 punkt przerażenia).\n[tablet]: –4. Za każdy punkt, o który test się nie powiódł (porażka), odrzuć wierzchnią kartę z twojej talii. Dobierz każde odrzucone w ten sposób osłabienie."
+    },
+    {
+        "code": "08502",
+        "name": "Miejsce katastrofy",
+        "text": "[action]: Wykonaj test [intellect] lub [agility] (3), aby przeszukać wrak. Jeśli test zakończy się sukcesem, zanotuj Części zapasowe w sekcji „Odzyskane zapasy” w Dzienniku kampanii. (Maksymalnie 1 sukces na kampanię).\n<b>Schronienie 0.</b>",
+        "back_flavor": "„Lot nad Antarktydą jedną maszyną, bez wsparcia w postaci pomocniczych baz, był krokiem nader ryzykownym…”\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08503",
+        "name": "Lodowy brzeg",
+        "text": "Lodowy brzeg dostaje +2 do wartości zasłony, jeśli jest do niego dołączona karta spotkania.\n<b>Schronienie 2.</b>",
+        "flavor": "Nad horyzontem za oblodzonym brzegiem słońce nigdy nie zachodzi do końca, malując niebo na wzór pięknego gobelinu o niezliczonych kolorach.",
+        "traits": "Stały ląd.",
+        "back_flavor": "„Na wschodzie ciągnęła się teraz grubą, białą linią wielka Bariera Lodowa…”\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08504",
+        "name": "Niebezpieczna droga",
+        "text": "<b>Wymuszony</b> – Po tym, jak podczas testu umiejętności na Niebezpiecznej drodze odkryjesz 1 lub więcej żetonów [frost]: otrzymujesz 1 obrażenie lub 1 punkt przerażenia za każdy odkryty żeton [frost].\n<b>Schronienie 1.</b>",
+        "traits": "Góry.",
+        "back_flavor": "„Zrozumiał, że jeśli pragnie odkryć żyłę archaicznych łupków takich samych jak te, w których znalazł dziwaczny odcisk, będzie musiał wypuścić się saniami z pogórza aż pod strome zbocza gigantycznych gór”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08505",
+        "name": "Zagrażająca zmarzlina",
+        "text": "[reaction] Kiedy znajdując się na Zagrażającej zmarzlinie, dobierzesz kartę podstępu z cechą [[Niebezpieczeństwo]], dodaj 1 żeton [frost] do worka chaosu: anuluj efekt danej karty i odrzuć ją. (Limit grupowy raz na rundę).\n<b>Schronienie 2.</b>",
+        "traits": "Lodowiec.",
+        "back_flavor": "„Pokrywa lodowa była bardzo cienka, tu i ówdzie widać było nawet czarny grunt…”\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08506",
+        "name": "Szerokie zaspy",
+        "text": "[reaction] Kiedy z sukcesem zbadasz Szerokie zaspy, dodaj 1 żeton [frost] do worka chaosu: odkryj 3 dodatkowe żetony wskazówek na Szerokich zaspach. (Limit grupowy raz na grę).\n<b>Schronienie 4.</b>",
+        "traits": "Stały ląd. Niezbadana.",
+        "back_flavor": "„Na jałowym brzegu i wznoszącej się w tle Barierze Lodowej pokrzykiwały, trzepocząc płetwami, miriady groteskowych pingwinów…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do tej lokalizacji, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08507",
+        "name": "Lodowe pustkowia",
+        "text": "Traktuj modyfikator pierwszego żetonu [frost] odkrytego podczas każdego testu umiejętności wykonywanego na Lodowych pustkowiach jako –3 (zamiast –1).\n<b>Schronienie 4.</b>",
+        "traits": "Lodowiec. Niezbadana.",
+        "back_flavor": "„... po dalszych dziesięciu milach dotarliśmy zaś do dziewiczego pustkowia pozbawionego śladów rozmyślnej działalności.”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do tej lokalizacji, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08508",
+        "name": "Kamienista grań",
+        "text": "<b>Wymuszony</b> – Kiedy do Kamienistej grani zostanie dołączona karta podstępu: dana karta podstępu zyskuje słowo kluczowe Mroczna fala. (Maksymalnie raz na fazę).\n<b>Schronienie 3.</b>",
+        "traits": "Góry. Niezbadana.",
+        "back_flavor": "„...wznosząca się w niektórych miejscach prostopadle na wysokość dwustu stóp niczym skaliste urwiska Quebecu.”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do tej lokalizacji, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08509",
+        "name": "Groby ze śniegu",
+        "text": "[reaction] Po tym, jak odkryjesz ostatni żeton wskazówki z Grobów ze śniegu, wtasuj 3 wierzchnie karty z talii Tekeli-li do twojej talii, bez podglądania ich: zanotuj Zielony steatyt w sekcji „Odzyskane zapasy” w Dzienniku kampanii. (Limit grupowy raz na kampanię).\n<b>Schronienie 5.</b>",
+        "traits": "Stały ląd. Niezbadana.",
+        "back_flavor": "„... owa szóstka uszkodzonych poczwar została starannie pogrzebana w pozycji pionowej w głębokich na dziewięć stóp grobach, każdy grób zwieńczony był pięcioramiennym kopcem…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do tej lokalizacji, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 2 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08510",
+        "name": "Pomost lodołamacza",
+        "text": "[action]: <b>Pertraktacje.</b> Wykonaj test [intellect] (4), aby poszukać zapasów na zaklinowanym statku. Jeśli test zakończy się sukcesem, usuń 1 żeton [frost] z worka chaosu albo zanotuj Małe radio w sekcji „Odzyskane zapasy” w Dzienniku kampanii. (Maksymalnie 1 sukces na kampanię).\n<b>Schronienie 5.</b>",
+        "traits": "Lodowiec. Niezbadana.",
+        "back_flavor": "„Krótko po północy 6 listopada (...) dokonaliśmy niełatwego lądowania na Wyspie Rossa”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do tej lokalizacji, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 2 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08511",
+        "name": "Zimna jaskinia",
+        "text": "[action] Dodaj 1 żeton [frost] do worka chaosu: zanotuj Próbkę minerału w sekcji „Odzyskane zapasy” w Dzienniku kampanii. (Limit grupowy raz na kampanię).\n<b>Schronienie 6.</b>",
+        "traits": "Góry. Niezbadana.",
+        "back_flavor": "„Z bliska widać liczne gardziele jaskiń – niektóre o niezwykle regularnych zarysach, kwadratowych albo półkolistych”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do tej lokalizacji, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 2 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08512",
+        "name": "Obóz na Barierze Lodowej",
+        "text": "[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] (4), aby przekonać innych odkrywców, by dali ci coś przydatnego. Jeśli test zakończy się sukcesem, zanotuj Dynamit w sekcji „Odzyskane zapasy” w Dzienniku kampanii. (Maksymalnie 1 sukces na kampanię).\n<b>Schronienie 7.</b>",
+        "traits": "Lodowiec. Niezbadana.",
+        "back_flavor": "„Obóz, który rozbiliśmy na skutym lodem brzegu u podnóża wulkanu, był jedynie prowizoryczny, kwaterą główną wciąż pozostawał pokład <i>Arkhamu</i>”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do tej lokalizacji, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 4 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08513",
+        "name": "Pozostałości obozu Lake’a",
+        "text": "[action]: Wykonaj test [combat] (4), aby przekopać się przez śnieg w poszukiwaniu zapasów. Jeśli test zakończy się sukcesem, zanotuj Drewniane sanie w sekcji „Odzyskane zapasy” w Dzienniku kampanii. (Maksymalnie 1 sukces na kampanię).\n<b>Schronienie 7.</b>",
+        "traits": "Stały ląd. Niezbadana.",
+        "back_flavor": "„Z najwyższą niechęcią i odrazą wracam pamięcią do obozu Lake’a i tego, co naprawdę tam zastaliśmy...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do tej lokalizacji, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 4 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08514",
+        "name": "Krystaliczna grota",
+        "text": "[action]: Wykonaj test [agility] (5), aby wspiąć się na jedną z krystalicznych ścian w poszukiwaniu dowodów. Jeśli test zakończy się sukcesem, zanotuj Miazmatyczny kryształ w sekcji „Odzyskane zapasy” w Dzienniku kampanii. (Maksymalnie 1 sukces na kampanię).\n<b>Schronienie 8.</b>",
+        "traits": "Góry. Niezbadana.",
+        "back_flavor": "„Pewne, zwłaszcza wyższe części gór wydają się zbudowane ze skał jaśniejszych niż właściwe zbocza, najpewniej mają więc pochodzenie krystaliczne”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do tej lokalizacji, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 4 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08515",
+        "name": "Mknący nonsens",
+        "text": "Łowca.\n<b>Wymuszony</b> – Kiedy pokonasz Mknący nonsens: wtasuj wierzchnią kartę z talii Tekeli-li do twojej talii bez podglądania jej (jeśli nie możesz tego zrobić, Mknący nonsens atakuje cię).",
+        "traits": "Potwór. Złuda."
+    },
+    {
+        "code": "08516",
+        "name": "Apejrofobia",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (X), gdzie X to wartość schronienia twojej lokalizacji. Jeśli test zakończy się porażką, musisz zdecydować (wybierz jedno):\n- Otrzymujesz 1 punkt przerażenia za każdy punkt, o który test się nie powiódł (porażka).\n- Umieść 2 z twoich żetonów wskazówek na twojej lokalizacji.\n- Dodaj 1 żeton [frost] do worka chaosu.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "08517",
+        "name": "Zerowa widoczność",
+        "text": "<b>Odkrycie</b> – Umieść Zerową widoczność w grze, w twoim obszarze zagrożenia.\nJako dodatkowy koszt twojego opuszczenia lokalizacji, do której jest dołączona karta podstępu, musisz wydać 1 akcję.\n<b>Wymuszony</b> – Koniec twojej tury: wykonaj test [agility] (2). Jeśli test zakończy się sukcesem, odrzuć Zerową widoczność.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08518",
+        "name": "Chłodne powitanie",
+        "text": "<b>Wymuszony</b> – Po tym, jak do lokalizacji po raz pierwszy wejdzie badacz: umieść w grze odłożoną na bok lokalizację połączoną z daną lokalizacją. <i>(Skorzystaj z mapy w Księdze kampanii).</i>",
+        "flavor": "Nie tak wyobrażaliście sobie waszą pierwszą wyprawę na antarktyczne pustkowia. Macie świadomość, że ostry mróz i smagający was lodowaty wiatr będą się tylko pogarszać.",
+        "back_name": "Pod powierzchnią lodu",
+        "back_flavor": "„Zaczekajcie! Chodźcie to zobaczyć!” – krzyczy jeden z członków załogi, gdy maszerujecie przez śniegi. Odwracacie się i przyglądacie się znalezisku — to ślady na śniegu, ale mniejsze i zniekształcone. Wydaje się, że taki kształt w ogóle nie powinien istnieć.\n„Co, do diabła, mogło zostawić te ślady?” – pyta jedno z was. Milczycie w osłupieniu. Na zamarzniętych pustkowiach niewiele jest dzikich zwierząt. A te ślady nie pasują do niczego, co kiedykolwiek widzieliście. Ani do niczego, co moglibyście sobie wyobrazić.\nNie musicie się jednak zbyt długo zastanawiać nad odpowiedzią. Ze śniegu z impetem wyłania się jakiś powykręcany, zdeformowany kształt, przypominający plamę atramentu rozlanego na płótnie rzeczywistości. Wydaje dziwny, prawie znajomy okrzyk, częściowo zagłuszony przez wyjący wiatr: „-li! —li!”. Następnie z przerażającą prędkością rusza w waszym kierunku.",
+        "back_text": "Rozstaw 1 odłożony na bok Mknący nonsens w lokalizacji głównego badacza. Wtasuj pozostałych odłożonych na bok wrogów Mknący nonsens oraz odłożony na bok zestaw spotkań <i>Stworzenia w lodzie</i> do talii spotkań."
+    },
+    {
+        "code": "08519",
+        "name": "Złowroga biel",
+        "text": "<b>Wymuszony</b> – Po tym, jak do lokalizacji po raz pierwszy wejdzie badacz: umieść w grze odłożoną na bok lokalizację połączoną z daną lokalizacją. <i>(Skorzystaj z mapy w Księdze kampanii).</i>",
+        "flavor": "Coś mieszka pod powierzchnią lodu. Coś, czego nigdy wcześniej nie widzieliście ani o czym nigdy nie słyszeliście. Nie wspominał o tym nawet przerażający raport Dyera. To coś... nierzeczywistego.",
+        "back_name": "To mieszka wewnątrz",
+        "back_flavor": "Te istoty, te zjawy nie są bestiami ani nawet obcymi stworzeniami takimi jak te, które Dyer i Danforth spotkali podczas poprzedniej ekspedycji. Nie jesteście nawet pewni, czy w ogóle można nazwać je istotami. Nie mają kształtu, składają się z niemal protoplazmatycznej substancji, która przenika do środka lodowca, gdy tylko zostaną zranione lub gdy uda wam się wyrwać z ich szponów. Biorąc pod uwagę ich wytrwałość oraz niesprzyjające, wręcz śmiertelnie niebezpieczne warunki na Antarktydzie, wiecie, że nie przetrwacie nocy, jeśli nie znajdziecie schronienia.\nGdy zastanawiacie się, jaki powinien być wasz następny ruch, nagle coś z ogromną siłą zaczyna dudnić w lód pod waszymi stopami, wydając przy tym potworny jęk. „Trzęsienie ziemi?” – pyta jedno z was, przekrzykując ogłuszający hałas.\n„Nie, to niemożliwe” – odpowiada ktoś inny. Wasze przerażone spojrzenia spotykają się. Czy może to być jedna z tych... istot?",
+        "back_text": "Rozstaw odłożonego na bok wroga Gwiezdny koszmar w odkrytej lokalizacji o najwyższej wartości schronienia."
+    },
+    {
+        "code": "08520",
+        "name": "Czas się kończy",
+        "text": "<b>Wymuszony</b> – Po tym, jak do lokalizacji po raz pierwszy wejdzie badacz: umieść w grze odłożoną na bok lokalizację połączoną z daną lokalizacją. <i>(Skorzystaj z mapy w Księdze kampanii).</i>",
+        "flavor": "Słońce wisi nisko na niebie, ale nadal nie zachodzi. Wasza grupa jest wyczerpana długim, żmudnym dniem. Chociaż niebo tutaj nigdy do końca nie pogrąża się w ciemnościach nocy, wiecie, że prędzej czy później będziecie zmuszeni rozbić obozowisko.",
+        "back_name": "Wymuszone schronienie",
+        "back_flavor": "Nie jesteście w stanie iść dalej. Choć nie jest ono idealne, musicie zadowolić się znalezionym schronieniem. Macie tylko nadzieję, że to wystarczy, aby wasza grupa nie zamarzła... lub gorzej.",
+        "back_text": "Każdy badacz, włącznie z tymi, którzy zostali wyeliminowani, wtasowuje wierzchnią kartę z talii Tekeli-li do swojej talii.\nWybierz lokalizację w grze, na której nie ma żadnych żetonów wskazówek. Każdy niepokonany badacz porusza się do danej lokalizacji i natychmiast rezygnuje. Im wyższa jest wartość schronienia danej lokalizacji, tym lepiej. Jeśli badacze nie mogą wybrać takiej lokalizacji, po prostu poruszają się na Miejsce katastrofy i natychmiast rezygnują, nawet jeśli normalnie nie mogliby tego zrobić. <i>(Następnie rozpatrz [[Cel]] na Akcie 1a).</i>"
+    },
+    {
+        "code": "08521",
+        "name": "Szukanie miejsca na obóz",
+        "text": "[action] Jeśli wszyscy badacze znajdują się w tej samej lokalizacji i na danej lokalizacji nie ma żadnych żetonów wskazówek: <b>Rezygnacja.</b> Rozbijacie obozowisko. Każdy badacz rezygnuje.\n<b>Cel</b> – Znajdźcie bezpieczne miejsce na rozbicie obozu. Jeśli każdy niepokonany badacz zrezygnował, talia postępuje. Im wyższa jest wartość schronienia lokalizacji, w której zrezygnowali, tym lepiej.",
+        "flavor": "Musicie znaleźć drogę powrotną do waszego obozowiska i to szybko... albo będziecie musieli rozbić nowe w środku dziczy.",
+        "back_name": "Pod gołym niebem",
+        "back_flavor": "Wyczerpani i przerażeni swoją sytuacją, postanawiacie, że to miejsce jest równie dobre na rozbicie prowizorycznego obozu jak każde inne. Być może jutro uda wam się nawet zebrać jakieś naukowe informacje z tej piekielnej podróży, ale na razie takie rzeczy wydają się trywialne. Jedyne, o czym myślicie, to przetrwanie.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08522",
+        "name": "Gwiezdny koszmar",
+        "subname": "Pan Lodu i Śmierci",
+        "text": "Łowca. Masywny.\nGwiezdny koszmar dostaje +3 [per_investigator] wytrzymałości.\nDopóki Gwiezdny koszmar jest przygotowany, badacze nie mogą zrezygnować w jego lokalizacji ani odkrywać żetonów wskazówek w jego lokalizacji.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08523",
+        "name": "Potężny wicher",
+        "flavor": "Kilkoro członków waszej załogi w tajemniczy sposób zniknęło w nocy. Nie widzicie żadnych śladów walki, dlatego podejrzewacie, że odeszli z własnej woli... ale dlaczego?",
+        "back_name": "Ślady na śniegu",
+        "back_flavor": "Podróżując przez lodowe pustkowia, natykacie się na pozostawione na śniegu ślady, które oddalają się od obozu. Zatrzymujecie się i analizujecie znalezisko. Czy mogą to być ślady któregoś z zaginionych członków waszej załogi? A może czegoś bardziej... potwornego?",
+        "back_text": "Wybierz zakrytą kartę spotkania znajdującą się pod jedną z lokalizacji. Podejrzyj drugą stronę danej karty <i>(bez rozpatrywania jej tekstu)</i>. Następnie zwróć ją zakrytą pod daną lokalizację."
+    },
+    {
+        "code": "08524",
+        "name": "Chłód nocy",
+        "flavor": "Znajdujące się nisko na niebie słońce słabo rozświetla antarktyczną noc. Szare chmury zasłaniają niebo, grożąc mroźnym sztormem.",
+        "back_name": "Ślady na śniegu",
+        "back_flavor": "Podróżując przez lodowe pustkowia, natykacie się na pozostawione na śniegu ślady, które oddalają się od obozu. Zatrzymujecie się i analizujecie znalezisko. Czy mogą to być ślady któregoś z zaginionych członków waszej załogi? A może czegoś bardziej... potwornego?",
+        "back_text": "Wybierz zakrytą kartę spotkania znajdującą się pod jedną z lokalizacji. Podejrzyj drugą stronę danej karty <i>(bez rozpatrywania jej tekstu)</i>. Następnie zwróć ją zakrytą pod daną lokalizację."
+    },
+    {
+        "code": "08525",
+        "name": "Szaleństwo i śmierć",
+        "flavor": "Burza zbliża się coraz bardziej, sunąc powoli po ciemnym niebie, a wraz z nią powraca ten przeklęty dźwięk. Nawiedza was swoją obecnością, wkradając się do waszych umysłów. Czy to jest przyczyna tego wszystkiego? Tego szaleństwa?",
+        "back_name": "Zmuszeni do odwrotu",
+        "back_flavor": "Kiedy noc dobiega końca, burza rozpętuje się na dobre. Szalejące, lodowate wiatry i gęste opady śniegu sprawiają, że wasze zadanie staje się niemożliwe do wykonania. W takich warunkach nigdy nie odnajdziecie pozostałych członków załogi, a nawet jeśli, to...\nPoczucie winy i rozpacz zaciska wasze gardła. Nie ma mowy, żeby przetrwali tę nawałnicę, na pewno nie bez zapasów i schronienia. To, że musieliście wybrać pomiędzy życiem swoim a ich, stanie się dla was ciężarem, który z pewnością będziecie nosić ze sobą do końca życia. A będziecie mieć szczęście, jeśli potrwa ono dłużej niż parę dni.",
+        "back_text": "Każdy pozostały w grze badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej.\n<b>(→Z1)</b>"
+    },
+    {
+        "code": "08526",
+        "name": "Zagubiona ekspedycja",
+        "text": "[fast] Badacze w twojej lokalizacji wydają, jako grupa, 1 [per_investigator] żetonów wskazówek: dobierz kartę spotkania znajdującą się pod twoją lokalizacją.\n[action] Jeśli jesteś w obozie: <b>Rezygnacja.</b> Postanawiacie poczekać do rana.\n<b>Cel</b> – Znajdźcie możliwie najwięcej zaginionych członków ekspedycji poprzez dodanie ich do puli zwycięstwa, a następnie wróćcie do obozu przed świtem. Jeśli każdy niepokonany badacz zrezygnował, talia postępuje.",
+        "flavor": "Wyruszacie na poszukiwanie zaginionych członków zespołu, mając nadzieję, że znajdziecie ich przed świtem...",
+        "back_name": "Powrót do obozu",
+        "back_flavor": "Gdy noc chyli się ku końcowi, burza zbliża się coraz szybciej. Wkrótce pogoda będzie zbyt niebezpieczna, aby kontynuować poszukiwania. Nawet jeśli ktoś nadal tam jest, ma niewielkie szanse na przeżycie – i wy również, jeśli szybko nie znajdziecie schronienia. Wracacie do waszego obozu z sercami pełnymi poczucia winy i umysłami przyćmionymi tym paskudnym dźwiękiem, który je wypełnia.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08527",
+        "name": "Ślepy zaułek",
+        "text": "Usuń 1 żeton [frost] z worka chaosu.\nDodaj tę kartę fabuły do puli zwycięstwa.",
+        "flavor": "Nie ma tu nic poza lodem i śniegiem – ani śladu zaginionych członków ekspedycji. Sfrustrowani, zawracacie. Nikogo tu nie znajdziecie."
+    },
+    {
+        "code": "08528",
+        "name": "Pęknięcia lodu",
+        "text": "Przeszukaj swoją talię w poszukiwaniu kopii Tekeli-li i umieść ją bez rozpatrywania na spodzie talii Tekeli-li. Potasuj twoją talię.\nDodaj tę kartę fabuły do puli zwycięstwa.",
+        "flavor": "Gdy przemierzacie lodowe pustkowia, coś dudni i kłębi się pod waszymi stopami. Czy to stamtąd pochodzą te stworzenia? Z głębin pod powierzchnią lodu?\nW waszych umysłach pojawia się ponura myśl. Jeśli macie rację, takie istoty mogą mieć na was swój podły wpływ bez względu na to, gdzie staniecie. Być może ma to jednak coś wspólnego z waszymi zaginionymi towarzyszami, choć nie ma tutaj po nich śladu."
+    },
+    {
+        "code": "08529",
+        "name": "Złowieszcze znalezisko",
+        "text": "Przeszukaj 9 wierzchnich kart twojej talii w poszukiwaniu każdej kopii Tekeli-li i umieść każdą ze znalezionych kart bez rozpatrywania na spodzie talii Tekeli-li. Potasuj twoją talię.\nDodaj tę kartę fabuły do puli zwycięstwa.",
+        "flavor": "Natrafiacie na dowody obecności jednego z waszych zagubionych towarzyszy: strzępy ciężkiego futra i gogle, porzucone i na wpół zakopane w śniegu. Dokładna analiza gogli prowadzi do przerażającego odkrycia – pokryte są ciemną, lepką substancją, której pomimo wszelkich starań nie potraficie zidentyfikować."
+    },
+    {
+        "code": "08530",
+        "name": "Znikające ślady",
+        "text": "Usuń 1 żeton [frost] z worka chaosu.\nDodaj tę kartę fabuły do puli zwycięstwa.",
+        "flavor": "Ślady ciągną się jeszcze przez jakiś czas, po czym niespodziewanie znikają pośród śniegów. Nie ma śladów walki ani żadnych innych, które mogłyby wskazywać, dokąd mogli się udać. Czy wiatr mógł zatrzeć trop? A jeśli tak, to dlaczego tak łatwo udało wam się podążać za pozostałymi śladami?\nJednak kiedy odwracacie się, by ponownie przyjrzeć się śladom, które was tu przywiodły, odkrywacie, że one również już zniknęły."
+    },
+    {
+        "code": "08531",
+        "name": "Sekcja odkrywcy",
+        "text": "Przeszukaj swoją talię w poszukiwaniu kopii Tekeli-li i umieść ją bez rozpatrywania na spodzie talii Tekeli-li. Potasuj twoją talię.\nDodaj tę kartę fabuły do puli zwycięstwa.",
+        "flavor": "Ślady prowadzą was do małej jaskini wykutej w lodowcowej ścianie, a wasze żołądki zaciskają się boleśnie, gdy zaglądacie do środka. Na pogniecionej stercie na końcu zagłębienia leży jeden z zaginionych członków waszej grupy, a jego ubranie jest podarte. Czyste, pionowe cięcie rozpłatało jego tors od mostka do brzucha, a wnętrzności zostały starannie usunięte. Staracie się nie zwymiotować. Kto mógł zrobić coś takiego?"
+    },
+    {
+        "code": "08532",
+        "name": "Ukryte zło",
+        "text": "Odrzuć z gry dowolnego wroga z cechą [[Złuda]], który nie posiada cechy [[Elitarny]].\nDodaj tę kartę fabuły do puli zwycięstwa.",
+        "flavor": "Uciekacie przed stworzeniem składającym się z kalejdoskopowego szlamu, ale nagle zamieracie w miejscu, kiedy słyszycie, jak pod waszymi butami pęka lód. W napięciu wstrzymujecie oddech. Kolejny krok może oznaczać waszą zagładę lub ocalenie. Istota za wami coraz bardziej się zbliża, wyciągając w waszą stronę ramiona, które najwyraźniej nie są ani ciałem stałym, ani płynem. Mając dobre przeczucie, postanawiacie zaryzykować i uderzacie w ziemię za wami, jednocześnie odskakując w bok. Tak jak się spodziewaliście, lód jest na tyle cienki, że od razu pęka, a stwór spada przez szczelinę w lodowate głębiny. Wzdychacie z ulgą, szczęśliwi, że nie spotkał was taki sam los."
+    },
+    {
+        "code": "08533",
+        "name": "Zakrwawiony dowód",
+        "text": "Przeszukaj 9 wierzchnich kart twojej talii w poszukiwaniu każdej kopii Tekeli-li i umieść każdą ze znalezionych kart bez rozpatrywania na spodzie talii Tekeli-li. Potasuj twoją talię.\nDodaj tę kartę fabuły do puli zwycięstwa.",
+        "flavor": "Brniecie przez śniegi za śladami stóp, mając nadzieję, że doprowadzą was do jakiegokolwiek znaku waszych zaginionych towarzyszy. Niestety to, co odkrywacie, jest dalekie od tego, na co liczyliście. Tam, gdzie kończą się ślady, znajdujecie szpikulec do lodu pokryty świeżo zamrożoną krwią. Ku waszemu przerażeniu, w pobliżu leży ludzkie oko, barwiąc śnieg na czerwono. Przechodzą was ciarki. Co u licha mogło zmusić kogokolwiek do zrobienia czegoś takiego?"
+    },
+    {
+        "code": "08534",
+        "name": "Obłęd w oczach",
+        "text": "Wybierz dowolnego wroga z cechą [[Opętany]] w grze, który nie posiada cechy [[Elitarny]]. Przejmij kontrolę nad każdym żetonem zagłady znajdującym się na danym wrogu i odwróć go na stronę wskazówki. Odrzuć wybranego wroga.\nDodaj tę kartę fabuły do puli zwycięstwa.",
+        "flavor": "Ku swojej uldze natrafiacie na jednego z zaginionych członków zespołu — ale nie jest on sobą. Jego oczy są szkliste, a spojrzenie oszołomione i zagubione. Z jego twarzy kapie mętna, śliska substancja, skapując na lód poniżej. Kiedy w końcu udaje wam się do niego dotrzeć, ściera z twarzy dziwny, atramentowy miazmat, plamiący policzki na czarno. „Co... co się stało?” – pyta."
+    },
+    {
+        "code": "08535",
+        "name": "Profesor William Dyer",
+        "subname": "Profesor geologii",
+        "text": "[action] Wybierz i odrzuć do 2 kart z twojej ręki: <b>Pertraktacje.</b> Umieść na profesorze Williamie Dyerze tyle samo żetonów zasobów <i>(z puli zasobów)</i>. Jeśli znajduje się na nim 3 [per_investigator] żetonów zasobów, dodaj go do puli zwycięstwa.\n<b>Wymuszony</b> – Jeśli profesor Dyer zostanie pokonany: wykreśl jego imię w Dzienniku kampanii.",
+        "traits": "Humanoid. Opętany. Elitarny."
+    },
+    {
+        "code": "08536",
+        "name": "Danforth",
+        "subname": "Genialny student",
+        "text": "[action]: <b>Pertraktacje.</b> Słuchasz uważnie bełkotu Danfortha. Dobierz do 2 kart z wierzchu talii Tekeli-li. Następnie umieść na Danforcie tyle samo żetonów zasobów <i>(z puli żetonów)</i>. Jeśli znajduje się na nim 3 [per_investigator] żetonów zasobów, dodaj go do puli zwycięstwa.\n<b>Wymuszony</b> – Jeśli Danforth zostanie pokonany: wykreśl jego imię w Dzienniku kampanii.",
+        "traits": "Humanoid. Opętany. Elitarny."
+    },
+    {
+        "code": "08537",
+        "name": "Eliyah Ashevak",
+        "subname": "Opiekun psów",
+        "text": "[action]: <b>Pertraktacje.</b> Wykonaj test [agility] (2), aby przekraść się obok Anyu i porozmawiać z Eliyahem. Za każdy punkt, o który test się powiódł (sukces), umieść na nim 1 żeton zasobu <i>(z puli zasobów)</i>. Jeśli test zakończył się porażką, atakuje cię. Jeśli znajduje się na nim 2 [per_investigator] żetonów zasobów, dodaj go do puli zwycięstwa.\n<b>Wymuszony</b> – Jeśli Eliyah Ashevak zostanie pokonany: wykreśl jego imię w Dzienniku kampanii.",
+        "traits": "Humanoid. Opętany. Elitarny."
+    },
+    {
+        "code": "08538",
+        "name": "Dr Mala Sinha",
+        "subname": "Odważna lekarka",
+        "text": "[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] (2), aby spróbować uspokoić dr Sinhę. Za każdy punkt, o który test się powiódł (sukces), umieść na niej 1 żeton zasobu <i>(z puli zasobów)</i>. Jeśli test zakończył się porażką, atakuje cię. Jeśli znajduje się na niej 2 [per_investigator] żetonów zasobów, dodaj ją do puli zwycięstwa.\n<b>Wymuszony</b> – Jeśli dr Mala Sinha zostanie pokonana: wykreśl jej imię w Dzienniku kampanii.",
+        "traits": "Humanoid. Opętany. Elitarny."
+    },
+    {
+        "code": "08539",
+        "name": "Avery Claypool",
+        "subname": "Przewodnik po Antarktydzie",
+        "text": "[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] lub [intellect] (5), aby przerwać paplaninę Claypoola. Jeśli test zakończy się sukcesem, umieść na nim 1 żeton zasobu <i>(z puli żetonów)</i>. Jeśli test zakończył się porażką, atakuje cię. Następnie, jeśli znajduje się na nim 1 [per_investigator] żetonów zasobów, dodaj go do puli zwycięstwa.\n<b>Wymuszony</b> – Jeśli Avery Claypool zostanie pokonany: wykreśl jego imię w Dzienniku kampanii.",
+        "traits": "Humanoid. Opętany. Elitarny."
+    },
+    {
+        "code": "08540",
+        "name": "James „Cookie” Fredericks",
+        "subname": "Wątpliwy wybór",
+        "text": "Mściwy.\n[action]: <b>Pertraktacje.</b> Wykonaj test [combat] (2), aby siłą odebrać Cookiemu broń. Za każdy punkt, o który test się powiódł (sukces), umieść na nim 1 żeton zasobu <i>(z puli zasobów)</i>. Jeśli test zakończył się porażką, atakuje cię. Jeśli znajduje się na nim 2 [per_investigator] żetonów zasobów, dodaj go do puli zwycięstwa.\n<b>Wymuszony</b> – Jeśli James „Cookie” Fredericks zostanie pokonany: wykreśl jego imię w Dzienniku kampanii.",
+        "traits": "Humanoid. Opętany. Elitarny."
+    },
+    {
+        "code": "08541",
+        "name": "Dr Amy Kensler",
+        "subname": "Profesor biologii",
+        "text": "[action]: <b>Pertraktacje.</b> Wykonaj test [intellect] (2), aby przekonać dr Kensler do opowiedzenia, co widziała. Za każdy punkt, o który test się powiódł (sukces), umieść na niej 1 żeton zasobu <i>(z puli zasobów)</i>. Jeśli test zakończył się porażką, atakuje cię. Jeśli znajduje się na niej 2 [per_investigator] żetonów zasobów, dodaj ją do puli zwycięstwa.\n<b>Wymuszony</b> – Jeśli dr Amy Kensler zostanie pokonana: wykreśl jej imię w Dzienniku kampanii.",
+        "traits": "Humanoid. Opętany. Elitarny."
+    },
+    {
+        "code": "08542",
+        "name": "Roald Ellsworth",
+        "subname": "Nieustraszony odkrywca",
+        "text": "[action]: <b>Pertraktacje.</b> Wykonaj test [combat] lub [agility] (5), aby zmusić Ellswortha do puszczenia dziwnego kamienia, który nerwowo ściska w dłoni. Jeśli test zakończy się sukcesem, umieść na nim 1 żeton zasobu <i>(z puli żetonów)</i>. Jeśli test zakończył się porażką, atakuje cię. Następnie, jeśli znajduje się na nim 1 [per_investigator] żetonów zasobów, dodaj go do puli zwycięstwa.\n<b>Wymuszony</b> – Jeśli Roald Ellsworth zostanie pokonany: wykreśl jego imię w Dzienniku kampanii.",
+        "traits": "Humanoid. Opętany. Elitarny."
+    },
+    {
+        "code": "08543",
+        "name": "Takada Hiroko",
+        "subname": "Mechanik lotniczy",
+        "text": "[action] Wydaj do 3 żetonów zasobów: <b>Pertraktacje.</b> Umieść każdy z danych żetonów zasobów na Takadzie Hiroko. Jeśli znajduje się na niej 5 [per_investigator] żetonów zasobów, dodaj ją do puli zwycięstwa.\n<b>Wymuszony</b> – Jeśli Takada Hiroko zostanie pokonana: wykreśl jej imię w Dzienniku kampanii.",
+        "traits": "Humanoid. Opętany. Elitarny."
+    },
+    {
+        "code": "08544",
+        "name": "Manifestacja zła",
+        "text": "<b>Wymuszony</b> – Kiedy ta tajemnica miałaby postąpić, jeśli pod dowolnym Sączącym się koszmarem znajduje się przynajmniej 1 zakryta karta: zamiast powodować postęp tej tajemnicy, usuń 2 żetony zagłady z gry i znajdź Sączący się koszmar, pod którym znajduje się największa liczba zakrytych kart. Wybierz losowo jedną z danych zakrytych kart i rozstaw ją w jego lokalizacji.",
+        "flavor": "Coś porusza się pod powierzchnią lodu. Przez szczeliny bulgocze paskudna posoka o ostrym, zjełczałym zapachu.",
+        "back_name": "Wstrętne powietrze",
+        "back_flavor": "To miejsce nie jest tym, czym się wydaje. Czujecie się tak, jakbyście wkroczyli w jakieś starożytne i straszne miejsce, którego gniew teraz wybucha wokół was.",
+        "back_text": "Główny badacz musi zdecydować (wybiera jedno):\n- Dodaj 1 żeton [frost] do worka chaosu.\n- W kolejności graczy każdy badacz wtasowuje 2 wierzchnie karty z talii Tekeli-li do swojej talii (każdy badacz, który nie może tego zrobić, zamiast tego otrzymuje 1 obrażenie i 1 punkt przerażenia)."
+    },
+    {
+        "code": "08545",
+        "name": "Lodowe głębiny",
+        "flavor": "Gwałtowne wstrząsy osiągnęły swoje apogeum. Masz wrażenie, że w każdej chwili cały lodowiec może się zawalić, wyrzucając was w odmęty lodowatego oceanu – lub jeszcze gorzej, jeśli wasza teoria o podziemnym źródle tych stworzeń jest prawdziwa.",
+        "back_name": "Walący się lodowiec",
+        "back_flavor": "Jedynym ostrzeżeniem dla was jest pajęczyna cienkich pęknięć, która rozchodzi się po lodzie pod waszymi stopami. Nagle wybucha wokół was niespodziewana eksplozja miazmatów przypominających atrament. Siła uderzenia powala was na ziemię. Czołgacie się rozpaczliwie po lodowatej powierzchni, gdy miazmaty coraz bardziej się do was zbliżają. Niezrozumiały dźwięk, niczym szum wściekłego wichru, wypełnia wasze uszy. Potem słyszycie jeszcze grzmiący trzask i spadacie – nie, ześlizgujecie się – po lodzie, w kierunku lodowatych wód.\nTo cud, że jeszcze nie straciliście przytomności. Resztkami sił trzymacie się lodowej półki, aby uchronić się przed upadkiem w dół. W końcu podciągacie się z powrotem na krawędź, w panice kierując wzrok na horyzont, ale nie ma już śladu po miazmatach ani mgle. Szczelina w lodowcu rozciąga się na wiele metrów przed wami, oddzielając was od waszych prześladowców. Jakimś cudem udało wam się uciec... chociaż nieprędko zapomnicie, że otarliście się o śmierć.",
+        "back_text": "Każdy pozostały w grze badacz zostaje pokonany i otrzymuje 1 punkt traumy fizycznej."
+    },
+    {
+        "code": "08546",
+        "name": "Atakują nas!",
+        "text": "Każdy wróg z cechą [[Złuda]] zyskuje wartość <b>Zwycięstwo 0</b>.\nObóz zyskuje: „[action] Badacze w twojej lokalizacji mogą wydać, jako grupa, 4 żetony wskazówek: <b>Rezygnacja</b>”.\n<b>Cel</b> – Jeśli w grze nie ma żadnych wrogów z cechą [[Złuda]], talia postępuje.\n<b>Cel</b> – Jeśli każdy niepokonany badacz zrezygnował, talia postępuje.",
+        "flavor": "Wasz obóz został odkryty i teraz potwory grasujące po lodzie i śniegu zbliżają się do waszego schronienia. Macie tylko dwa wyjścia z tego koszmaru: musicie walczyć lub uciekać.",
+        "back_name": "Ostatni oddech",
+        "back_text": "<b>Jeśli w grze nie ma żadnych wrogów z cechą [[Złuda]]:</b>\n<blockquote><i>Ostatnie z koszmarnych stworzeń pada, a jego miazmatyczne ciało natychmiast rozpływa się w atramentową, pryzmatyczną ciecz i smugi szarej mgły wypełnionej krzyczącymi kształtami. Potem nastaje cisza.</i></blockquote>\n<b>(→Z1)</b>\n<b><hr>Jeśli badacze spowodowali postęp talii poprzez rezygnację:</b>\n<blockquote><i>Podążając prowizoryczną ścieżką przez poszarpaną szczelinę w lodowcu, kierujecie się w głąb lądu, w kierunku gór. Nie wiecie, czy te stworzenia mogą podążać za ludzkimi śladami – a nawet czy w ogóle potrzebują śladów, aby was ścigać – ale niezależnie od tego poświęcacie czas, aby je zatrzeć. Macie nadzieję, że dzięki skrótowi, który udało wam się znaleźć, będziecie bezpieczni...</i></blockquote>\n<b>(→Z2)</b>"
+    },
+    {
+        "code": "08547",
+        "name": "Sączący się koszmar",
+        "text": "Dopóki znajdujący się w lokalizacji Sączącego się koszmaru wróg z cechą [[Złuda]] porusza się, jego lokalizacja jest uważana za połączoną z obozem.\nDopóki pod Sączącym się koszmarem nie ma żadnych zakrytych kart, zyskuje on słowo kluczowe Łowca.\n<b>Wymuszony</b> – Kiedy Sączący się koszmar zostanie pokonany: usuń każdą znajdującą się pod nim zakrytą kartę z gry.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08548",
+        "name": "Fantasmagoria",
+        "text": "<b>Odkrycie</b> – Jeśli w grze nie ma żadnego Sączącego się koszmaru, Fantasmagoria zyskuje słowo kluczowe Mroczna fala. W przeciwnym razie znajdź Sączący się koszmar znajdujący się najbliżej dowolnego badacza. Jeśli znajduje się pod nim 1 lub więcej kart, wybierz losowo jedną z nich i rozstaw ją w jego lokalizacji. Jeśli nie ma pod nim żadnych kart, porusza się i atakuje tak, jakby trwała faza wrogów (bez wyczerpywania go).",
+        "traits": "Klątwa."
+    },
+    {
+        "code": "08549",
+        "name": "Zdradzieckie miraże",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to liczba kart fabuły w puli zwycięstwa.\n[cultist]: –2. Jeśli test zakończy się porażką, umieść na twojej lokalizacji 1 z twoich żetonów wskazówek.\n[tablet]: –3. Jeśli test zakończy się porażką, musisz poruszyć się do Więzienia wspomnień albo wtasować wierzchnią kartę z talii Tekeli-li do twojej talii bez podglądania jej.\n[elder_thing]: –4. Jeśli test zakończy się porażką, umieść 1 żeton zagłady na dowolnym wrogu z cechą [[Złuda]] w grze.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to numer obecnej tajemnicy plus liczba kart fabuły w puli zwycięstwa.\n[cultist]: –2. Jeśli test nie zakończy się sukcesem o co najmniej 2, umieść 1 z twoich żetonów wskazówek na twojej lokalizacji.\n[tablet]: –4. Jeśli test zakończy się porażką, musisz poruszyć się do Więzienia wspomnień albo wtasować wierzchnią kartę z talii Tekeli-li do twojej talii bez podglądania jej. (Jeśli test zakończy się porażką o 2 lub więcej, zamiast tego zrób obie te rzeczy).\n[elder_thing]: –5. Jeśli test zakończy się porażką, umieść 1 żeton zagłady na dowolnym wrogu z cechą [[Złuda]] w grze."
+    },
+    {
+        "code": "08550",
+        "name": "Eteryczna gmatwanina (w. I)",
+        "text": "[fast] Otrzymujesz 1 punkt przerażenia: porusz się do Więzienia wspomnień.",
+        "flavor": "Jesteście uwięzieni w niekończącym się więzieniu zniekształconych myśli. Każde drzwi to inny świat do odkrycia, kolejne wspomnienie do poznania...",
+        "back_name": "Zanikanie",
+        "back_flavor": "Stopniowo wasza świadomość zanika. Zatracacie się w nieustannie poszerzającej się gmatwaninie wspomnień, a wasze zmysły toną w powodzi myśli i emocji. To więzienie strachu, wątpliwości i przerażenia.\nKiedy w końcu się budzicie, okazuje się, że minęło tylko kilka sekund.",
+        "back_text": "Każdy pozostały badacz zostaje pokonany i musi wtasować do swojej talii wierzchnią kartę z talii Tekeli-li."
+    },
+    {
+        "code": "08551",
+        "name": "Eteryczna gmatwanina (w. II)",
+        "text": "[fast] Otrzymujesz 1 punkt przerażenia: porusz się do Więzienia wspomnień.",
+        "flavor": "Ponownie zostajecie uwięzieni w niekończącym się więzieniu zniekształconych myśli...",
+        "back_name": "Emocjonalne przyciąganie",
+        "back_flavor": "Wasza świadomość ponownie zanika. Dookoła przepływają niekończące się chwile, co wywołuje u was nagły natłok wszelkich możliwych emocji. To bezdenny ocean myśli – głęboki, ciemny i niepokojący.\nKiedy w końcu się budzicie, okazuje się, że minęło tylko kilka sekund.",
+        "back_text": "Każdy pozostały badacz zostaje pokonany i musi otrzymać 1 traumę psychiczną albo wtasować do swojej talii 2 wierzchnie karty z talii Tekeli-li."
+    },
+    {
+        "code": "08552",
+        "name": "Eteryczna gmatwanina (w. III)",
+        "text": "[fast] Otrzymujesz 1 punkt przerażenia: porusz się do Więzienia wspomnień.",
+        "flavor": "Ponownie zostajecie uwięzieni w niekończącym się więzieniu zniekształconych myśli...",
+        "back_name": "Dekonstrukcja",
+        "back_flavor": "Wasza świadomość zostaje zdekonstruowana – tym razem znacznie gwałtowniej. Zupełnie jakby wasza zdolność odczuwania i myślenia została rozdarta na strzępy przez niezrozumiałą głębię tego potwornego więzienia. W tym nieskończenie oddalonym miejscu każda wasza cząsteczka stara się pozostać na miejscu, gdy wasze umysły zostają zawłaszczone.\nKiedy w końcu się budzicie, okazuje się, że minął cały dzień.",
+        "back_text": "Każdy pozostały w grze badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej."
+    },
+    {
+        "code": "08553",
+        "name": "Cienie przeszłości (w. I)",
+        "text": "<b>Cel</b> – Zmierzcie się z waszymi demonami, aby wzmocnić swoją determinację. <i>(Wskazówka: Możecie mieć więcej niż jedną okazję, aby spowodować postęp tego aktu. Do tego momentu jesteście uwięzieni. Jeśli będzie kończył wam się czas, a otrzymacie szansę na postęp talii, poważnie zastanówcie się nad skorzystaniem z niej...)</i>",
+        "flavor": "W tej dziwnej, alternatywnej rzeczywistości ożywają wspomnienia i koszmary z przeszłości. Czy to miejsce jest prawdziwe czy to jedynie wytwór waszej wyobraźni? A może jedno i drugie?",
+        "back_name": "Głębsze tajemnice",
+        "back_flavor": "Zaczynacie rozumieć. Choć może to być sen, to miejsce jest raczej jak sieć splecionych umysłów – miejsce pośród miazmatów, gdzie myśli stają się materialne. Gdzie szaleństwo jest fizycznym bytem.\nGdy zastanawiacie się nad głębią prawd, które mogły ucieleśnić się w tym labiryncie okropności, na granicy waszego wzroku pojawiają się drzwi: te same, które wcześniej uwięziły was w tym piekielnym miejscu.\nByć może jest tu do odkrycia więcej tajemnic, ale póki co zobaczyliście wystarczająco. Otwieracie drzwi...",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08554",
+        "name": "Cienie przeszłości (w. II)",
+        "text": "<b>Cel</b> – Zmierzcie się z waszymi demonami, aby wzmocnić swoją determinację. <i>(Wskazówka: Możecie mieć więcej niż jedną okazję, aby spowodować postęp tego aktu. Do tego momentu jesteście uwięzieni. Jeśli będzie kończył wam się czas, a otrzymacie szansę na postęp talii, poważnie zastanówcie się nad skorzystaniem z niej...)</i>",
+        "flavor": "W tej dziwnej, alternatywnej rzeczywistości ożywają wspomnienia i koszmary z przeszłości. Czy to miejsce jest prawdziwe czy to jedynie wytwór waszej wyobraźni? A może jedno i drugie?",
+        "back_name": "Dobrowolna ofiara",
+        "back_flavor": "Gdy zastanawiacie się po raz kolejny nad głębszym znaczeniem tego miejsca, pojawiają się przed wami drzwi z litego dębu, które wyróżniają się na tle mirażu. Halucynacje czy nie – to jedyne wyjście z tego dziwnego miejsca. Może gdzieś tam kryje się prawda, ale na razie bezpieczniej jest odejść i wrócić do rzeczywistości. Otwieracie drzwi...",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08555",
+        "name": "Cienie przeszłości (w. III)",
+        "text": "<b>Cel</b> – Zmierzcie się z waszymi demonami, aby wzmocnić swoją determinację. <i>(Wskazówka: Możecie mieć więcej niż jedną okazję, aby spowodować postęp tego aktu. Do tego momentu jesteście uwięzieni. Jeśli będzie kończył wam się czas, a otrzymacie szansę na postęp talii, poważnie zastanówcie się nad skorzystaniem z niej...)</i>",
+        "flavor": "W tej dziwnej, alternatywnej rzeczywistości ożywają wspomnienia i koszmary z przeszłości. Czy to miejsce jest prawdziwe czy to jedynie wytwór waszej wyobraźni? A może jedno i drugie?",
+        "back_name": "Powrót do rzeczywistości",
+        "back_flavor": "Kiedy mierzycie się z kolejnym wspomnieniem wewnątrz tej dziwnej halucynacji, dostrzegacie następne drzwi, tym razem nie drewniane ani nawet wykonane ludzką ręką – to raczej potężna, okrągła kamienna brama, którą blokuje misternie rzeźbiona płyta z szaro niebieskiego kamienia. Wzdłuż jej krawędzi wiją się tajemnicze glify o niezrozumiałym znaczeniu. Robicie krok do przodu, kładziecie dłonie na kamieniu i ku waszemu zdziwieniu brama otwiera się z potężnym hukiem.\nGdy zaglądacie do środka, z bramy skapuje gęsty, pryzmatyczny miazmat. <i>Bum-bum. Bum-bum. Bum-bum.</i> Rozlegający się łomot wzbudza w was przerażenie. Po drugiej stronie coś ohydnego i ogromnego drży i pulsuje niczym bijące serce. <i>Bum-bum. Bum-bum. Bum-bum.</i> Serce góry. Serce mirażu. Wtedy drzwi otwierają się z trzaskiem, macki posoki owijają się wokół waszych nadgarstków i krzyczycie, gdy zostajecie wciągnięci przez drzwi—",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08556",
+        "name": "Więzienie wspomnień",
+        "text": "Miraż 1 [per_investigator] (Główny obóz, Pokład Teodozji, Sale uniwersytetu).\nX to numer aktualnej tajemnicy.",
+        "traits": "Inne światy. Miraż."
+    },
+    {
+        "code": "08556b",
+        "name": "Więzienie wspomnień",
+        "text": "Wybierz jedno:\n- Umieść w grze odłożoną na bok lokalizację Główny obóz.\n- Umieść w grze odłożoną na bok lokalizację Pokład Teodozji.\n- Umieść w grze odłożoną na bok lokalizację Sale uniwersytetu.\nOdwróć tę kartę z powrotem.",
+        "flavor": "Godzinami wędrujecie przez niezliczone odzwierciedlenia waszych wspomnień. Im dalej się zapuszczacie, tym bardziej odległa staje się rzeczywistość. Istnieje wiele ścieżek, którymi możecie przejść przez halucynacje. Miejsca znane wam ze wspomnień oraz inne, których nie rozpoznajecie, zaczerpnięte ze wspomnień waszych towarzyszy.\nGdy kształt otaczającego was mirażu zmienia się, zastanawiacie się, które więzienie jest gorsze — to, które ujawnia swoją prawdziwą, śmiercionośną naturę czy to, które ją ukrywa?"
+    },
+    {
+        "code": "08557",
+        "name": "Główny obóz",
+        "text": "Miraż 1 [per_investigator] (Wody przybrzeżne, Opuszczona stacja, Kinoteatr Riverview).\n[reaction] Kiedy podczas badania Głównego obozu twój test miałby zakończyć się porażką o dokładnie 1, otrzymujesz 1 punkt przerażenia: do tego testu dostajesz +1 do wartości umiejętności.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08557b",
+        "name": "Główny obóz",
+        "text": "Wybierz jedno:\n- <i>Śledźcie wspomnienia Takady.</i> Umieść w grze odłożoną na bok lokalizację Wody przybrzeżne.\n- <i>Śledźcie wspomnienia Eliyaha.</i> Umieść w grze odłożoną na bok lokalizację Opuszczona stacja.\n- <i>Śledźcie wspomnienia dr Sinhy.</i> Umieść w grze odłożoną na bok lokalizację Kinoteatr Riverview.\nOdwróć tę kartę z powrotem.",
+        "flavor": "Eliyah i jego towarzyszka Anyu wyłaniają się razem z otaczającymi ich obrzeżami obozu. „Gdzieś ty był?” – pyta Takada, również pojawiając się nagle przed wami.\n„Samotne wędrówki są zbyt dużym ryzykiem” – strofuje go również dr Sinha.\n„Spokojnie. Nie byłem sam” – odpowiada Eliyah, głaszcząc delikatnie Anyu po szyi.\nLekarka przewraca oczami i odchodzi, ale Takada pozostaje, krzyżując ręce na piersi. „Wiesz, że nim wyruszymy, jest jeszcze wiele do zrobienia” – stwierdza.\nEliyah wzdycha i kiwa głową. „Wiem. Po prostu... ten niepokój. Coś w tym miejscu...” – urywa.\nTakada kiwa głową. „Tak. Ja też to czuję”."
+    },
+    {
+        "code": "08558",
+        "name": "Pokład Teodozji",
+        "text": "Miraż 1 [per_investigator] (Wody przybrzeżne, Labirynt ogrodowy, Stojące kamienie).\n<b>Wymuszony</b> – Kiedy badasz Pokład Teodozji: musisz dać mu +2 do wartości zasłony do tego badania albo wydać 1 dodatkową akcję, aby go zbadać.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08558b",
+        "name": "Pokład Teodozji",
+        "text": "Wybierz jedno:\n- <i>Śledźcie wspomnienia Cookiego.</i> Umieść w grze odłożoną na bok lokalizację Wody przybrzeżne.\n- <i>Śledźcie wspomnienia Ellswortha.</i> Umieść w grze odłożoną na bok lokalizację Labirynt ogrodowy.\n- <i>Śledźcie wspomnienia Claypoola.</i> Umieść w grze odłożoną na bok lokalizację Stojące kamienie.\nOdwróć tę kartę z powrotem.",
+        "flavor": "Ellsworth pojawia się w migotliwym świetle mirażu i oparty o reling, wpatruje się w zimny, błękitny ocean. „Jest piękny, prawda?” – mówi.\nW pobliżu pojawiają się Cookie i Claypool, niosąc ze sobą kilka skrzyń z zapasami. „Wiesz, co byłoby piękne?” – wrzeszczy Cookie. – „Jakbyś nam choć trochę pomógł. Może byś się tu zwlókł na chwilę, co, Ellsworth?”\nOdkrywca kiwa głową z cichym westchnieniem i zdejmuje ciężar z rąk Claypoola, dając mu głową znak, żeby zrobił sobie przerwę. Claypool posyła mu łagodny, porozumiewawczy uśmiech."
+    },
+    {
+        "code": "08559",
+        "name": "Sale uniwersytetu",
+        "text": "Miraż 1 [per_investigator] (Komnata Starszych Bogów, Kinoteatr Riverview, Stojące kamienie).\n<b>Wymuszony</b> – Kiedy Sale uniwersytetu zostaną odwrócone: każdy badacz odrzuca 3 wierzchnie karty ze swojej talii za każdy żeton wskazówki, który wydał. Każdy badacz dobiera każde osłabienie Tekeli-li, które odrzucił w ten sposób. Wtasuj każde inne osłabienie odrzucone w ten sposób do talii jego właściciela.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08559b",
+        "name": "Sale uniwersytetu",
+        "text": "Wybierz jedno:\n- <i>Śledźcie wspomnienia Danfortha.</i> Umieść w grze odłożoną na bok lokalizację Komnata Starszych Bogów.\n- <i>Śledźcie wspomnienia dr Kensler.</i> Umieść w grze odłożoną na bok lokalizację Kinoteatr Riverview.\n- <i>Śledźcie wspomnienia Dyera.</i> Umieść w grze odłożoną na bok lokalizację Stojące kamienie.\nOdwróć tę kartę z powrotem.",
+        "flavor": "Pojawiają się trzy postacie, które natykają się na siebie w ciemnej sali. „Profesorze” – słyszycie głos dr Kensler i rozpoznajecie zarys jej sylwetki. Następnie pojawia się profesor Dyer i jego uczeń. „Mam nadzieję, że przemyśli Pan moją propozycję” – kontynuuje. Jeśli naprawdę jej na tym choć trochę zależy, jej ton głosu z pewnością tego nie zdradza.\nW odpowiedzi Dyer po prostu spogląda na Danfortha, którego spojrzenie utkwione jest daleko za plecami Kensler. „Dobrze. W każdym razie...” – poprawia okulary i wchodzi przez drzwi oznaczone jej nazwiskiem.\nDyer kręci głową z westchnieniem, ale to Danforth przerywa ciszę. „Myślę... Myślę, że powinniśmy już iść”."
+    },
+    {
+        "code": "08560",
+        "name": "Labirynt ogrodowy",
+        "text": "Miraż 2 [per_investigator] (Posągi moai).\n<b>Wymuszony</b> – Po tym, jak podczas twojej tury zbadasz Labirynt ogrodowy: do końca twojej tury podnieś o 1 wartość zasłony danej lokalizacji. Nie możesz w tej turze opuścić Labiryntu ogrodowego.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08560b",
+        "name": "Labirynt ogrodowy",
+        "text": "Umieść w grze odłożoną na bok lokalizację Posągi moai.\nOdwróć tę kartę z powrotem.",
+        "flavor": "„Naprawdę myślisz, że nie umiem poruszać się po prostym labiryncie?” – chichocze Ellsworth. Wygląda o kilka lat młodziej i zamiast wygodnej marynarki i spodni nosi elegancki smoking. Postać, do której mówi – ciemna sylwetka z przytłumionym, niewyraźnym głosem – stoi tuż poza zasięgiem wzroku. „W porządku” – mówi Ellsworth, wywracając oczami. Wręcza postaci kieliszek szampana i rozluźnia krawat. „Ale kiedy wrócę, powiesz mi, o co w tym wszystkim chodzi”."
+    },
+    {
+        "code": "08561",
+        "name": "Opuszczona stacja",
+        "text": "Miraż 2 [per_investigator] (Dzikie tereny Alaski).\nOpuszczona stacja dostaje +3 do wartości zasłony, dopóki jest do niej dołączona przynajmniej 1 karta podstępu.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08561b",
+        "name": "Opuszczona stacja",
+        "text": "Umieść w grze odłożoną na bok lokalizację Dzikie tereny Alaski.\nOdwróć tę kartę z powrotem.",
+        "flavor": "Kiedy Eliyah materializuje się w polu widzenia, jesteście zaskoczeni, widząc go bez jego niezłomnej towarzyszki, Anyu. Trzyma dłonie nieznanej kobiety, której pofalowane włosy lśnią niczym rubin. Dwoje młodych kochanków patrzy sobie w oczy, gdy zbliża się stary pociąg. „Jak myślisz, jak długo cię nie będzie?”\n„Ja... nie jestem pewien” – przyznaje Eliyah. – „To długa podróż. Alaska jest cholernie duża”.\n„Czyli pora się pożegnać” – mówi kobieta, ocierając z twarzy łzy złości. – „Będziesz pisał?”\n„Postaram się, ale...” – odwraca wzrok.\n„Tak, tak” – odpowiada ze zrozumieniem. Pociąg wjeżdża na stację, a przeszywający pisk tłumi słowa kochanków. „Ty... głupcze” – nachyla się i całuje go w policzek. „Jesteś głupcem, Eliyah”.\n„Tak, wiem” – odpowiada. – „Wiem”."
+    },
+    {
+        "code": "08562",
+        "name": "Wody przybrzeżne",
+        "text": "Miraż 2 [per_investigator] (Lotnisko, Front osmański).\n<b>Wymuszony</b> – Po tym, jak podczas badania Wód przybrzeżnych odkryjesz żeton [frost]: otrzymujesz 1 punkt przerażenia. Jeśli ten test umiejętności zakończy się sukcesem, odkryj 1 dodatkowy żeton wskazówki na Wodach przybrzeżnych. (Limit raz na test).",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08562b",
+        "name": "Wody przybrzeżne",
+        "text": "Wybierz jedno:\n- <i>Śledźcie wspomnienia Takady.</i> Umieść w grze odłożoną na bok lokalizację Lotnisko.\n- <i>Śledźcie wspomnienia Cookiego.</i> Umieść w grze odłożoną na bok lokalizację Front osmański.\nOdwróć tę kartę z powrotem.",
+        "flavor": "„To się nazywa lot próbny!” – wrzeszczy Cookie, przekrzykując wycie szalejącego wiatru. Oboje znajdują się w jednym z samolotów Takady — musiało się to wydarzyć tuż po tym, jak zakończyła pracę nad pierwszym samolotem, jeszcze zanim cała wasza grupa wyruszyła w stronę szczytów.\n„Przyzwyczajaj się!” – Takada krzyczy z fotela pilota. – „Kiedy będziemy w powietrzu, pogoda może pogorszyć się w każdej chwili. Ale nie martw się, to maleństwo sobie poradzi”. Widzicie, jak ponury drugi pilot powstrzymuje się od śmiechu. „Nieźle się bawisz, co?” – śmieje się Takada.\n„E tam” – kłamie Cookie. – „Po prostu dawno tego nie robiłem”."
+    },
+    {
+        "code": "08563",
+        "name": "Komnata Starszych Bogów",
+        "text": "Miraż 2 [per_investigator] (Zagracony pokój w akademiku).\n<b>Wymuszony</b> – Po tym, jak odkryjesz 2 lub więcej żetonów wskazówek na Komnacie Starszych Bogów podczas jednego badania lub efektu karty: wtasuj wierzchnią kartę z talii Tekeli-li do twojej talii.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08563b",
+        "name": "Komnata Starszych Bogów",
+        "text": "Umieść w grze odłożoną na bok lokalizację Zagracony pokój w akademiku.\nOdwróć tę kartę z powrotem.",
+        "flavor": "„To sanie, które zniknęły z obozu Lake’a” – zauważa profesor Dyer, pojawiając się w polu widzenia. Nie brzmi na szczególnie zdziwionego – wygląda na to, że musieli to podejrzewać.\nDanforth jest już przy pierwszych saniach i sprawdza załadowane na nie rzeczy. „Kuchenka turystyczna, paliwo, wszystkie ich przyrządy badawcze...” – nagle urywa. – „Boże, co to za potworny smród?” Wskazuje na najdalsze sanie, na których leży owinięty brezentem podejrzanie wypukły ładunek.\n„Danforth, nie...” – woła Dyer, ale jest już za późno. W chwili, gdy Danforth zdejmuje plandekę, zatacza się do tyłu, zakrywając usta i nos. Pod spodem leżą zamrożone, dobrze zachowane zwłoki młodego odkrywcy i jednego z jego psów zaprzęgowych.\n„Gedney” – szepcze Dyer."
+    },
+    {
+        "code": "08564",
+        "name": "Kinoteatr Riverview",
+        "text": "Miraż 2 [per_investigator] (Gabinet dr Kensler, Izba chorych).\n<b>Wymuszony</b> – Kiedy dobierzesz kartę Tekeli-li, znajdując się w Kinoteatrze Riverview: rozpatrz jej efekty dodatkowy raz. Następnie odkryj 1 żeton wskazówki w Kinoteatrze Riverview.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08564b",
+        "name": "Kinoteatr Riverview",
+        "text": "Wybierz jedno:\n- <i>Śledźcie wspomnienia dr Kensler.</i> Umieść w grze odłożoną na bok lokalizację Gabinet dr Kensler.\n- <i>Śledźcie wspomnienia dr Sinhy.</i> Umieść w grze odłożoną na bok lokalizację Izba chorych.\nOdwróć tę kartę z powrotem.",
+        "flavor": "„Dziękuję za... za zaproszenie mnie tutaj, dr Sinha” – mówi cicho dr Kensler, a zarys jej sylwetki migocze. Dwie kobiety siedzą obok siebie w prawie pustym kinoteatrze. Światła są przyćmione, a kurtyna zaciągnięta, ale przedstawienie jeszcze się nie rozpoczęło.\n„Oczywiście. I proszę, mów mi Mala”.\nKensler wzdryga się i odchrząkuje. „W takim razie ty mów mi Amy”.\n„Właściwie już tak mówię” – odpowiada lekarka w chwili, gdy ekran przed nimi ożywa."
+    },
+    {
+        "code": "08565",
+        "name": "Stojące kamienie",
+        "text": "Miraż 2 [per_investigator] (Czarny obelisk, Aula Dyera).\n<b>Wymuszony</b> – Po tym, jak podczas badania Stojących kamieni odkryjesz żeton [frost]: otrzymujesz 1 obrażenie. Jeśli ten test umiejętności zakończy się sukcesem, odkryj 1 dodatkowy żeton wskazówki na Stojących kamieniach. (Limit raz na test).",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08565b",
+        "name": "Stojące kamienie",
+        "text": "Wybierz jedno:\n- <i>Śledźcie wspomnienia Claypoola.</i> Umieść w grze odłożoną na bok lokalizację Czarny obelisk.\n- <i>Śledźcie wspomnienia Dyera.</i> Umieść w grze odłożoną na bok lokalizację Aula Dyera.\nOdwróć tę kartę z powrotem.",
+        "flavor": "Claypool wpatruje się w ruiny z błyskiem podziwu w oczach. „Niesamowite, prawda, Williamie?”. Tuż za nim pośród mirażu materializuje się profesor Dyer. Obaj są o co najmniej dziesięć lat młodsi, a może i więcej. Zauważacie, że Claypool nie zwraca się do profesora po jego tytule.\n„Niesamowite i tajemnicze” – odpowiada Dyer. – „Nikt nie zna prawdziwego przeznaczenia tego miejsca. Być może nikt nigdy nie pozna”.\n„Ale właśnie dlatego to robimy, prawda?” – mówi Claypool z uśmiechem. – „Aby dowiedzieć się prawdy”.\nDyer spogląda na młodzieńca, a wokół jego oczu rysują się zmarszczki zmartwienia. „Tak” – szepcze – „prawdy”."
+    },
+    {
+        "code": "08566",
+        "name": "Lotnisko",
+        "text": "Miraż 2 [per_investigator] (Wspomnienie utraconego ojca).\nDopóki Takada Hiroko znajduje się w tej lokalizacji, dostaje ona –2 do wartości zasłony.\nJako dodatkowy koszt twojego badania Lotniska, musisz wydać 1 żeton zasobu.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08566b",
+        "name": "Lotnisko",
+        "text": "<b>Jeśli Takada Hiroko żyje:</b>\nRozstaw w tej lokalizacji odłożonego na bok wroga Wspomnienie utraconego ojca.\nOdwróć tę kartę z powrotem.\n<b>Jeśli Takada Hiroko jest wykreślona:</b>\nPorusz każdego badacza i wroga znajdujących się w tej lokalizacji do Więzienia wspomnień. Odrzuć każdą kartę dołączoną do tej lokalizacji. Dodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Przed wami pojawia się nastolatka. Rozpoznajecie piwne oczy Takady i jej rzadkie, proste włosy. Po jej policzkach spływają łzy i krople deszczu. Macha do startującego starego, rozklekotanego samolotu. Nie rozpoznajesz modelu – musiało się to wydarzyć ponad dekadę temu. „Nie martw się, mała”. Mężczyzna obok niej chwyta ją za ramię w geście pocieszenia. „Niedługo wróci” – zapewnia ją delikatnym, współczującym głosem. – „Zobaczysz”."
+    },
+    {
+        "code": "08567",
+        "name": "Dzikie tereny Alaski",
+        "text": "Miraż 2 [per_investigator] (Wspomnienie tragicznego polowania).\nDopóki Eliyah Ashevak znajduje się w tej lokalizacji, dostaje ona –2 do wartości zasłony.\nJako dodatkowy koszt twojego wejścia na Dzikie tereny Alaski, musisz wtasować wierzchnią kartę z talii Tekeli-li do twojej talii albo wydać 1 akcję.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08567b",
+        "name": "Dzikie tereny Alaski",
+        "text": "<b>Jeśli Eliyah Ashevak żyje:</b>\nRozstaw w tej lokalizacji odłożonego na bok wroga Wspomnienie tragicznego polowania.\nOdwróć tę kartę z powrotem.\n<b>Jeśli Eliyah Ashevak jest wykreślony:</b>\nPorusz każdego badacza i wroga znajdujących się w tej lokalizacji do Więzienia wspomnień. Odrzuć każdą kartę dołączoną do tej lokalizacji. Dodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Eliyah siedzi skulony pod drzewem, a wokół niego szaleje śnieżyca. W jego ramionach skowyczy Anyu. Jego rękawiczki nasiąknięte są krwią, która barwi sierść psa na czerwono, gdy mężczyzna przyciska go do siebie. „Wiem, mała” – powtarza – „wiem. Damy... damy sobie radę. Ty i ja, mała. W porządku, Anyu? Chyba tak masz na imię?” Pies spogląda mu w oczy. „Damy radę, Anyu. Obiecuję”."
+    },
+    {
+        "code": "08568",
+        "name": "Zagracony pokój w akademiku",
+        "text": "Miraż 2 [per_investigator] (Wspomnienie nieopisywalnego zła).\nDopóki Danforth znajduje się w tej lokalizacji, dostaje ona –2 do wartości zasłony.\n<b>Wymuszony</b> – Kiedy rozpatrujesz zdolność odkrycia karty Tekeli-li, znajdując się w Zagraconym pokoju w akademiku: wtasuj ją z powrotem do twojej talii zamiast umieszczać ją na spodzie talii Tekeli-li.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08568b",
+        "name": "Zagracony pokój w akademiku",
+        "text": "<b>Jeśli Danforth żyje:</b>\nRozstaw w tej lokalizacji odłożonego na bok wroga Wspomnienie nieopisywalnego zła.\nOdwróć tę kartę z powrotem.\n<b>Jeśli Danforth jest wykreślony:</b>\nPorusz każdego badacza i wroga znajdujących się w tej lokalizacji do Więzienia wspomnień. Odrzuć każdą kartę dołączoną do tej lokalizacji. Dodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Danforth krzyczy i zrzuca z siebie kołdrę. Pot pokrywa jego czoło i spływa po policzkach. „To tylko sen” – szepcze. – „Tylko sen, tylko sen”. Zsuwa się z łóżka, wyciera twarz chusteczką i podchodzi do pobliskiego okna, by wyjrzeć na zewnątrz. Kształt, który widzi po drugiej stronie, powoduje, że odskakuje ze strachu, uderzając z impetem w ścianę. „Nie... nie!”"
+    },
+    {
+        "code": "08569",
+        "name": "Aula Dyera",
+        "text": "Miraż 2 [per_investigator] (Wspomnienie zgubnej podróży).\nDopóki Profesor William Dyer znajduje się w tej lokalizacji, dostaje ona –2 do wartości zasłony.\n[action] Wtasuj wierzchnią kartę z talii Tekeli-li do twojej talii: wylecz 1 punkt przerażenia z dowolnego badacza lub atutu z cechą [[Sprzymierzeniec]] w tej lokalizacji.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08569b",
+        "name": "Aula Dyera",
+        "text": "<b>Jeśli profesor William Dyer żyje:</b>\nRozstaw w tej lokalizacji odłożonego na bok wroga Wspomnienie zgubnej podróży.\nOdwróć tę kartę z powrotem.\n<b>Jeśli profesor William Dyer jest wykreślony:</b>\nPorusz każdego badacza i wroga znajdujących się w tej lokalizacji do Więzienia wspomnień. Odrzuć każdą kartę dołączoną do tej lokalizacji. Dodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Dyer energicznie ściska rękę mężczyzny, a na jego twarzy pojawia się uśmiech. „Nie masz pojęcia, ile to dla mnie znaczy” – stwierdza. – „Ta podróż będzie mieć ogromne znaczenie. Dla nas wszystkich”.\nRozpoznajecie człowieka, z którym rozmawia – to nieżyjący już profesor Lake, jeden z wielu, którzy udali się z Dyerem na Antarktydę i nigdy nie wrócili.\n„Tak, Williamie” – odpowiada Lake, a jego oczy spływają straszliwą czarną posoką. – „Ta wyprawa zmieni wszystko”."
+    },
+    {
+        "code": "08570",
+        "name": "Izba chorych",
+        "text": "Miraż 2 [per_investigator] (Wspomnienie zmarłego pacjenta).\nDopóki dr Mala Sinha znajduje się w tej lokalizacji, dostaje ona –2 do wartości zasłony.\n<b>Wymuszony</b> – Po tym, jak po raz pierwszy w trakcie tej gry wejdziesz do Izby chorych, jeśli posiadasz więcej niż 6 pozostałej wytrzymałości: otrzymuj obrażenia, dopóki będziesz miał dokładnie 6 pozostałej wytrzymałości. W przeciwnym razie otrzymujesz 1 obrażenie.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08570b",
+        "name": "Izba chorych",
+        "text": "<b>Jeśli dr Mala Sinha żyje:</b>\nRozstaw w tej lokalizacji odłożonego na bok wroga Wspomnienie zmarłego pacjenta. Odwróć tę kartę z powrotem.\n<b>Jeśli dr Mala Sinha jest wykreślona:</b>\nPorusz każdego badacza i wroga znajdujących się w tej lokalizacji do Więzienia wspomnień. Odrzuć każdą kartę dołączoną do tej lokalizacji. Dodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Młoda dr Sinha pojawia się przy łóżku z twarzą wykrzywioną żalem. Nigdy nie widzieliście jej tak poruszonej. Pielęgniarka kładzie dłoń na ramieniu lekarki, ale Sinha ją strąca. „Przestań” – warczy, tłumiąc szloch.\n„Nic więcej nie dało się zrobić, pani doktor” – mówi pielęgniarka.\n„Zawsze da się zrobić więcej” – krzyczy dr Sinha. – „Mogliśmy działać mądrzej! Szybciej!” Jej ręce drżą, gdy próbuje zacisnąć pięść. Czarny miazmat sączy się spomiędzy jej knykci. „My – ja – to moja wina. To wszystko moja wina”."
+    },
+    {
+        "code": "08571",
+        "name": "Gabinet dr Kensler",
+        "text": "Miraż 2 [per_investigator] (Wspomnienie nieodwzajemnionej miłości).\nDopóki dr Amy Kensler znajduje się w tej lokalizacji, dostaje ona –2 do wartości zasłony.\n<b>Wymuszony</b> – Po tym, jak uda ci się z sukcesem zbadać Gabinet dr Kensler: musisz otrzymać 1 punkt przerażenia albo usunąć 1 sekret z atutu, który kontrolujesz.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08571b",
+        "name": "Gabinet dr Kensler",
+        "text": "<b>Jeśli dr Amy Kensler żyje:</b>\nRozstaw w tej lokalizacji odłożonego na bok wroga Wspomnienie nieodwzajemnionej miłości. Odwróć tę kartę z powrotem.\n<b>Jeśli dr Amy Kensler jest wykreślona:</b>\nPorusz każdego badacza i wroga znajdujących się w tej lokalizacji do Więzienia wspomnień. Odrzuć każdą kartę dołączoną do tej lokalizacji. Dodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Dr Kensler siedzi przy biurku, starając się skupić na swojej pracy. Wokół niej leżą schludne stosy dokumentów, a regał jest idealnie uporządkowany – jak na doktora przystało. Ale dziennik, w którym pisze, jest niedbały i potargany. Przeczesuje palcami włosy i uwalnia je z kucyka. „Nie, nie, nie...” – mruczy, wyrywając stronę z książki. Gdy ze złością zamyka dziennik, zauważacie, że jako zakładka użyta została jakaś fotografia. Kobieta otwiera jedną z szuflad biurka i wrzuca zmięty papier do środka, ledwo zauważając, jak ze środka wyłaniają się bulgoczące miazmaty i zgniła, szara mgła..."
+    },
+    {
+        "code": "08572",
+        "name": "Posągi moai",
+        "text": "Miraż 2 [per_investigator] (Wspomnienie obcego tłumaczenia).\nDopóki Roald Ellsworth znajduje się w tej lokalizacji, dostaje ona –2 do wartości zasłony.\n<b>Wymuszony</b> – Kiedy efekt odkrycia karty podstępu spowoduje dołączenie jej do Posągów moai: dana karta podstępu zyskuje słowo kluczowe Mroczna fala. (Limit raz na fazę).",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08572b",
+        "name": "Posągi moai",
+        "text": "<b>Jeśli Roald Ellsworth żyje:</b>\nRozstaw w tej lokalizacji odłożonego na bok wroga Wspomnienie obcego tłumaczenia.\nOdwróć tę kartę z powrotem.\n<b>Jeśli Roald Ellsworth jest wykreślony:</b>\nPorusz każdego badacza i wroga znajdujących się w tej lokalizacji do Więzienia wspomnień. Odrzuć każdą kartę dołączoną do tej lokalizacji. Dodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Deszcz uderza o twarz posągu, gdy Ellsworth przygląda się inskrypcji u jej podstaw. „Ten jest inny niż reszta” – mruczy do siebie. „Nie stworzyli go Rapa-Nui. To nawet nie jest jeden z moai”. Posąg w mirażu pęka, a ze środka zaczynają sączyć się miazmaty..."
+    },
+    {
+        "code": "08573",
+        "name": "Front osmański",
+        "text": "Miraż 2 [per_investigator] (Wspomnienie spustoszonego kraju).\nDopóki James „Cookie” Fredericks znajduje się w tej lokalizacji, dostaje ona –2 do wartości zasłony.\nKażdy nie-[[Elitarny]] wróg znajdujący się na Froncie osmańskim dostaje +2 do walki i traci słowo kluczowe Mściwy.",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08573b",
+        "name": "Front osmański",
+        "text": "<b>Jeśli James „Cookie” Fredericks żyje:</b>\nRozstaw w tej lokalizacji odłożonego na bok wroga Wspomnienie spustoszonego kraju.\nOdwróć tę kartę z powrotem.\n<b>Jeśli James „Cookie” Fredericks jest wykreślony:</b>\nPorusz każdego badacza i wroga znajdujących się w tej lokalizacji do Więzienia wspomnień. Odrzuć każdą kartę dołączoną do tej lokalizacji. Dodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Wśród zgiełku wojny – gradu wystrzałów i wybuchów moździerzy tak głośnych, że wstrząsają ziemią – Cookie powoli i metodycznie przeładowuje swój karabin. „Sierżancie Fredericks!” – woła ktoś. Jego towarzysz szybko chowa się w okopie, gdy kolejna pobliska eksplozja wzbija w powietrze błoto. „Wczoraj Niemcy przełamali linię frontu. Są coraz bliżej. Musimy się stąd wynosić!”\nCookie zakłada bagnet na koniec swojego karabinu. „Czy porucznik wydał rozkaz?” – pyta.\n„Porucznik Williams nie żyje” – odpowiada żołnierz, a w jego głosie wyraźnie słychać strach. „Sierżancie... pan dowodzi”."
+    },
+    {
+        "code": "08574",
+        "name": "Czarny obelisk",
+        "text": "Miraż 2 [per_investigator] (Wspomnienie przerażającego odkrycia).\nDopóki Avery Claypool znajduje się w tej lokalizacji, dostaje ona –2 do wartości zasłony.\n[fast] Dodaj 1 żeton [frost] do worka chaosu: odkryj 2 żetony wskazówek na Czarnym obelisku. (Limit grupowy raz na grę).",
+        "traits": "Miraż."
+    },
+    {
+        "code": "08574b",
+        "name": "Czarny obelisk",
+        "text": "<b>Jeśli Avery Claypool żyje:</b>\nRozstaw w tej lokalizacji odłożonego na bok wroga Wspomnienie przerażającego odkrycia. Odwróć tę kartę z powrotem.\n<b>Jeśli Avery Claypool jest wykreślony:</b>\nPorusz każdego badacza i wroga znajdujących się w tej lokalizacji do Więzienia wspomnień. Odrzuć każdą kartę dołączoną do tej lokalizacji. Dodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "„Według innuickiej legendy ten megalit stał tutaj, zanim ludzkość zaczęła stąpać po Ziemi” – opowiada młody Avery, badając runy wyryte na powierzchni obelisku. „Nie mogę powiedzieć na ten temat nic poza tym, że z pewnością jest starożytny. Ale to i tak nie jest najdziwniejsze”.\n„A co jest?” – pyta jeden z pozostałych odkrywców, ściągając przy tym kaptur, aby lepiej zobaczyć górujący nad nimi obelisk.\n„Sam zobacz” – mówi Claypool, rozkładając mapę i kładąc ją na gładkim kamieniu. Na jej powierzchni narysowane są liczne kręgi i linie, przedstawiające różne wzorce pogodowe. „To coś... jest jak piorunochron”."
+    },
+    {
+        "code": "08575",
+        "name": "Wspomnienie tragicznego polowania",
+        "text": "Czujny. Mściwy.\n<b>Polowanie</b> – Badacz, któremu towarzyszy Eliyah Ashevak.\n[reaction] Po tym, jak wymkniesz się temu wrogowi z sukcesem o 3 lub więcej: zadaj mu 3 obrażenia.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: odwróć go i rozpatrz tekst na jego drugiej stronie.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08575b",
+        "name": "Wspomnienie tragicznego polowania",
+        "text": "Zanotuj w Dzienniku kampanii, że <i>Eliyah zmierzył się z demonami swojej przeszłości</i>. Narysuj fajkę obok jego imienia w sekcji „Członkowie ekspedycji” w Dzienniku kampanii.\nOd tej chwili za każdym razem, gdy Eliyah Ashevak zostanie zawarty w scenariuszu lub użyty podczas niego, użyj jego odłożonej na bok wersji [[Niezachwiany]] zamiast wersji z zestawu spotkań <i>Członkowie ekspedycji</i>. Jeśli znajduje się obecnie w grze, zamień go teraz na tamtą wersję.\nDodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "„Tamtego dnia prawie zginęliśmy. Anyu i ja” – mówi prawdziwy Eliyah, gdy miraż się rozmywa. Anyu liże rękawiczkę na jego dłoni i skomle. „Byliśmy jedynymi, którzy przeżyli. Ale nikt mi nie uwierzył, kiedy powiedziałem im o stworzeniu, które nas zaatakowało. Stałem się przez nich wyrzutkiem. Myślałem... że może naprawdę oszalałem”. Wzdryga się, gdy przypomina sobie kształt, jaki przybrał miraż. „Ale teraz już wiem. To, co nas wtedy zaatakowało, było prawdziwe”."
+    },
+    {
+        "code": "08576",
+        "name": "Wspomnienie zmarłego pacjenta",
+        "text": "Mściwy.\n<b>Polowanie</b> – Badacz, któremu towarzyszy dr Mala Sinha.\n[reaction] Po tym, jak wyleczysz 1 lub więcej obrażeń, dopóki ten wróg jest wyczerpany: zadaj tyle samo obrażeń temu wrogowi.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: odwróć go i rozpatrz tekst na jego drugiej stronie.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08576b",
+        "name": "Wspomnienie zmarłego pacjenta",
+        "text": "Zanotuj w Dzienniku kampanii, że <i>dr Sinha zmierzyła się z demonami swojej przeszłości</i>. Narysuj fajkę obok jej imienia w sekcji „Członkowie ekspedycji” w Dzienniku kampanii.\nOd tej chwili za każdym razem, gdy dr Mala Sinha zostanie zawarta lub użyta podczas scenariusza, użyj jej odłożonej na bok wersji [[Niezachwiany]] zamiast wersji z zestawu spotkań <i>Członkowie ekspedycji</i>. Jeśli znajduje się obecnie w grze, zamień ją teraz na tamtą wersję.\nDodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "„Nigdy nie zapomnę tamtego dnia. Dnia, w którym pierwszy raz straciłam pacjenta”. Krzyżuje ramiona, gdy miraż znika. Jej oczy są zmęczone i podkrążone. „Mówią ci, że zdarza się to nawet najlepszym, ale mimo to nie da się na to przygotować. Nie byłam na tyle głupia, by przysiąc, że już nigdy nie stracę kolejnego. Wiedziałam, że to niemożliwe”. Spogląda na was porozumiewawczo. „Zamiast tego po prostu obiecałam sobie, że już nigdy się do nikogo nie przywiążę. Dlatego nie bierzcie sobie do serca mojego zdystansowania. To dla mojego dobra. Dzięki temu jeśli — kiedy — was stracę, nie zatracę samej siebie”."
+    },
+    {
+        "code": "08577",
+        "name": "Wspomnienie utraconego ojca",
+        "text": "Mściwy.\n<b>Polowanie</b> – Badacz, któremu towarzyszy Takada Hiroko.\n[reaction] Po tym, jak zyskasz 1 lub więcej żetonów zasobów, dopóki ten wróg jest wyczerpany: zadaj 1 obrażenie temu wrogowi.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: odwróć go i rozpatrz tekst na jego drugiej stronie.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08577b",
+        "name": "Wspomnienie utraconego ojca",
+        "text": "Zanotuj w Dzienniku kampanii, że <i>Takada zmierzyła się z demonami swojej przeszłości</i>. Narysuj fajkę obok jej imienia w sekcji „Członkowie ekspedycji” w Dzienniku kampanii.\nOd tej chwili za każdym razem, gdy Takada Hiroko zostanie zawarta lub użyta podczas scenariusza, użyj jej odłożonej na bok wersji [[Niezachwiany]] zamiast wersji z zestawu spotkań <i>Członkowie ekspedycji</i>. Jeśli znajduje się obecnie w grze, zamień ją teraz na tamtą wersję.\nDodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "„Nigdy nie wrócił do domu” – szepcze Takada, łkając. – „Poświęciłam całe moje życie na kontynuowanie jego dzieła. Myślałam... myślałam, że może wtedy...” – wyciera łzy – oraz atramentowy miazmat – z twarzy. – „On przepadł. Na zawsze”."
+    },
+    {
+        "code": "08578",
+        "name": "Wspomnienie spustoszonego kraju",
+        "text": "Mściwy.\n<b>Polowanie</b> – Badacz, któremu towarzyszy James „Cookie” Fredericks.\n[reaction] Po tym, jak ten wróg cię zaatakuje: zadaj mu 1 obrażenie.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: odwróć go i rozpatrz tekst na jego drugiej stronie.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08578b",
+        "name": "Wspomnienie spustoszonego kraju",
+        "text": "Zanotuj w Dzienniku kampanii, że <i>Cookie zmierzył się z demonami swojej przeszłości</i>. Narysuj fajkę obok jego imienia w sekcji „Członkowie ekspedycji” w Dzienniku kampanii.\nOd tej chwili za każdym razem, gdy James „Cookie” Fredericks zostanie zawarty lub użyty podczas scenariusza, użyj jego odłożonej na bok wersji [[Niezachwiany]] zamiast wersji z zestawu spotkań <i>Członkowie ekspedycji</i>. Jeśli znajduje się obecnie w grze, zamień go teraz na tamtą wersję.\nDodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Gdy miraż się rozpływa, widzicie jeszcze, jak młody sierżant James Fredericks rozkazuje swoim ludziom uciekać, a za nimi podąża grad pocisków i moździerzy. „Dzieciak nigdy nie wrócił” – mówi prawdziwy Cookie, zgrzytając zębami. – „Zresztą, tamtego dnia w ogóle niewielu z nas wróciło. I w imię czego?” – spluwa. Huk wystrzałów w oddali powoli cichnie. „W imię czego?”"
+    },
+    {
+        "code": "08579",
+        "name": "Wspomnienie zgubnej podróży",
+        "text": "Mściwy.\n<b>Polowanie</b> – Badacz, któremu towarzyszy profesor William Dyer.\n[reaction] Po tym, jak dobierzesz 1 lub więcej kart, dopóki ten wróg jest wyczerpany: zadaj tyle samo obrażeń temu wrogowi.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: odwróć go i rozpatrz tekst na jego drugiej stronie.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08579b",
+        "name": "Wspomnienie zgubnej podróży",
+        "text": "Zanotuj w Dzienniku kampanii, że <i>Dyer zmierzył się z demonami swojej przeszłości</i>. Narysuj fajkę obok jego imienia w sekcji „Członkowie ekspedycji” w Dzienniku kampanii.\nOd tej chwili za każdym razem, gdy Profesor William Dyer zostanie zawarty lub użyty podczas scenariusza, użyj jego odłożonej na bok wersji [[Niezachwiany]] zamiast wersji z zestawu spotkań <i>Członkowie ekspedycji</i>. Jeśli znajduje się obecnie w grze, zamień go teraz na tamtą wersję.\nDodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "„Nie powinniśmy byli tam płynąć” – szepcze prawdziwy Dyer, gdy postać profesora Lake’a znika razem z mirażem. „Powinienem był go przekonać. Powinienem... ale byłem zbyt zachłanny, zbyt niecierpliwy” – wyrzuca z siebie. – „A teraz znowu tu jestem. Razem z wami przyprowadziliśmy tu tych ludzi, aby spotkali swój koniec. Nawet jeśli przeżyjemy, nigdy nie uda nam się zapomnieć, co im zrobiliśmy. Jakie ryzyko podjęliśmy”."
+    },
+    {
+        "code": "08580",
+        "name": "Wspomnienie nieopisywalnego zła",
+        "text": "Czujny. Mściwy.\n<b>Polowanie</b> – Badacz, któremu towarzyszy Danforth.\n[action][action] Wtasuj 3 wierzchnie karty talii Tekeli-li do twojej talii: <b>Pertraktacje.</b> Zadaj temu wrogowi 3 obrażenia.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: odwróć go i rozpatrz tekst na jego drugiej stronie.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08580b",
+        "name": "Wspomnienie nieopisywalnego zła",
+        "text": "Zanotuj w Dzienniku kampanii, że <i>Danforth zmierzył się z demonami swojej przeszłości</i>. Narysuj fajkę obok jego imienia w sekcji „Członkowie ekspedycji” w Dzienniku kampanii.\nOd tej chwili za każdym razem, gdy Danforth zostanie zawarty lub użyty podczas scenariusza, użyj jego odłożonej na bok wersji [[Niezachwiany]] zamiast wersji z zestawu spotkań <i>Członkowie ekspedycji</i>. Jeśli znajduje się obecnie w grze, zamień go teraz na tamtą wersję.\nDodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "„Jest tutaj, jest tutaj” – mruczy prawdziwy Danforth, widząc miazmat kapiący przez pęknięte okno. „Zawsze tu było, zawsze, a ja wracałem, aby usłyszeć ten przeklęty dźwięk...” Z przerażeniem obserwuje, jak miazmat cofa się i jego pokój wraca do normalnego stanu. Po kilku minutach w końcu przestaje się trząść."
+    },
+    {
+        "code": "08581",
+        "name": "Wspomnienie przerażającego odkrycia",
+        "text": "Czujny.\n<b>Polowanie</b> – Badacz, któremu towarzyszy Avery Claypool.\n[action] Dodaj 1 żeton [frost] do worka chaosu: <b>Pertraktacje.</b> Zadaj 4 obrażenia temu wrogowi.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: odwróć go i rozpatrz tekst na jego drugiej stronie.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08581b",
+        "name": "Wspomnienie przerażającego odkrycia",
+        "text": "Zanotuj w Dzienniku kampanii, że <i>Claypool zmierzył się z demonami swojej przeszłości</i>. Narysuj fajkę obok jego imienia w sekcji „Członkowie ekspedycji” w Dzienniku kampanii.\nOd tej chwili za każdym razem, gdy Avery Claypool zostanie zawarty lub użyty podczas scenariusza, użyj jego odłożonej na bok wersji [[Niezachwiany]] zamiast wersji z zestawu spotkań <i>Członkowie ekspedycji</i>. Jeśli znajduje się obecnie w grze, zamień go teraz na tamtą wersję.\nDodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "„Po tym nie było już odwrotu” – wyjaśnia prawdziwy Claypool. „Otworzyliśmy puszkę Pandory. Nie mogłem już dłużej chować głowy w piasek. Istnieją siły, których nie jesteśmy w stanie pojąć. Rzeczy, których nauka nie potrafi wyjaśnić. Tak jak nie umiałem wyjaśnić meteorologicznego wpływu tego obelisku na region. Nie potrafię też wyjaśnić natury burzy, która uderzyła w nas po tym, jak go odkryliśmy”.\nPytacie Claypoola, co się stało z drugim mężczyzną, który był z nim tamtego dnia. Zaciska zęby i kręci głową."
+    },
+    {
+        "code": "08582",
+        "name": "Wspomnienie obcego tłumaczenia",
+        "text": "Czujny.\n<b>Polowanie</b> – Badacz, któremu towarzyszy Roald Ellsworth.\n[reaction] Po tym, jak ten wróg zostanie wyczerpany, jeśli do jego lokalizacji została dołączona jakaś karta: zadaj 4 obrażenia temu wrogowi.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: odwróć go i rozpatrz tekst na jego drugiej stronie.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08582b",
+        "name": "Wspomnienie obcego tłumaczenia",
+        "text": "Zanotuj w Dzienniku kampanii, że <i>Ellsworth zmierzył się z demonami swojej przeszłości</i>. Narysuj fajkę obok jego imienia w sekcji „Członkowie ekspedycji” w Dzienniku kampanii.\nOd tej chwili za każdym razem, gdy Roald Ellsworth zostanie zawarty lub użyty podczas scenariusza, użyj jego odłożonej na bok wersji [[Niezachwiany]] zamiast wersji z zestawu spotkań <i>Członkowie ekspedycji</i>. Jeśli znajduje się obecnie w grze, zamień go teraz na tamtą wersję.\nDodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "„Ja... pamiętam to” – mówi prawdziwy Ellsworth, wpatrując się we własne wspomnienie. „To właśnie sprawiło, że postanowiłem zostać odkrywcą. Aby odkrywać takie rzeczy, jak ta. Starożytne tajemnice, pozostawione przez Bóg wie co. Ale z każdym kolejnym odkryciem coraz częściej myślę, że być może istnieją miejsca na Ziemi, które lepiej zostawić w spokoju. Być może to wszystko jest winą ludzi takich jak ja, którzy nie pozwalają historii kłamać. Przez tak wielu z nas przemawia arogancja i głupota”."
+    },
+    {
+        "code": "08583",
+        "name": "Wspomnienie nieodwzajemnionej miłości",
+        "text": "Czujny.\n<b>Polowanie</b> – Badacz, któremu towarzyszy dr Amy Kensler.\n[reaction] Po tym, jak odkryłeś 1 lub więcej żetonów wskazówek w lokalizacji tego wroga: zadaj tyle samo obrażeń temu wrogowi.\n<b>Wymuszony</b> – Kiedy ten wróg zostanie pokonany: odwróć go i rozpatrz tekst na jego drugiej stronie.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08583b",
+        "name": "Wspomnienie nieodwzajemnionej miłości",
+        "text": "Zanotuj w Dzienniku kampanii, że <i>dr Kensler zmierzyła się z demonami swojej przeszłości</i>. Narysuj fajkę obok jej imienia w sekcji „Członkowie ekspedycji” w Dzienniku kampanii.\nOd tej chwili za każdym razem, gdy dr Amy Kensler zostanie zawarta lub użyta podczas scenariusza, użyj jej odłożonej na bok wersji [[Niezachwiany]] zamiast wersji z zestawu spotkań <i>Członkowie ekspedycji</i>. Jeśli znajduje się obecnie w grze, zamień ją teraz na tamtą wersję.\nDodaj tę kartę do puli zwycięstwa.\nBadacze mogą spowodować postęp obecnego aktu lub kontynuować grę.",
+        "flavor": "Dr Kensler – ta prawdziwa – wpatruje się w was chłodno. „To wspomnienie nie jest przeznaczone dla was” – ostrzega. – „Chociaż przypuszczam, że macie nad tym równie mało kontroli, co ja”. Nie potraficie powstrzymać ciekawości, jaki rodzaj pracy akademickiej wstrząsnąłby kimś takim jak ona, więc o to pytacie. „To nie miało charakteru akademickiego” – wyznaje, przesuwając leniwie ręką wzdłuż wizji swojego biurka, po czym wyciąga fotografię z wnętrza dziennika i ogląda ją na boku. „Nigdy nie byłam zbyt dobra w mówieniu o... sprawach sercowych” – mówi, a zdjęcie w jej dłoni znika wraz z resztą mirażu. „Chodźcie. Nie chcę zostawać tu ani chwili dłużej” – mówi."
+    },
+    {
+        "code": "08584",
+        "name": "Przerażający cień",
+        "text": "Powściągliwy. Łowca.\nDopóki Przerażający cień znajduje się w lokalizacji, która jest wolna od wspomnień, traci słowo kluczowe Powściągliwy.\n<b>Wymuszony</b> – Po tym, jak odkryjesz lub przejmiesz kontrolę nad 1 lub więcej żetonami wskazówek w lokalizacji Przerażającego cienia: umieść taką samą liczbę żetonów zagłady na Przerażającym cieniu.",
+        "traits": "Potwór. Złuda."
+    },
+    {
+        "code": "08585",
+        "name": "Ulotna mgła",
+        "text": "<b>Odkrycie</b> – Dołącz Ulotną mgłę do najbliższej lokalizacji, która nie jest wolna od wspomnień. Umieść 2 żetony wskazówek na lokalizacji, do której dołączono tę kartę.\nAby obrócić lokalizację, do której dołączono tę kartę, badacze w danej lokalizacji muszą wydać, jako grupa, 2 dodatkowe żetony wskazówek albo każdy z nich otrzymuje 2 obrażenia.\n<b>Wymuszony</b> – Jeśli lokalizacja, do której dołączono tę kartę, jest wolna od wspomnień: odrzuć Ulotną mgłę.",
+        "traits": "Klątwa. Niebezpieczeństwo."
+    },
+    {
+        "code": "08586",
+        "name": "Anamneza",
+        "text": "Zagrożenie.\n<b>Odkrycie</b> – Musisz zdecydować (wybierz jedno):\n- Otrzymujesz 2 punkty przerażenia.\n- Umieść na obecnej tajemnicy 1 żeton zagłady. Ten efekt może spowodować postęp aktualnej tajemnicy.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "08587",
+        "name": "Profesor William Dyer",
+        "subname": "Profesor geologii",
+        "text": "Towarzysz. Zużywalny (3 sekrety).\n[fast] Wydaj 1 sekret i wyczerp Profesora Williama Dyera: wylecz 2 punkty przerażenia z dowolnego badacza lub innego atutu z cechą [[Sprzymierzeniec]] w twojej lokalizacji.",
+        "flavor": "„Nie powinniśmy byli tu wracać”.",
+        "traits": "Sprzymierzeniec. Miskatonic. Niezachwiany."
+    },
+    {
+        "code": "08588",
+        "name": "Danforth",
+        "subname": "Genialny student",
+        "text": "Towarzysz. Zużywalny (5 sekretów).\n[reaction] Po tym, jak badacz w twojej lokalizacji rozpatrzy osłabienie Tekeli-li, wyczerp Danfortha i wydaj 1 sekret: dany badacz dobiera 3 karty. Odrzuć każde osłabienie Tekeli-li dobrane w wyniku tego efektu bez rozpatrywania jego efektu.",
+        "flavor": "„...miejsce bez okien...skrzydła...oczy w ciemności...”",
+        "traits": "Sprzymierzeniec. Miskatonic. Niezachwiany."
+    },
+    {
+        "code": "08589",
+        "name": "Eliyah Ashevak",
+        "subname": "Opiekun psów",
+        "text": "Towarzysz. Zużywalny (3 sekrety).\n[fast] Podczas twojej tury wydaj 1 sekret i wyczerp Eliyaha Ashevaka: <b>Wymykanie się.</b> Podejmij próbę wymknięcia się z podstawową umiejętnością [agility] o wartości 6. Jeśli test zakończy się sukcesem, możesz poruszyć się do połączonej lokalizacji.",
+        "flavor": "„Wiem, Anyu. To miejsce jest złe”.",
+        "traits": "Sprzymierzeniec. Podróżnik. Niezachwiany."
+    },
+    {
+        "code": "08590",
+        "name": "Dr Mala Sinha",
+        "subname": "Odważna lekarka",
+        "text": "Towarzysz. Zużywalny (3 zapasy).\n[fast] Wydaj 1 zapasy i wyczerp Dr Malę Sinhę: wylecz 2 obrażenia z dowolnego badacza lub innego atutu z cechą [[Sprzymierzeniec]] w twojej lokalizacji.",
+        "flavor": "„Zobaczę, co da się zrobić, ale zrozumienie natury niektórych z tych ran wykracza poza współczesną wiedzę medyczną...”",
+        "traits": "Sprzymierzeniec. Podróżnik. Niezachwiany."
+    },
+    {
+        "code": "08591",
+        "name": "Avery Claypool",
+        "subname": "Przewodnik po Antarktydzie",
+        "text": "Towarzysz. Zużywalny (3 zapasy).\n[reaction] Kiedy badacz w twojej lokalizacji podczas testu umiejętności odkryje żeton [frost], wyczerp Avery’ego Claypoola: anuluj dany żeton. Następnie musisz odkryć nowy żeton chaosu albo wydać 1 zapasy.",
+        "flavor": "„To nie są chmury burzowe. To coś zupełnie innego”.",
+        "traits": "Sprzymierzeniec. Podróżnik. Niezachwiany."
+    },
+    {
+        "code": "08592",
+        "name": "James „Cookie” Fredericks",
+        "subname": "Wątpliwy wybór",
+        "text": "Towarzysz. Zużywalny (3 naboje).\n[fast] Podczas twojej tury wydaj 1 nabój i wyczerp Jamesa „Cookiego” Fredericksa: <b>Walka.</b> Walczysz z podstawową umiejętnością [combat] o wartości 6. Jeśli test zakończy się sukcesem i zaatakowany wróg jest nie-[[Elitarny]], do końca rundy nie może atakować.",
+        "flavor": "„Następna rzecz, która się poruszy, poczuje ołów w zębach”.",
+        "traits": "Sprzymierzeniec. Weteran. Podróżnik. Niezachwiany."
+    },
+    {
+        "code": "08593",
+        "name": "Dr Amy Kensler",
+        "subname": "Profesor biologii",
+        "text": "Towarzysz. Zużywalny (3 sekrety).\n[fast] Podczas twojej tury wydaj 1 sekret i wyczerp dr Amy Kensler: <b>Badanie.</b> Badasz z podstawową umiejętnością [intellect] równą 6. Jeśli test zakończy się sukcesem, podejrzyj wierzchnią kartę z dowolnej talii badacza lub z talii spotkań. Możesz odrzucić daną kartę.",
+        "flavor": "„Istoty, które zbudowały to miejsce... czy stworzyły również to?”",
+        "traits": "Sprzymierzeniec. Miskatonic. Niezachwiany."
+    },
+    {
+        "code": "08594",
+        "name": "Roald Ellsworth",
+        "subname": "Nieustraszony odkrywca",
+        "text": "Towarzysz. Zużywalny (3 zapasy).\n[fast] Podczas tury dowolnego badacza wyczerp Roalda Ellswortha albo wydaj 1 zapasy: wybierz dowolną kartę podstępu niebędącą osłabieniem w grze. Do końca tej tury traktuj pole tekstowe danej karty podstępu tak, jakby było puste.",
+        "flavor": "„Myślałem, że znam to miejsce. Naprawdę tak myślałem”.",
+        "traits": "Sprzymierzeniec. Miskatonic. Podróżnik. Niezachwiany."
+    },
+    {
+        "code": "08595",
+        "name": "Takada Hiroko",
+        "subname": "Mechanik lotniczy",
+        "text": "Towarzysz. Zużywalny (9 zasobów).\n[action] Wyczerp Takadę Hiroko: zyskaj 1 żeton zasobu. Porusz do 3 zasobów z Takady Hiroko do twojej puli zasobów.",
+        "flavor": "„Nic dziwnego, że nikt nie przeleciał nad tym miejscem”.",
+        "traits": "Sprzymierzeniec. Podróżnik. Niezachwiany."
+    },
+    {
+        "code": "08596",
+        "name": "Na zakazane szczyty",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to poziom twojej lokalizacji.\n[cultist]: –1. Jeśli test zakończy się porażką, porusz się do lokalizacji bezpośrednio pod tobą.\n[tablet]: –3. Jeśli test zakończy się porażką, strać kontrolę nad dowolnym atutem z cechą [[Ekspedycja]] i umieść go w twojej lokalizacji.\n[elder_thing]: –4. Jeśli test zakończy się porażką, najbliższy wróg z cechą [[Starsza Istota]] porusza się raz w twoją stronę. Jeśli jest z tobą w zwarciu, atakuje.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to 2 plus poziom twojej lokalizacji.\n[cultist]: –1. Porusz się do lokalizacji bezpośrednio pod tobą.\n[tablet]: –4. Jeśli test zakończy się porażką, strać kontrolę nad dowolnym atutem z cechą [[Ekspedycja]] i umieść go w twojej lokalizacji.\n[elder_thing]: –5. Jeśli test zakończy się porażką, najbliższy wróg z cechą [[Starsza Istota]] porusza się raz w twoją stronę. Jeśli jest z tobą w zwarciu, atakuje."
+    },
+    {
+        "code": "08597",
+        "name": "Zakazane szczyty",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się do dowolnej lokalizacji: odłóż wszystkie twoje żetony wskazówek do puli żetonów.",
+        "flavor": "Docieracie do podnóża złowrogiej góry. Dziwne jaskinie i podejrzane formacje skalne na szczycie wręcz błagają was, aby je zbadać.",
+        "back_name": "Ponowne pojawienie się",
+        "back_flavor": "Górskie zbocza dzielą się i wybuchają śniegiem. Burza ostrych odłamków lodu wystrzeliwuje z wnętrza góry. Spośród nich wyłania się prawdziwa bestia: wir utkany z mgły, upiorny, obcy kształt otoczony ohydnymi wyziewami. Kieruje swoje przerażające spojrzenie na waszą grupę i wyciąga do was miazmatyczne macki.",
+        "back_text": "Umieść odłożonego na bok wroga Gwiezdny koszmar w grze, w lokalizacji o najwyższym poziomie z 1 lub większą liczbą badaczy. Każdy badacz w danej lokalizacji traci kontrolę nad wszystkimi atutami z cechą [[Ekspedycja]] i umieszcza je w swojej lokalizacji.\nPrzeczytaj <b>Antrakt scenariusza: Niespodziewana tragedia</b> w Księdze kampanii."
+    },
+    {
+        "code": "08598",
+        "name": "Koszmar narasta",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się do dowolnej lokalizacji: odłóż wszystkie twoje żetony wskazówek do puli żetonów.",
+        "flavor": "Delikatnie prószący śnieg zmienił się w prawdziwą śnieżycę. Jeśli nie uda wam się wkrótce dotrzeć na szczyt, będziecie zmuszeni gdzieś się schronić... lub spędzić resztę wieczności jako zamrożone zwłoki na zboczu góry.",
+        "back_name": "Koszmar zwyciężył",
+        "back_flavor": "Opady śniegu są teraz tak gęste, że nie widzicie już waszego celu ani nie słyszycie krzyków waszych towarzyszy pośród wyjącego wiatru. Każdy krok kosztuje was mnóstwo energii. Powietrze jest tutaj tak rzadkie, że to cud, że macie jeszcze siłę na cokolwiek. Spoglądacie w górę na niekończącą się połać bieli, wznoszącą się daleko nad waszymi głowami. Być może nigdy nie byliście blisko szczytu — to tylko kolejne złudzenie, tak jak wszystko inne w tym opuszczonym miejscu.",
+        "back_text": "Jeśli 1 lub więcej badaczy zrezygnowało, przejdź do <b>(→Z1)</b>.\nW przeciwnym wypadku przejdź do <b>(→Z2)</b>."
+    },
+    {
+        "code": "08599",
+        "name": "Wspinaczka na górę",
+        "text": "[action]: Przejmij kontrolę nad dowolnym atutem z cechą [[Ekspedycja]] w twojej lokalizacji.\n<b>Cel</b> – Dostańcie się na szczyt góry. Jeśli każdy niepokonany badacz zrezygnował, talia postępuje.",
+        "flavor": "Musicie wspiąć się na strome zbocza górskie, niosąc ze sobą jak najwięcej sprzętu ekspedycyjnego. Tylko tak możecie odkryć tajemnice, które kryją się po drugiej stronie.",
+        "back_name": "Miasto cudów",
+        "back_flavor": "Po długiej i żmudnej podróży po zboczu góry, dotarliście na zakazane szczyty. Macie nadzieję, że ból i przerażenie, których doświadczyliście po drodze, to już przeszłość, ale jednocześnie obawiacie się, że pozostaną one z wami na dłużej... albo na zawsze.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08600",
+        "name": "Głębokie zaspy",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się na Głębokie zaspy z lokalizacji poniżej: odrzuć 3 wierzchnie karty z twojej talii. Dobierz każde odrzucone w ten sposób osłabienie.",
+        "traits": "Góra.",
+        "back_name": "Zbocze góry",
+        "back_flavor": "„Zbliżając się do dzielącej nas odeń górskiej bariery i spoglądając w morze opalizującego nieba, łyskające kusząco między wierzchołkami, wyczuwaliśmy niezwykle subtelną, nieuchwytną aurę tajemniczego zła…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Nie możesz wejść do tej lokalizacji, dopóki wszystkie żetony wskazówek na lokalizacji bezpośrednio poniżej nie zostaną odkryte."
+    },
+    {
+        "code": "08601",
+        "name": "Biała skarpa",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się na Białą skarpę z lokalizacji poniżej: wykonaj test [agility] (X). X to 1 plus poziom danej lokalizacji. Jeśli test zakończy się porażką, strać kontrolę nad dowolnym atutem z cechą [[Ekspedycja]] i umieść go na Białej skarpie.",
+        "traits": "Góra.",
+        "back_name": "Zbocze góry",
+        "back_flavor": "„Zbliżając się do dzielącej nas odeń górskiej bariery i spoglądając w morze opalizującego nieba, łyskające kusząco między wierzchołkami, wyczuwaliśmy niezwykle subtelną, nieuchwytną aurę tajemniczego zła…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Nie możesz wejść do tej lokalizacji, dopóki wszystkie żetony wskazówek na lokalizacji bezpośrednio poniżej nie zostaną odkryte."
+    },
+    {
+        "code": "08602",
+        "name": "Stromy stok",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się na Stromy stok z lokalizacji poniżej: otrzymujesz 1 obrażenie.",
+        "flavor": "„Nasze zejście do miasta kończyło się nadzwyczaj urwistą, nagłą stromizną...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Góra.",
+        "back_name": "Zbocze góry",
+        "back_flavor": "„Zbliżając się do dzielącej nas odeń górskiej bariery i spoglądając w morze opalizującego nieba, łyskające kusząco między wierzchołkami, wyczuwaliśmy niezwykle subtelną, nieuchwytną aurę tajemniczego zła…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Nie możesz wejść do tej lokalizacji, dopóki wszystkie żetony wskazówek na lokalizacji bezpośrednio poniżej nie zostaną odkryte."
+    },
+    {
+        "code": "08603",
+        "name": "Wąski grzbiet",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się na Wąski grzbiet z lokalizacji poniżej: otrzymujesz 1 punkt przerażenia.",
+        "flavor": "„... nim minęło południe, z dreszczem podniecenia ujrzeliśmy, jak wyrasta przed nami potężny, pokryty śniegiem łańcuch górski, wyniosły i rozciągnięty w obie strony aż po skraj horyzontu.”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Góra.",
+        "back_name": "Zbocze góry",
+        "back_flavor": "„Zbliżając się do dzielącej nas odeń górskiej bariery i spoglądając w morze opalizującego nieba, łyskające kusząco między wierzchołkami, wyczuwaliśmy niezwykle subtelną, nieuchwytną aurę tajemniczego zła…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Nie możesz wejść do tej lokalizacji, dopóki wszystkie żetony wskazówek na lokalizacji bezpośrednio poniżej nie zostaną odkryte."
+    },
+    {
+        "code": "08604",
+        "name": "Skalisty występ",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się na Skalisty występ z lokalizacji poniżej: wtasuj wierzchnią kartę z talii Tekeli-li do twojej talii bez podglądania jej.",
+        "flavor": "„Przemierzyli łańcuch skutych lodem gór, na których niegdyś modlili się w świątyniach i przechadzali się w cieniu drzewiastych paproci”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Góra.",
+        "back_name": "Zbocze góry",
+        "back_flavor": "„Zbliżając się do dzielącej nas odeń górskiej bariery i spoglądając w morze opalizującego nieba, łyskające kusząco między wierzchołkami, wyczuwaliśmy niezwykle subtelną, nieuchwytną aurę tajemniczego zła…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Nie możesz wejść do tej lokalizacji, dopóki wszystkie żetony wskazówek na lokalizacji bezpośrednio poniżej nie zostaną odkryte."
+    },
+    {
+        "code": "08605",
+        "name": "Pokryta śniegiem grań",
+        "text": "<b>Wymuszony</b> – Po tym, jak poruszysz się na Pokrytą śniegiem grań z lokalizacji poniżej: wyczerp każdy atut, który kontrolujesz.",
+        "flavor": "„Częstotliwość występowania tajemniczych gardzieli jaskiń w czarnych, omiecionych ze śniegu stokach była, według ich relacji, w całym masywie z grubsza taka sama”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Góra.",
+        "back_name": "Zbocze góry",
+        "back_flavor": "„Zbliżając się do dzielącej nas odeń górskiej bariery i spoglądając w morze opalizującego nieba, łyskające kusząco między wierzchołkami, wyczuwaliśmy niezwykle subtelną, nieuchwytną aurę tajemniczego zła…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Nie możesz wejść do tej lokalizacji, dopóki wszystkie żetony wskazówek na lokalizacji bezpośrednio poniżej nie zostaną odkryte."
+    },
+    {
+        "code": "08606",
+        "name": "Nieosłonięta ścieżka",
+        "text": "<b>Wymuszony</b> – Po tym, jak zostanie odkryta Nieosłonięta ścieżka: jeśli jest na poziomie 0, umieść na niej 1 [per_investigator] żetonów wskazówek <i>(z puli żetonów)</i>.\n<b>Wymuszony</b> – Po tym, jak poruszysz się na Nieosłoniętą ścieżkę z lokalizacji poniżej: umieść na niej 1 żeton wskazówki <i>(z puli żetonów)</i>.",
+        "traits": "Góra.",
+        "back_name": "Zbocze góry",
+        "back_flavor": "„Zbliżając się do dzielącej nas odeń górskiej bariery i spoglądając w morze opalizującego nieba, łyskające kusząco między wierzchołkami, wyczuwaliśmy niezwykle subtelną, nieuchwytną aurę tajemniczego zła…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Nie możesz wejść do tej lokalizacji, dopóki wszystkie żetony wskazówek na lokalizacji bezpośrednio poniżej nie zostaną odkryte."
+    },
+    {
+        "code": "08607",
+        "name": "Szczyt",
+        "text": "Żetony wskazówek na Szczycie nie mogą być odkrywane inaczej niż poprzez badanie.\n<b>Wymuszony</b> – Kiedy Szczyt zostanie odkryty: dodaj 1 żeton [frost] do worka chaosu.\n[action]: <b>Rezygnacja.</b> Dodaj każdy atut z cechą [[Ekspedycja]], który kontrolujesz, do puli zwycięstwa. Odłóż wszystkie twoje żetony wskazówek do puli żetonów.",
+        "traits": "Góra.",
+        "back_flavor": "„Im bardziej zbliżaliśmy się do niegościnnych szczytów wznoszących się ciemnym, złowrogim pasmem nad linią zmrożonego śniegu i spękanych lodowców, tym więcej zauważaliśmy osobliwych, regularnych formacji na zboczach…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Nie możesz wejść do tej lokalizacji, dopóki wszystkie żetony wskazówek na lokalizacji bezpośrednio poniżej nie zostaną odkryte."
+    },
+    {
+        "code": "08608",
+        "name": "Gwiezdny koszmar",
+        "subname": "Strażnik zakazanych szczytów",
+        "text": "Łowca. Masywny.\nGwiezdny koszmar dostaje +3 [per_investigator] wytrzymałości.\nX to poziom twojej lokalizacji (minimum 1).\n<b>Wymuszony</b> – Koniec rundy: porusz wszystkich badaczy znajdujących się w lokalizacji Gwiezdnego koszmaru do lokalizacji bezpośrednio poniżej.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08609",
+        "name": "Osaczająca Starsza Istota",
+        "text": "Łowca.\nX to poziom twojej lokalizacji (minimum 1).\nDopóki Osaczająca Starsza Istota jest z tobą w zwarciu, nie możesz poruszyć się do lokalizacji powyżej twojej lokalizacji.",
+        "traits": "Potwór. Starsza Istota."
+    },
+    {
+        "code": "08610",
+        "name": "Opady śniegu",
+        "text": "<b>Odkrycie</b> – Umieść na twojej lokalizacji 2 żetony wskazówek <i>(z puli żetonów)</i>.",
+        "flavor": "„... słońce zaś, za dnia wiszące nisko nad północnym horyzontem, a nocą jeszcze niżej nad horyzontem południowym, zlewało swą mglistą czerwonawą poświatę na dziewiczą biel śniegu, na błękit lodu i wodnych kanałów, na czerń odsłoniętych tu i ówdzie granitowych zboczy.”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08611",
+        "name": "Lawina",
+        "text": "<b>Odkrycie</b> – Jeśli poziom twojej lokalizacji wynosi 1–4, porusz się do lokalizacji bezpośrednio pod tobą. Następnie wykonaj test [willpower] (X). X to poziom twojej lokalizacji. Jeśli test zakończył się porażką, powtórz ten proces. Jeśli nie poruszyłeś się w wyniku tego efektu, Lawina zyskuje słowo kluczowe Mroczna fala.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08612",
+        "name": "Stojąc na krawędzi",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (3). Jeśli test zakończy się porażką, otrzymaj 2 obrażenia, strać kontrolę nad każdym atutem z cechą [[Ekspedycja]], który kontrolujesz (umieszczając go w twojej lokalizacji), i porusz się do lokalizacji bezpośrednio pod tobą.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08613",
+        "name": "Hipotermia",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (3). Jeśli poziom twojej lokalizacji wynosi 4 lub 5, do tego testu umiejętności odkryj 1 dodatkowy żeton chaosu. Jeśli test zakończy się porażką, dodaj do worka chaosu 1 żeton [frost] albo otrzymujesz 1 punkt przerażenia za każdy punkt, o który test się nie powiódł.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08614",
+        "name": "Zielony steatyt",
+        "subname": "Przeklęta figurka",
+        "text": "Zużywalny (4 ładunki).\n[reaction] Kiedy twój atak zakończy się sukcesem, wydaj 1 ładunek i wyczerp Zielony steatyt: do danego ataku zadajesz +1 obrażenie.",
+        "traits": "Przedmiot. Ekspedycja."
+    },
+    {
+        "code": "08615",
+        "name": "Drewniane sanie",
+        "text": "[action] Wyczerp Drewniane sanie: dowolny badacz w tej lokalizacji przeszukuje 6 wierzchnich kart swojej talii w poszukiwaniu do 3 kart z cechą [[Przedmiot]] lub [[Zapasy]] niebędących osłabieniami i dołącza je zakryte do Drewnianych sań. Potasuj jego talię.\nDopóki Drewniane sanie znajdują się pod kontrolą dowolnego badacza, dołączone do nich zakryte karty mogą zostać zagrane tak, jakby znajdowały się na ręce dowolnego badacza w ich lokalizacji.",
+        "traits": "Przedmiot. Ekspedycja."
+    },
+    {
+        "code": "08616",
+        "name": "Dynamit",
+        "text": "Zużywalny (2 zapasy).\n[action] Wydaj 1 zapasy i wyczerp Dynamit: wybierz twoją lokalizację albo połączoną lokalizację. Zadaj po 3 obrażenia każdemu wrogowi i badaczowi w wybranej lokalizacji.",
+        "traits": "Przedmiot. Ekspedycja."
+    },
+    {
+        "code": "08617",
+        "name": "Miazmatyczny kryształ",
+        "subname": "Dziwny dowód",
+        "text": "Zużywalny (3 ładunki).\n[reaction] Kiedy dowolny badacz w twojej lokalizacji dobierze osłabienie Tekeli-li, wydaj 1 ładunek: dany badacz anuluje efekty danego osłabienia, umieszcza je na spodzie talii Tekeli-li i dobiera 1 kartę.",
+        "traits": "Przedmiot. Relikwia. Ekspedycja."
+    },
+    {
+        "code": "08618",
+        "name": "Próbka minerału",
+        "text": "Zużywalny (3 ładunki).\n[action] Wydaj 1 ładunek: <b>Badanie.</b> Badasz z podstawową umiejętnością [intellect] równą 5. Anuluj każdy odkryty podczas tego testu żeton [frost]. Jeśli test zakończy się sukcesem, odkryj 1 dodatkowy żeton wskazówki w twojej lokalizacji.",
+        "traits": "Przedmiot. Relikwia. Ekspedycja."
+    },
+    {
+        "code": "08619",
+        "name": "Małe radio",
+        "text": "Zużywalny (3 zapasy).\nMożesz aktywować zdolności na atutach z zestawu spotkań <i>Członkowie ekspedycji</i>, które nie znajdują się w grze, ale których nazwy nie są wykreślone w Dzienniku kampanii. Zamiast płacić koszty inne niż [action] danej zdolności, wyczerp Małe radio i wydaj 1 zapasy.",
+        "traits": "Przedmiot. Ekspedycja."
+    },
+    {
+        "code": "08620",
+        "name": "Części zapasowe",
+        "text": "Zużywalny (3 zapasy).\n[fast] Wydaj 1 zapasy i wyczerp Części zapasowe: dodaj 1 zapasy na inny atut w twojej lokalizacji albo wybierz dowolnego badacza w twojej lokalizacji, który zyska 1 żeton zasobu.",
+        "traits": "Przedmiot. Ekspedycja."
+    },
+    {
+        "code": "08621",
+        "name": "Miasto Starszych Istot",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to liczba kluczy, które kontrolujesz.\n[cultist]: –2. Jeśli test zakończy się porażką, umieść 1 kontrolowany przez ciebie klucz na twojej lokalizacji.\n[tablet]: –3. Jeśli podczas tego testu odkryjesz żeton [frost], zamiast tego automatycznie kończy się on porażką.\n[elder_thing]: –4. Jeśli test zakończy się porażką, najbliższy wróg porusza się raz w twoją stronę. Jeśli jest z tobą w zwarciu, atakuje.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to 2 plus liczba kluczy, które kontrolujesz.\n[cultist]: –2. Umieść 1 kontrolowany przez ciebie klucz na twojej lokalizacji.\n[tablet]: –4. Jeśli podczas tego testu odkryjesz żeton [frost], zamiast tego otrzymujesz 1 obrażenie i automatycznie kończy się on porażką.\n[elder_thing]: –5. Jeśli test zakończy się porażką, najbliższy wróg porusza się raz w twoją stronę. Jeśli jest z tobą w zwarciu, atakuje."
+    },
+    {
+        "code": "08622",
+        "name": "Czające się koszmary",
+        "text": "[fast] Wydaj 1 żeton wskazówki podczas twojej tury: podejrzyj odkrytą stronę dowolnego Krajobrazu miejskiego w twojej kolumnie lub rzędzie. (Limit raz na rundę).\n[fast] Wydaj 3 żetony wskazówek podczas twojej tury: porusz się do dowolnej lokalizacji w twojej kolumnie lub rzędzie. (Limit raz na rundę).",
+        "flavor": "Ukryte miasto obcych majaczy przed wami, starożytne i enigmatyczne. Jakie tajemnice – i koszmary – was w nim czekają?",
+        "back_name": "Przebudzone potworności",
+        "back_flavor": "Mury miasta szepczą do was dyskretnie słowami eterycznych pieśni, które choć niezrozumiałe dla ludzkich uszu, brzmią dla was wszystkich w jakiś sposób znajomo. Staracie się z całych sił, aby się od nich odciąć i uwierzyć, że to tylko wasza wyobraźnia, ale nie wszystkim waszym towarzyszom się to udaje...",
+        "back_text": "Przeczytaj <b>Antrakt scenariusza: Oblicze szaleństwa</b> w Księdze kampanii."
+    },
+    {
+        "code": "08623",
+        "name": "Zagłada spod powierzchni",
+        "text": "[fast] Wydaj 1 żeton wskazówki podczas twojej tury: podejrzyj odkrytą stronę dowolnego Krajobrazu miejskiego w twojej kolumnie lub rzędzie. (Limit raz na rundę).\n[fast] Wydaj 3 żetony wskazówek podczas twojej tury: porusz się do dowolnej lokalizacji w twojej kolumnie lub rzędzie. (Limit raz na rundę).",
+        "flavor": "Pod ciemnym lodem leżą uwięzione kolejne obszary miasta, odcięte i zamrożone w czasie. To zaledwie wierzchołek góry lodowej...",
+        "back_name": "Obsesja porażki",
+        "back_flavor": "Wasze myśli stają się zawiłe, splątane w sieci strachu, zmartwień i wątpliwości. Niebezpieczeństwo czai się za każdym rogiem tego obrzydliwego miejsca, ale najgroźniejsze dla was jest rosnące poczucie, że nie powinno was tu być — że powinniście uciekać z tego miejsca i nigdy nie wracać.\nGdy pogoda na zewnątrz jeszcze się pogarsza, kryjecie się w jednej ze względnie bezpiecznych budowli górujących nad miastem. Jest zbyt późno, aby powrócić do obozu. Waszą jedyną nadzieją jest schronienie się w tym obcym miejscu i upewnienie się, że wasza obecność pozostanie niezauważona przez jego mieszkańców, którzy wciąż grasują po ulicach i starożytnych strukturach.",
+        "back_text": "<b>(→Z2)</b>"
+    },
+    {
+        "code": "08624",
+        "name": "Rozległe miasto (w. I)",
+        "text": "[action] Wydaj 2 klucze [elder_thing]: zapamiętaj, że załoga „poznała historię Starszych Istot”.\n[action] Wydaj 2 klucze [tablet]: zapamiętaj, że załoga „odkryła pochodzenie shoggothów”.\n<b>Cel</b> – Jeśli załoga „poznała historię Starszych Istot” i „odkryła pochodzenie shoggothów”, talia postępuje.",
+        "flavor": "To największe odkrycie waszego życia. Raport Dyera był prawdziwy — każdy jego szczegół. Musicie zbadać tę obcą cywilizację, aby dowiedzieć się więcej...",
+        "back_name": "Historia trwająca eony",
+        "back_flavor": "To, czego się dowiedzieliście, jest tak nieprawdopodobne, że aż trudno wam w to uwierzyć. Według malowideł ściennych i znalezionych w obrębie miasta zapisków, „Starsze Istoty” były przybyszami z gwiazd. Skolonizowały Ziemię na długo przed nadejściem ludzkości, osiedlając się na całej jej powierzchni. Głęboko w podziemiach najwyższej góry stworzyli potworne istoty – „shoggothy” – które miały zostać ich sługami. Ale shoggothy zbuntowały się przeciwko swym panom i wkrótce cywilizacja Starszych Istot upadła...\nNagle dochodzi was z oddali głęboki, rozdzierający ryk, który wydaje się dochodzić z miejsca daleko w dole. Nie macie nawet odwagi się zastanawiać, jaki rodzaj potworności mógł wydać tak ohydny dźwięk.",
+        "back_text": "Do talii spotkań należy wtasować stos odrzuconych kart spotkań oraz odłożony na bok zestaw spotkań <i>Shoggothy</i>.\nZnacie drogę do podziemnego miasta. Odkryj Ukryty tunel.\nUmieść odłożonego na bok wroga Gwiezdny koszmar w grze, w Ukrytym tunelu, wyczerpanego."
+    },
+    {
+        "code": "08625",
+        "name": "Rozległe miasto (w. II)",
+        "text": "[action] Wydaj 2 klucze [elder_thing]: zapamiętaj, że załoga „poznała historię Starszych Istot”.\n[action] Wydaj 2 klucze [cultist]: zapamiętaj, że załoga „odkryła ukrytą moc”.\n<b>Cel</b> – Jeśli załoga „poznała historię Starszych Istot” i „odkryła ukrytą moc”, talia postępuje.",
+        "flavor": "To największe odkrycie waszego życia. Raport Dyera był prawdziwy — każdy jego szczegół. Musicie zbadać tę obcą cywilizację, aby dowiedzieć się więcej...",
+        "back_name": "Historia trwająca eony",
+        "back_flavor": "To, czego się dowiedzieliście, jest tak nieprawdopodobne, że aż trudno wam w to uwierzyć. Według malowideł ściennych i znalezionych w obrębie miasta zapisków, „Starsze Istoty” były przybyszami z gwiazd. Skolonizowały Ziemię na długo przed nadejściem ludzkości, osiedlając się na całej jej powierzchni. Głęboko w podziemiach najwyższej góry znaleźli uśpioną, pierwotną moc – tak przerażającą, że musieli zbudować bramę, by zapieczętować ją po drugiej stronie. Ale w końcu udało jej się uciec, a cywilizacja Starszych Istot upadła...\nGłęboko pod ziemią muszą kryć się jeszcze bardziej nieprawdopodobne tajemnice. Musicie poznać prawdę o tej starożytnej mocy, a żeby to zrobić, trzeba znaleźć tajne przejście, które zaprowadzi was głębiej, do samego serca góry.",
+        "back_text": "Do talii spotkań należy wtasować stos odrzuconych kart spotkań oraz odłożony na bok zestaw spotkań <i>Stworzenia w lodzie</i>.\nZnacie drogę do podziemnego miasta. Odkryj Ukryty tunel.\nDodaj 1 żeton [frost] do worka chaosu."
+    },
+    {
+        "code": "08626",
+        "name": "Rozległe miasto (w. III)",
+        "text": "[action] Wydaj 2 klucze [tablet]: zapamiętaj, że załoga „odkryła pochodzenie shoggothów”.\n[action] Wydaj 2 klucze [cultist]: zapamiętaj, że załoga „odkryła ukrytą moc”.\n<b>Cel</b> – Jeśli załoga „odkryła pochodzenie shoggothów” i „odkryła ukrytą moc”, talia postępuje.",
+        "flavor": "To największe odkrycie waszego życia. Raport Dyera był prawdziwy — każdy jego szczegół. Musicie zbadać tę obcą cywilizację, aby dowiedzieć się więcej...",
+        "back_name": "Historia trwająca eony",
+        "back_flavor": "To, czego się dowiedzieliście, jest tak nieprawdopodobne, że aż trudno wam w to uwierzyć. Według malowideł ściennych i znalezionych w obrębie miasta zapisków, stworzono rasę potwornych istot znanych jako „shoggothy”, które miały służyć panom tego miasta. Shoggothy zostały zesłane głęboko w podziemia najwyższej góry, gdzie miały zbudować bramę, aby uwięzić jakąś uśpioną, pierwotną moc – coś tak przerażającego, że obawiali się tego nawet władcy shoggothów. Ale shoggothy zbuntowały się przeciwko nim i pozwoliły, aby pieczęć bramy rozpadła się, co doprowadziło do upadku starożytnej cywilizacji Starszych Istot...\nNagle dochodzi was z oddali głęboki, rozdzierający ryk, który wydaje się dochodzić z miejsca daleko w dole. Nie macie nawet odwagi się zastanawiać, jaki rodzaj potworności mógł wydać tak ohydny dźwięk.",
+        "back_text": "Do talii spotkań należy wtasować stos odrzuconych kart spotkań oraz odłożony na bok zestaw spotkań <i>Shoggothy</i>.\nZnacie drogę do podziemnego miasta. Odkryj Ukryty tunel.\nW kolejności graczy każdy badacz dobiera 1 kartę z wierzchu talii spotkań."
+    },
+    {
+        "code": "08627",
+        "name": "W poszukiwaniu nieznanego (w. I)",
+        "text": "[action] Wydaj 2 klucze [cultist]: każdy badacz może wyleczyć 1 obrażenie, 1 punkt przerażenia i 1 punkt traumy.\n<b>Cel</b> – Jeśli każdy niepokonany badacz znajduje się w Ukrytym tunelu i na Ukrytym tunelu nie ma żadnych żetonów wskazówek, talia postępuje.",
+        "flavor": "Gdzieś pośród tej rozległej sieci lodowych ulic i cyklopowych budowli leży starożytna brama prowadząca do podziemnego miasta pod wielką górą. Musicie ją znaleźć, jeśli chcecie dowiedzieć się czegoś więcej...",
+        "back_name": "Do podziemnego miasta",
+        "back_flavor": "Ścieżka prowadzi do labiryntu ciemnych, zdradzieckich tuneli. Cokolwiek wydarzy się dalej, wasza wyczerpująca podróż dobiega wreszcie końca. Biorąc głęboki oddech, zbieracie się na odwagę i zanurzacie się w głąb góry.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08628",
+        "name": "W poszukiwaniu nieznanego (w. II)",
+        "text": "[action] Wydaj 2 klucze [tablet]: każdy badacz przeszukuje swoją talię w poszukiwaniu każdego osłabienia Tekeli-li, wtasowuje każde z nich do talii Tekeli-li, po czym tasuje swoją talię.\n<b>Cel</b> – Jeśli każdy niepokonany badacz znajduje się w Ukrytym tunelu i na Ukrytym tunelu nie ma żadnych żetonów wskazówek, talia postępuje.",
+        "flavor": "Gdzieś pośród tej rozległej sieci lodowych ulic i cyklopowych budowli leży starożytna brama prowadząca do podziemnego miasta pod wielką górą. Musicie ją znaleźć, jeśli chcecie dowiedzieć się czegoś więcej...",
+        "back_name": "Do podziemnego miasta",
+        "back_flavor": "Ścieżka prowadzi do labiryntu ciemnych, zdradzieckich tuneli. Cokolwiek wydarzy się dalej, wasza wyczerpująca podróż dobiega wreszcie końca. Biorąc głęboki oddech, zbieracie się na odwagę i zanurzacie się w głąb góry.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08629",
+        "name": "W poszukiwaniu nieznanego (w. III)",
+        "text": "<b>Wymuszony</b> – Kiedy wróg z cechą [[Shoggoth]] lub [[Elitarny]] wejdzie do dowolnej lokalizacji: pokonaj każdego wroga z cechą [[Starsza Istota]] w danej lokalizacji.\n[action] Wydaj 2 klucze [elder_thing]: usuń każdy żeton [elder_thing] z worka chaosu.\n<b>Cel</b> – Jeśli każdy niepokonany badacz znajduje się w Ukrytym tunelu i na Ukrytym tunelu nie ma żadnych żetonów wskazówek, talia postępuje.",
+        "flavor": "Gdzieś pośród tej rozległej sieci lodowych ulic i cyklopowych budowli leży starożytna brama prowadząca do podziemnego miasta pod wielką górą. Musicie ją znaleźć, jeśli chcecie dowiedzieć się czegoś więcej...",
+        "back_name": "Do podziemnego miasta",
+        "back_flavor": "Ścieżka prowadzi do labiryntu ciemnych, zdradzieckich tuneli. Cokolwiek wydarzy się dalej, wasza wyczerpująca podróż dobiega wreszcie końca. Biorąc głęboki oddech, zbieracie się na odwagę i zanurzacie się w głąb góry.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08630",
+        "name": "Ukryty tunel",
+        "subname": "Wejście do głębin",
+        "text": "Żetony wskazówek znajdujące się na Ukrytym tunelu nie mogą być odkrywane ani poruszane do innych lokalizacji.\n[action]: Wykonaj test wybranej przez ciebie umiejętności (4). Możesz wydać klucz [skull], aby do tego testu dostać +5 do wartości umiejętności. Jeśli test zakończy się sukcesem, odłóż 1 żeton wskazówki z Ukrytego tunelu do puli żetonów (zamiast tego 2 żetony wskazówek, jeśli wydasz klucz [skull]).",
+        "traits": "Miasto.",
+        "back_flavor": "„...pod wpływem oględzin schyłkowych rzeźb zmieniliśmy nasze najbliższe plany. Chodziło oczywiście o zbadanie wydrążonych traktów wiodących w mrok podziemnego świata…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Przejście do podziemnego miasta jest ukryte. Nie możesz wejść do Ukrytego tunelu."
+    },
+    {
+        "code": "08631",
+        "name": "Starożytne planetarium",
+        "text": "[action] Wydaj 2 klucze „0”: do końca kampanii dodaj 1 z wydanych kluczy „0” do worka chaosu <i>(jako żeton chaosu)</i>. Zanotuj w Dzienniku kampanii, że <i>załoga sfotografowała mapy astronomiczne.</i>",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08632",
+        "name": "Kamienny most",
+        "text": "[action]: Wykonaj test [combat] (4) lub [agility] (4). Jeśli test zakończy się sukcesem, odkryj 1 żeton wskazówki z Kamiennego mostu.\n[action]: Porusz się na inną lokalizację Kamienny most.",
+        "flavor": "„Wszystkie te niezdrowe budowle pospinane były – jak mi się zdawało – siecią rurowatych mostów przerzuconych na zawrotnych wysokościach...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08633",
+        "name": "Cylindryczna wieża",
+        "text": "[action] Wydaj 2 klucze „–2”: dobierz 2 karty, zyskaj 2 żetony zasobów i usuń 2 żetony [frost] z worka chaosu. Zanotuj w Dzienniku kampanii, że <i>załoga zbadała rzeźbienia na ścianach.</i>",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08634",
+        "name": "Zawiła komnata",
+        "text": "Za każdym razem, kiedy podczas testu umiejętności w tej lokalizacji zostanie odkryty żeton chaosu, podwój jego modyfikator, jeśli klucz pasujący do danego żetonu chaosu znajduje się w tej lokalizacji lub jest pod kontrolą dowolnego badacza w tej lokalizacji.",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08635",
+        "name": "Sala z mapą",
+        "text": "[action] Wydaj 2 klucze „–3”: wybierz 3 lokalizacje inne niż Ukryty tunel i odkryj je. Odkryj 1 żeton wskazówki z każdej z danych lokalizacji. Zanotuj w Dzienniku kampanii, że <i>załoga odczytała mapę.</i>",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08636",
+        "name": "Odkryty wał ochronny",
+        "text": "[action] Wydaj 2 klucze „–1”: usuń 1 żeton zagłady z tajemnicy albo wybierz i odrzuć z gry 1 nie-[[Elitarnego]] wroga lub kartę podstępu. Zanotuj w Dzienniku kampanii, że <i>załoga odkryła starożytną kryptę.</i>",
+        "flavor": "„... dalej wznosił się na wysokość dziesięciu, może jedenastu stóp olbrzymi, pozbawiony stropu bastion o kompletnie zachowanym pięcioramiennym obrysie”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08637",
+        "name": "Zrujnowane ulice",
+        "text": "<b>Wymuszony</b> – Po tym, jak podczas testu umiejętności na Zrujnowanych ulicach odkryjesz 1 lub więcej żetonów [frost]: otrzymujesz 1 obrażenie.\n[reaction] Po tym, jak odkryjesz ostatni żeton wskazówki ze Zrujnowanych ulic: odkryj 1 żeton wskazówki z połączonej lokalizacji.",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08638",
+        "name": "Cyklopowe iglice",
+        "text": "[action]: Porusz 1 klucz znajdujący się na innej lokalizacji w tym rzędzie na Cyklopowe iglice. (Limit grupowy raz na grę).",
+        "flavor": "„Zdarzały się kompozycje stożków i piramid, stojące samotnie bądź też na szczytach innych form – walców, sześcianów lub kolejnych, płaskich i ściętych stożków i piramid; gdzieniegdzie wystrzelały w górę osobliwe, bo pięciorne zgrupowania wieżyc smukłych niczym igły”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08639",
+        "name": "Pogrążone w śniegach przejście",
+        "text": "[action]: Porusz 1 żeton wskazówki z tej lokalizacji do dowolnej nieodkrytej lokalizacji w tej kolumnie lub rzędzie.",
+        "flavor": "„Czyżby jego nienazwani mieszkańcy przewidzieli nadejście zlodowacenia i pospołu udali się na poszukiwanie mniej zagrożonego siedliska?”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08640",
+        "name": "Świątynia Starszych Istot",
+        "text": "<b>Wymuszony</b> – Po tym, jak podczas testu umiejętności w tej lokalizacji odkryjesz 1 lub więcej żetonów [frost]: otrzymujesz 1 punkt przerażenia.\n[action] Jeśli na Świątyni Starszych Istot nie ma żadnych żetonów wskazówek: wybierz 2 lokalizacje, na których znajdują się klucze. Zamień miejscami każdy klucz na danych lokalizacjach. (Limit grupowy raz na grę).",
+        "traits": "Miasto.",
+        "back_name": "Krajobraz miejski",
+        "back_flavor": "„W tej jednak chwili nasze rozsądne założenia zostały nieodwołalnie zakwestionowane, albowiem cyklopowy labirynt prostokątnych, okrągłych i spiczastych bloków miał właściwości, których rozumnie wyjaśnić się nie dało. Ponad wszelką wątpliwość mieliśmy przed sobą owo bluźniercze miasto z mirażu, tyle że już w obiektywnej, niezaprzeczalnie realnej postaci”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08641",
+        "name": "Gwiezdny koszmar",
+        "subname": "Zguba Starszych Istot",
+        "text": "Łowca. Masywny.\nGwiezdny koszmar dostaje +3 [per_investigator] wytrzymałości.\nDopóki Gwiezdny koszmar jest przygotowany, badacze w jego lokalizacji nie mogą wydawać kluczy ani przejmować nad nimi kontroli.",
+        "traits": "Potwór. Złuda. Elitarny."
+    },
+    {
+        "code": "08642",
+        "name": "Łagodna Starsza Istota",
+        "text": "<b>Rozstawienie</b> – Dowolna pusta lokalizacja.\nŁagodna Starsza Istota wchodzi do gry z 1 żetonem zagłady na niej.\n<b>Wymuszony</b> – Kiedy Łagodna Starsza Istota zostanie pokonana: umieść 1 żeton zagłady na tajemnicy.\n[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] (3). Jeśli test zakończy się sukcesem, usuń Łagodną Starszą Istotę z gry.",
+        "traits": "Potwór. Starsza Istota."
+    },
+    {
+        "code": "08643",
+        "name": "Przebudzona Starsza Istota",
+        "text": "Łowca.\n<b>Wymuszony</b> – Kiedy ten wróg wchodzi z tobą w zwarcie: umieść na nim dowolny klucz, który kontrolujesz. Kiedy opuszcza grę, umieść dany klucz na jego lokalizacji.\n<b>Wymuszony</b> – Kiedy badacz w lokalizacji tego wroga przejmuje kontrolę nad kluczem: ten wróg przygotowuje się, wchodzi w zwarcie z danym badaczem i atakuje go.",
+        "traits": "Potwór. Starsza Istota."
+    },
+    {
+        "code": "08644",
+        "name": "Przebłyski prawdy",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (2). Zwiększ trudność tego testu o 1 za każdy klucz znajdujący się na twojej lokalizacji lub pod twoją kontrolą. Jeśli test zakończy się porażką, otrzymujesz 2 punkty przerażenia (zamiast tego 3 punkty przerażenia, jeśli test zakończy się porażką o 3 lub więcej).",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "08645",
+        "name": "Popadając w ruinę",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (3). Podczas tego testu, jeśli odkryjesz żeton chaosu, który odpowiada kluczowi znajdującemu się na twojej lokalizacji lub pod kontrolą dowolnego badacza w twojej lokalizacji, twój test automatycznie kończy się porażką. Za każdy punkt, o który test się nie powiódł (porażka), otrzymujesz 1 obrażenie.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08646",
+        "name": "Odmrożenie",
+        "text": "<b>Odkrycie</b> – Umieść Odmrożenie w grze, w twoim obszarze zagrożenia.\nOdmrożenie może zostać wyleczone tak, jakby było pojedynczym obrażeniem na twojej karcie badacza <i>(jeśli zostało wyleczone, odrzuć je)</i>.\n<b>Wymuszony</b> – Kiedy podczas testu umiejętności odkryjesz żeton [frost]: musisz otrzymać 1 obrażenie albo ten test automatycznie kończy się porażką. (Limit raz na test).",
+        "traits": "Uraz."
+    },
+    {
+        "code": "08647",
+        "name": "Opętany",
+        "text": "<b>Odkrycie</b> – Umieść Opętanego w grze, w twoim obszarze zagrożenia.\nOpętany może zostać wyleczony tak, jakby był pojedynczym punktem przerażenia na twojej karcie badacza <i>(jeśli został wyleczony, odrzuć go)</i>.\n<b>Wymuszony</b> – Kiedy podczas testu umiejętności odkryjesz żeton [frost]: musisz otrzymać 1 punkt przerażenia albo ten test automatycznie kończy się porażką. (Limit raz na test).",
+        "traits": "Szaleństwo."
+    },
+    {
+        "code": "08648",
+        "name": "Serce szaleństwa",
+        "text": "Łatwy / Standardowy\n[skull]: –1 (zamiast tego –3, jeśli w twojej lokalizacji znajduje się wróg z cechą [[Przedwieczny]]).\n[cultist]: –1. Jeśli w twojej lokalizacji znajduje się pieczęć lub jeśli twoja lokalizacja to Pylon mgły, zamiast tego traktuj ten żeton jak żeton [frost].\n[tablet]: –3. Jeśli test zakończy się porażką, dobierz wierzchnią kartę z talii Tekeli-li.\n[elder_thing]: –4. Jeśli test zakończy się porażką o 3 lub więcej, umieść 1 żeton zagłady na obecnej tajemnicy. Ten efekt może spowodować postęp aktualnej tajemnicy.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –2 (zamiast tego –4, jeśli w twojej lokalizacji znajduje się wróg z cechą [[Przedwieczny]]).\n[cultist]: –1. Jeśli w twojej lokalizacji znajduje się pieczęć lub jeśli twoja lokalizacja to Pylon mgły, traktuj ten żeton jako żeton [frost] w dodatku do jego modyfikatora.\n[tablet]: –3. Dobierz wierzchnią kartę z talii Tekeli-li.\n[elder_thing]: –5. Jeśli test zakończy się porażką o 3 lub więcej, umieść 1 żeton zagłady na obecnej tajemnicy. Ten efekt może spowodować postęp aktualnej tajemnicy."
+    },
+    {
+        "code": "08649",
+        "name": "Brama Y'quaa",
+        "subname": "Pierwotna pieczęć",
+        "text": "[action]: Umieść aktywną pieczęć, którą kontrolujesz, na Bramie Y'quaa.\n[action]: <b>Rezygnacja.</b> Wycofujesz się, mając nadzieję, że zrobiłeś wystarczająco, aby zapieczętować po drugiej stronie bramy cokolwiek się tam znajduje. (Jeśli kontrolujesz 1 lub więcej pieczęci, możesz zachować nad nimi kontrolę).",
+        "traits": "Ruiny.",
+        "back_flavor": "— czarna czeluść — rzeźbiony wrąb — protoshoggothy — pięciowymiarowe bryły bez okien — nieopisany cylinder — starszy pharos — pierwotna biała galareta — skrzydła — oczy w ciemności — drabina na księżyc — najpierwszy — wieczny — nieśmiertelny —",
+        "back_text": "Starożytną bramę blokuje ściana kłębiących się miazmatów. Badacze i wrogowie nie mogą wejść do Bramy Y'quaa. Do Bramy Y'quaa nie mogą zostać dołączone karty."
+    },
+    {
+        "code": "08650",
+        "name": "Komin geotermalny",
+        "text": "[action] Jeśli kontrolujesz pieczęć [seal_a]: wykonaj test [combat] (3). Jeśli twój test zakończy się sukcesem, badacze w Kominie geotermalnym wydają, jako grupa, 1 [per_investigator] żetonów wskazówek, aby aktywować pieczęć [seal_a]. Następnie usuń 1 żeton [frost] z worka chaosu.",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08651",
+        "name": "Zapomniana świątynia",
+        "text": "[action] Jeśli kontrolujesz pieczęć [seal_c]: wykonaj test [willpower] (3). Jeśli twój test zakończy się sukcesem, badacze w Zapomnianej świątyni wydają, jako grupa, 1 [per_investigator] żetonów wskazówek, aby aktywować pieczęć [seal_c]. Następnie podejrzyj odkrytą stronę każdej nieodkrytej lokalizacji w tym samym promieniu co Zapomniana świątynia.",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08652",
+        "name": "Biblioteka Kós",
+        "text": "[action] Jeśli kontrolujesz pieczęć [seal_b]: wykonaj test [intellect] (3). Jeśli twój test zakończy się sukcesem, badacze w Bibliotece Kós wydają, jako grupa, 1 [per_investigator] żetonów wskazówek, aby aktywować pieczęć [seal_b]. Następnie podejrzyj odkrytą stronę każdej nieodkrytej lokalizacji w tym samym pierścieniu co Biblioteka Kós.",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08653",
+        "name": "Sadzawka protoplazmy",
+        "text": "[action] Jeśli kontrolujesz pieczęć [seal_d]: wykonaj test [agility] (3). Jeśli twój test zakończy się sukcesem, badacze w Sadzawce protoplazmy wydają, jako grupa, 1 [per_investigator] żetonów wskazówek, aby aktywować pieczęć [seal_d]. Następnie zadaj 2 obrażenia każdemu wrogowi w grze.",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08654",
+        "name": "Sala mrocznego morza",
+        "text": "[action] Jeśli kontrolujesz pieczęć [seal_e], badacze w Sali mrocznego morza jako grupa wydają 1 [per_investigator] żetonów wskazówek i odrzucają 2 [per_investigator] kart ze swoich rąk: aktywuj pieczęć [seal_e].",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08655",
+        "name": "Podmorska sieć",
+        "text": "Traktuj modyfikator pierwszego żetonu [frost] odkrytego podczas każdego testu umiejętności w Podmorskiej sieci jako –3 (zamiast –1). (Limit raz na rundę).",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08656",
+        "name": "Zasklepiony korytarz",
+        "text": "[fast]: Wybierz inny Zasklepiony korytarz i wykonaj test [agility] (X). X to liczba lokalizacji, o które dany Zasklepiony korytarz jest oddalony od tego. Jeśli test zakończy się sukcesem, porusz się tam. (Limit raz na rundę).",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08657",
+        "name": "Pierwotny koszmar",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (2). Ten test dostaje +1 do trudności za każdą lokalizację, o którą jesteś oddalony od Bramy Y’quaa. Jeśli test zakończy się porażką, otrzymujesz 2 punkty przerażenia.",
+        "flavor": "„Znaleźliśmy się wszak w miejscu tchnącym śmiertelną pustotą, w swej zatrważającej pradawności zdolnym wstrząsnąć bodaj każdą wrażliwą duszą...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "08658",
+        "name": "Korzenie Ziemi",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (2). Ten test dostaje +1 do trudności za każdą lokalizację, o którą jesteś oddalony od Bramy Y’quaa. Jeśli test zakończy się porażką, otrzymujesz 2 obrażenia.",
+        "flavor": "„Otóż istoty, które w epoce dinozaurów wybudowały i zamieszkiwały te zatrważające gmachy, bynajmniej nie były dinozaurami. Były czymś o wiele gorszym”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08659",
+        "name": "Bijące serce",
+        "text": "<b>Wymuszony</b> – Jeśli 2 lub więcej aktywnych pieczęci jest kontrolowanych przez badaczy w tej samej lokalizacji: ukryta wewnątrz pieczęci energia łączy się ze sobą, a zapoczątkowana reakcja łańcuchowa uruchamia detonację elektrostatyczną, która niszczy całe życie na Ziemi. <b>(→Z3)</b>",
+        "flavor": "Spod bramy rozchodzi się pięć ciemnych ścieżek prowadzących przez lodowate jaskinie i wzdłuż zasklepionych korytarzy z gładkiego, czarnego kamienia. Cichy strach wypełnia starożytną, uśpioną strukturę.",
+        "back_name": "Niepoznawalny koniec",
+        "back_flavor": "Mroczna, pierwotna energia sączy się ze ścian – te same miazmaty, które śledzą każdy wasz krok podczas tej przeklętej podróży. Stajecie w miejscu i wycofujecie się. Widzieliście wiele ohydnych kształtów, jakie może przyjąć. Wspomnienia, które wywołuje w waszych umysłach – nikczemne i jaskrawe. Ale nie każdy potrafi dostrzec prawdziwą naturę mirażu...",
+        "back_text": "Przeczytaj <b>Antrakt scenariusza: Czara goryczy</b> w Księdze kampanii."
+    },
+    {
+        "code": "08660",
+        "name": "Zew miazmatu",
+        "text": "<b>Wymuszony</b> – Jeśli 2 lub więcej aktywnych pieczęci jest kontrolowanych przez badaczy w tej samej lokalizacji: ukryta wewnątrz pieczęci energia łączy się ze sobą, a zapoczątkowana reakcja łańcuchowa uruchamia detonację elektrostatyczną, która niszczy całe życie na Ziemi. <b>(→Z3)</b>",
+        "flavor": "Przerażające szepty i kapiący, atramentowy miazmat przenikają do tych niegdyś spokojnych ruin. Coś zza tych murów próbuje was dosięgnąć. Coś was wzywa.",
+        "back_name": "Niekontrolowana siła",
+        "back_flavor": "Pieczęcie pulsują niebezpieczną energią elektrostatyczną, wypełniając lodowate komnaty jasnoniebieskim światłem. Szybko umieszczacie je na właściwych miejscach, z trudem powstrzymując drzemiącą w nich moc.",
+        "back_text": "Sprawdź pieczęcie kontrolowane przez każdego badacza (jeśli żadna pieczęć nie jest kontrolowana przez badacza, pomiń tę część).\nBadacz, który kontroluje pieczęć [seal_a], otrzymuje 1 obrażenie (zamiast tego 2, jeśli pieczęć jest aktywna).\nBadacz, który kontroluje pieczęć [seal_b], odrzuca 2 losowe karty ze swojej ręki (zamiast tego 4, jeśli pieczęć jest aktywna).\nBadacz, który kontroluje pieczęć [seal_c], otrzymuje 1 punkt przerażenia (zamiast tego 2, jeśli pieczęć jest aktywna).\nBadacz, który kontroluje pieczęć [seal_d], traci 1 akcję (zamiast tego 2, jeśli pieczęć jest aktywna).\nBadacz, który kontroluje pieczęć [seal_e], traci 3 żetony zasobów (zamiast tego 6, jeśli pieczęć jest aktywna)."
+    },
+    {
+        "code": "08661",
+        "name": "Zew szaleństwa",
+        "text": "<b>Wymuszony</b> – Jeśli 2 lub więcej aktywnych pieczęci jest kontrolowanych przez badaczy w tej samej lokalizacji: ukryta wewnątrz pieczęci energia łączy się ze sobą, a zapoczątkowana reakcja łańcuchowa uruchamia detonację elektrostatyczną, która niszczy całe życie na Ziemi. <b>(→Z3)</b>",
+        "flavor": "Coś po drugiej stronie bramy porusza się. Cokolwiek was woła, słyszy każde wasze słowo, każdy wasz krok. Wie o waszej obecności, zna wasze marzenia i wasze lęki. I pragnie być wolne.",
+        "back_name": "Nieczyste przestrzenie",
+        "back_flavor": "Zanim udaje wam się znaleźć i umiejscowić wszystkie pięć pieczęci, jaskiniowe sale wypełnia potworny hałas, a atramentowe, pryzmatyczne miazmaty zaczynają sączyć się z każdego centymetra ścian i sufitu. Falująca, pełznąca w waszą stronę maź i unosząca się dookoła czarna mgła blokują wam wszystkie możliwe drogi ucieczki poza tą, którą tu przyszliście. Biegniecie z powrotem do bramy, aby uciec lub znaleźć inną drogę, ale nim docieracie do potężnych drzwi, jest już za późno.",
+        "back_text": "Każdy pozostały badacz zostaje pokonany i musi otrzymać 1 traumę psychiczną albo wtasować do swojej talii 3 wierzchnie karty z talii Tekeli-li."
+    },
+    {
+        "code": "08662",
+        "name": "Uśpienie",
+        "text": "<b>Cel</b> – Jeśli na Bramie Y’quaa zostanie umieszczona aktywna pieczęć, talia postępuje.",
+        "flavor": "Postanowiliście zbadać resztę tego przedpotopowego kompleksu, aby odnaleźć urządzenia, które będą pasować do tych dziwnych drzwi.",
+        "back_name": "Pierwsza z pięciu",
+        "back_flavor": "Kiedy tylko ustawiacie pieczęć na właściwym miejscu, słyszycie kliknięcie i zakleszcza się ona w drzwiach. Energia przechowywana w pieczęciach rozprzestrzenia się, płynąc kanałami i rowkami wzdłuż drzwi i oświetlając całą komorę niesamowitym blaskiem. Być może, jeśli uda wam się aktywować i umiejscowić pozostałe cztery pieczęci, położycie kres temu szaleństwu.",
+        "back_text": "Sprawdź, która pieczęć została właśnie umieszczona <i>(nie usuwaj jej)</i>.\nJeśli była to pieczęć [seal_a], badacz, który ją umieścił, leczy 1 obrażenie.\nJeśli była to pieczęć [seal_b], badacz, który ją umieścił, dobiera 2 karty.\nJeśli była to pieczęć [seal_c], badacz, który ją umieścił, leczy 1 punkt przerażenia.\nJeśli była to pieczęć [seal_d], badacz, który ją umieścił, może wykonać w tej turze dodatkową akcję.\nJeśli była to pieczęć [seal_e], badacz, który ją umieścił, zyskuje 3 żetony zasobów."
+    },
+    {
+        "code": "08663",
+        "name": "Wielka pieczęć",
+        "text": "<b>Cel</b> – Umieść jak najwięcej aktywnych pieczęci na Bramie Y’quaa, zanim tajemnicza istota po jej drugiej stronie ucieknie. Jeśli wszystkie 5 pieczęci zostanie umieszczonych, talia postępuje.",
+        "flavor": "Umieszczenie pierwszej z pięciu pieczęci przebudziło dziwną moc w całej bazie. Wierzycie, że jeśli uda wam się znaleźć i aktywować pozostałe pieczęci, pomogą one w powstrzymaniu istoty, która mieszka po drugiej stronie tej bramy...",
+        "back_name": "Ostatnia pieczęć",
+        "back_flavor": "Ostatnia pieczęć zatrzaskuje się na swoim miejscu. Z cichym brzęczeniem, moc przepływa przez całą bazę. Osadzone w suficie małe kule zaczynają świecić, jedna po drugiej. Uświadamiacie sobie, że to sanktuarium jest o wiele bardziej zaawansowane, niż potraficie sobie wyobrazić.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "08664",
+        "name": "Lodowcowa grota",
+        "text": "<b>Wymuszony</b> – Po tym, jak Lodowcowa grota zostanie odkryta: umieść na niej uśpioną pieczęć [seal_a].\n[action]: Wykonaj test [combat] (2), aby roztrzaskać lód. Jeśli twój test zakończy się sukcesem, badacze w Lodowcowej grocie mogą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek, abyś mógł przejąć kontrolę nad znajdującą się na niej pieczęcią.",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08665",
+        "name": "Rzeźbiona krypta",
+        "text": "<b>Wymuszony</b> – Po tym, jak Rzeźbiona krypta zostanie odkryta: umieść na niej uśpioną pieczęć [seal_b].\n[action]: Wykonaj test [intellect] (2), aby odszyfrować teksty obcych. Jeśli twój test zakończy się sukcesem, badacze w Rzeźbionej krypcie mogą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek, abyś mógł przejąć kontrolę nad znajdującą się na niej pieczęcią.",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08666",
+        "name": "Podziemny ołtarz",
+        "text": "<b>Wymuszony</b> – Po tym, jak Podziemny ołtarz zostanie odkryty: umieść na nim uśpioną pieczęć [seal_c].\n[action]: Wykonaj test [willpower] (2), aby przełamać pradawny krąg. Jeśli twój test zakończy się sukcesem, badacze w Podziemnym ołtarzu mogą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek, abyś mógł przejąć kontrolę nad znajdującą się na nim pieczęcią.",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08667",
+        "name": "Ociekające mazią tunele",
+        "text": "<b>Wymuszony</b> – Po tym, jak Ociekające mazią tunele zostaną odkryte: umieść na nich uśpioną pieczęć [seal_d].\n[action]: Wykonaj test [agility] (2), aby przeciąć zastygłą maź. Jeśli twój test zakończy się sukcesem, badacze w Ociekających mazią tunelach mogą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek, abyś mógł przejąć kontrolę nad znajdującą się na nich pieczęcią.",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08668",
+        "name": "Wapienna pieczara",
+        "text": "<b>Wymuszony</b> – Po tym, jak Wapienna pieczara zostanie odkryta: umieść na niej uśpioną pieczęć [seal_e].\n[action] Badacze w Wapiennej pieczarze wydają, jako grupa, 1 [per_investigator] żetonów wskazówek i 3 [per_investigator] żetonów zasobów: przejmij kontrolę nad pieczęcią na Wapiennej pieczarze.",
+        "traits": "Ruiny.",
+        "back_name": "Starożytna baza",
+        "back_flavor": "„Niektóre otwory musiały z kolei mieć związek z przedstawionymi na wielu płaskorzeźbach instalacjami mechanicznymi służącymi do oświetlania wnętrz, ogrzewania i tym podobnych działań. Sufity były przeważnie gładkie; gdzieniegdzie tylko zachowały się resztki kasetonów wykonanych z zielonego steatytu lub innych materiałów”.\n– H. P. Lovecraft, „W górach szaleństwa”"
+    },
+    {
+        "code": "08669",
+        "name": "Masa protoplazmy",
+        "text": "Łowca.\n<b>Rozstawienie</b> – Lokalizacja najdalsza od ciebie na zewnętrznym pierścieniu.\n<b>Polowanie</b> – Tylko najbliższy badacz z pieczęcią.\n<b>Wymuszony</b> – Kiedy kończy się faza wrogów, jeśli dowolny badacz kontroluje aktywną pieczęć: Masa protoplazmy przygotowuje się i ponownie rozpatruje fazę wrogów <i>(drugi raz rozpatruje swoje słowo kluczowe Łowca i atakuje)</i>. (Limit raz na fazę).",
+        "traits": "Potwór. Shoggoth."
+    },
+    {
+        "code": "08670",
+        "name": "Wyładowanie elektrostatyczne",
+        "text": "Mroczna fala.\n<b>Odkrycie</b> – Każdy badacz w tej samej lokalizacji co dowolna pieczęć otrzymuje 1 punkt przerażenia oraz 1 obrażenie, jeśli dana pieczęć jest aktywna.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08671",
+        "name": "Pieczęć słabnie",
+        "flavor": "Miazmat całkowicie pochłonął tę część bazy. Ściany i sufit ociekają polichromatycznym śluzem, polarna mgła unosi się pośród korytarzy, a powietrze mieni się niematerialnie niczym miraż. Jaka moc może sprawić coś takiego? I co możecie zrobić, aby ją zniszczyć?",
+        "back_name": "Wyłania się...",
+        "back_flavor": "Z nienazwanych głębin w samym sercu Ziemi wyłania się prawdziwa forma miazmatu. To bezkształtna istota, byt składający się z wirującej mgły i gnijącej posoki, która krzyczy, szepcze, czołga się i lata. Sączy się przez ściany i ze szczelin lodu; jest wszędzie; jest wszystkim.",
+        "back_text": "Rozstaw 1 odłożonego na bok wroga Nienazwane szaleństwo w lokalizacji Pylon mgły najbliższej dowolnego badacza.\n<b><hr>Sprawdź Dziennik kampanii. Jeśli <i>prawda o mirażu jest poza waszym zasięgiem:</i></b>\n<blockquote><i>Wpatrujecie się w osłupieniu w ohydną fantasmagorię. Powietrze mieni się jak ze snu dookoła tej przeklętej formy, będącej niekończącym się splotem kłębiących się koszmarów i wspomnień. Już sam jej widok sprawia, że tracicie grunt pod nogami. To ostateczna prawda. Rzeczywistość stała się mirażem.</i></blockquote>\nKażdy badacz przeszukuje swoją talię w poszukiwaniu każdej kopii Tekeli-li i dobiera je pojedynczo w losowej kolejności, nie umieszczając ich na spodzie talii Tekeli-li. Po ich rozpatrzeniu wtasowuje każdą z nich z powrotem do talii jej posiadacza."
+    },
+    {
+        "code": "08672",
+        "name": "To, Co Nie Posiada Imienia",
+        "text": "<b>Wymuszony</b> – Kiedy 1 lub więcej żetonów zagłady miałoby zostać umieszczonych w grze, jeśli jakieś kopie Nienazwanego szaleństwa są jeszcze odłożone na bok poza grę: zamiast tego rozstaw 1 odłożoną na bok kopię Nienazwanego szaleństwa w lokalizacji najbliższej badacza bez kopii danego wroga, która jest połączona z lokalizacją z kopią danego wroga.\n<b>Cel</b> – Koniec rundy, jeśli wszystkie 15 kopii Nienazwanego szaleństwa jest w grze i nie każdy Pylon mgły został zburzony, ta tajemnica postępuje.",
+        "flavor": "Tekeli-li Tekeli-li! Tekeli-li! Tekeli-li! Tekeli-li! Tekeli-li! Tekeli-li! Tekeli-li! Tekeli-li! Tekeli-li!",
+        "back_name": "Upadek góry",
+        "back_flavor": "Jest już za późno. Nie jesteście w stanie powstrzymać stworzenia, które mieszka pod górą. Jedyne, na co możecie teraz mieć nadzieję, to że uda wam się ocalić własne życie.",
+        "back_text": "Za każdy Pylon mgły, który został zburzony, odłóż na bok 3 kopie Nienazwanego szaleństwa.\nKażdy badacz traci wszystkie swoje żetony wskazówek.\nUsuń z gry każdą lokalizację z wyjątkiem Bramy Y’quaa. Badacze i kopie Nienazwanego szaleństwa nie zostają pokonani w wyniku tego efektu. Odrzuć wszystkie inne karty znajdujące się w danych lokalizacjach.\nUmieść 4 odłożone na bok lokalizacje Tytaniczna pochylnia w grze, w prostej linii na prawo od Bramy Y’quaa. Umieść odłożoną na bok lokalizację Ukryty tunel w grze, po prawej stronie ostatniej po prawej Tytanicznej pochylni. Umieść każdego badacza i każdą pozostałą kopię Nienazwanego szaleństwa w grze, na Tytanicznej pochylni znajdującej się najbardziej na lewo.\nUsuń z gry talię aktów i spowoduj postęp do odłożonego na bok Ostatniego mirażu. Jest to zarówno obecny akt, jak i obecna tajemnica."
+    },
+    {
+        "code": "08673",
+        "name": "Burzenie pylonów",
+        "text": "Każdy odkryty Pylon mgły może być atakowany tak, jakby był wrogiem. Jego wartość walki jest równa jego wartości zasłony, a jego wartość wytrzymałości jest równa jego wartości wskazówek. Dopóki nie posiada żadnej pozostałej wytrzymałości, jest zburzony <i>(pozostaje w grze)</i>.\n[reaction] Kiedy odkryjesz 1 lub więcej żetonów wskazówek na Pylonie mgły, wydaj dane żetony wskazówek: zadaj tyle samo obrażeń Pylonowi mgły.\n<b>Cel</b> – Koniec rundy, jeśli każdy Pylon mgły został zburzony, ten akt postępuje.",
+        "flavor": "Bazę podtrzymuje pięć pylonów. Waszą jedyną nadzieją jest zniszczenie ich – i wszystkiego innego wraz z nimi.",
+        "back_name": "Samozniszczenie",
+        "back_flavor": "Baza trzęsie się u podstaw. Bez pylonów podtrzymujących strukturę, bezimienna istota, która się w niej znajduje, jest wolna – a jej dni są policzone, podobnie jak wasze. Góra trzeszczy i drży, grożąc zawaleniem się wokół was.",
+        "back_text": "Odłóż na bok wszystkie kopie Nienazwanego szaleństwa oprócz 3.\nKażdy badacz traci wszystkie swoje żetony wskazówek.\nUsuń z gry każdą lokalizację z wyjątkiem Bramy Y’quaa. Badacze i kopie Nienazwanego szaleństwa nie zostają pokonani w wyniku tego efektu. Odrzuć wszystkie inne karty znajdujące się w danych lokalizacjach.\nUmieść 4 odłożone na bok lokalizacje Tytaniczna pochylnia w grze, w prostej linii na prawo od Bramy Y’quaa. Umieść odłożoną na bok lokalizację Ukryty tunel w grze, po prawej stronie ostatniej po prawej Tytanicznej pochylni. Umieść każdego badacza i każdą pozostałą kopię Nienazwanego szaleństwa w grze, na Tytanicznej pochylni znajdującej się najbardziej na lewo.\nUsuń z gry talię tajemnic i spowoduj postęp do odłożonego na bok Ostatniego mirażu. Jest to zarówno obecny akt, jak i obecna tajemnica."
+    },
+    {
+        "code": "08674",
+        "name": "Pylon mgły",
+        "text": "[fast] Jeśli kontrolujesz pieczęć [seal_a] i jest ona aktywna: uwalniasz moc pieczęci. Umieść pieczęć [seal_a] na tym Pylonie mgły. Do końca gry za każdym razem, kiedy zadasz obrażenia dowolnemu Pylonowi mgły, zadaj 1 dodatkowe obrażenie.",
+        "traits": "Ruiny.",
+        "back_flavor": "„Nie sposób było oprzeć się wrażeniu, że widok ten kryje w sobie niesłychaną tajemnicę, potworną jakąś rewelację – jak gdyby te nagie iglice rodem z sennych koszmarów były pylonami straszliwej bramy...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do Pylonu mgły, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08675",
+        "name": "Pylon mgły",
+        "text": "[fast] Jeśli kontrolujesz pieczęć [seal_b] i jest ona aktywna: uwalniasz moc pieczęci. Umieść pieczęć [seal_b] na tym Pylonie mgły. Do końca gry obniż wartość zasłony każdego Pylonu mgły o 2.",
+        "traits": "Ruiny.",
+        "back_flavor": "„Nie sposób było oprzeć się wrażeniu, że widok ten kryje w sobie niesłychaną tajemnicę, potworną jakąś rewelację – jak gdyby te nagie iglice rodem z sennych koszmarów były pylonami straszliwej bramy...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do Pylonu mgły, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08676",
+        "name": "Pylon mgły",
+        "text": "[fast] Jeśli kontrolujesz pieczęć [seal_c] i jest ona aktywna: uwalniasz moc pieczęci. Umieść pieczęć [seal_c] na tym Pylonie mgły. Do końca gry każdy badacz dostaje +1 do każdej ze swoich umiejętności, dopóki znajduje się na dowolnym Pylonie mgły.",
+        "traits": "Ruiny.",
+        "back_flavor": "„Nie sposób było oprzeć się wrażeniu, że widok ten kryje w sobie niesłychaną tajemnicę, potworną jakąś rewelację – jak gdyby te nagie iglice rodem z sennych koszmarów były pylonami straszliwej bramy...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do Pylonu mgły, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08677",
+        "name": "Pylon mgły",
+        "text": "[fast] Jeśli kontrolujesz pieczęć [seal_d] i jest ona aktywna: uwalniasz moc pieczęci. Umieść pieczęć [seal_d] na tym Pylonie mgły. Do końca gry, za każdym razem, gdy znajdujący się na dowolnym Pylonie mgły badacz miałby otrzymać 1 lub więcej obrażeń i/lub punktów przerażenia, anuluj 1 z danych obrażeń lub punktów przerażenia.",
+        "traits": "Ruiny.",
+        "back_flavor": "„Nie sposób było oprzeć się wrażeniu, że widok ten kryje w sobie niesłychaną tajemnicę, potworną jakąś rewelację – jak gdyby te nagie iglice rodem z sennych koszmarów były pylonami straszliwej bramy...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do Pylonu mgły, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08678",
+        "name": "Pylon mgły",
+        "text": "[fast] Jeśli kontrolujesz pieczęć [seal_e] i jest ona aktywna: uwalniasz moc pieczęci. Umieść pieczęć [seal_e] na tym Pylonie mgły. Do końca gry każdy wróg dostaje –2 do walki i –2 do wymykania się, dopóki znajduje się na dowolnym Pylonie mgły.",
+        "traits": "Ruiny.",
+        "back_flavor": "„Nie sposób było oprzeć się wrażeniu, że widok ten kryje w sobie niesłychaną tajemnicę, potworną jakąś rewelację – jak gdyby te nagie iglice rodem z sennych koszmarów były pylonami straszliwej bramy...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Jako dodatkowy koszt twojego wejścia do Pylonu mgły, badacze znajdujący się w twojej lokalizacji muszą wydać, jako grupa, 1 [per_investigator] żetonów wskazówek."
+    },
+    {
+        "code": "08679",
+        "name": "Nienazwane szaleństwo",
+        "subname": "Istota w mirażu",
+        "text": "Czujny. Masywny. Mściwy.\nNienazwane szaleństwo nie może otrzymywać obrażeń.\n<b>Wymuszony</b> – Po tym, jak z sukcesem wymkniesz się Nienazwanemu szaleństwu lub je zaatakujesz: za każdy punkt, o który test zakończył się sukcesem, wyczerp najbliższą przygotowaną kopię Nienazwanego szaleństwa.",
+        "traits": "Przedwieczny. Złuda. Elitarny."
+    },
+    {
+        "code": "08680",
+        "name": "Niezapieczętowana iluzja",
+        "text": "<b>Rozstawienie</b> – Najbliższy Pylon mgły, który nie jest zburzony (lub twoja lokalizacja, jeśli nie ma żadnego w grze).\nDopóki Niezapieczętowana iluzja jest przygotowana i znajduje się na Pylonie mgły, nie można zadawać obrażeń danemu Pylonowi mgły.\n<b>Wymuszony</b> – Koniec fazy wrogów, jeśli Niezapieczętowana iluzja jest przygotowana: porusz ją raz w kierunku najbliższego jej Pylonu mgły, który nie jest zburzony.",
+        "traits": "Potwór. Złuda. Shoggoth."
+    },
+    {
+        "code": "08681",
+        "name": "Ostatni miraż",
+        "text": "Nienazwane szaleństwo zyskuje słowo kluczowe Łowca.\n<b>Wymuszony</b> – Kiedy 1 lub więcej żetonów zagłady miałoby zostać umieszczonych w grze: zamiast tego rozstaw 1 odłożoną na bok kopię Nienazwanego szaleństwa w lokalizacji badacza znajdującego się najbardziej po lewej.\n<b>Cel</b> – Uciekajcie.",
+        "back_name": "Nienazwana zguba",
+        "back_flavor": "Wyłaniając się z tunelu, zostajecie oślepieni wyglądającym zza poszarpanych górskich szczytów słońcem. Istota za wami pędzi w kierunku wyjścia. Przygotowujecie się na swój koniec, gdy ściana mgły, miazmatów i szaleństwa zbliża się niczym nadjeżdżający pociąg.",
+        "back_text": "Sprawdź Dziennik kampanii.\n- Jeśli wszystkie 5 Pylonów mgły zostało zburzonych i <i>dr Kensler ma plan</i>, przejdź do <b>(→Z1)</b>.\n- Jeśli wszystkie 5 Pylonów mgły zostało zburzonych i <i>prawda o mirażu jest poza waszym zasięgiem</i>, przejdź do <b>(→Z2)</b>.\n- W przeciwnym razie przejdź do <b>(→Z3)</b>."
+    },
+    {
+        "code": "08682",
+        "name": "Tytaniczna pochylnia",
+        "text": "Tytaniczna pochylnia jest połączona z lokalizacjami na prawo i na lewo od niej.\nJako dodatkowy koszt twojego opuszczenia Tytanicznej pochylni wykonaj test [agility] (4). Jeśli test zakończy się porażką, anuluj efekty poruszenia się. Dowolny badacz w twojej lokalizacji lub połączonej lokalizacji może wydać 1 żeton wskazówki, aby twój test automatycznie zakończył się sukcesem.",
+        "traits": "Ruiny.",
+        "back_flavor": "„... przez zatopione w lodzie megalityczne korytarze, aż do podnóża wielkiej wieży i dalej, po archaicznej spiralnej pochylni, machinalnie, jak szaleńcy – w stronę otwartej, zdrowej przestrzeni i rozumnego światła dnia”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Tytaniczna pochylnia jest połączona z lokalizacjami na prawo i na lewo od niej."
+    },
+    {
+        "code": "08683",
+        "name": "Tytaniczna pochylnia",
+        "text": "Tytaniczna pochylnia jest połączona z lokalizacjami na prawo i na lewo od niej.\nJako dodatkowy koszt twojego opuszczenia Tytanicznej pochylni wykonaj test [agility] (3). Jeśli test zakończy się porażką, anuluj efekty poruszenia się. Dowolny badacz w twojej lokalizacji lub połączonej lokalizacji może wydać 1 żeton wskazówki, aby twój test automatycznie zakończył się sukcesem.",
+        "traits": "Ruiny.",
+        "back_flavor": "„... przez zatopione w lodzie megalityczne korytarze, aż do podnóża wielkiej wieży i dalej, po archaicznej spiralnej pochylni, machinalnie, jak szaleńcy – w stronę otwartej, zdrowej przestrzeni i rozumnego światła dnia”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Tytaniczna pochylnia jest połączona z lokalizacjami na prawo i na lewo od niej."
+    },
+    {
+        "code": "08684",
+        "name": "Tytaniczna pochylnia",
+        "text": "Tytaniczna pochylnia jest połączona z lokalizacjami na prawo i na lewo od niej.\nJako dodatkowy koszt twojego opuszczenia Tytanicznej pochylni wykonaj test [agility] (2). Jeśli test zakończy się porażką, anuluj efekty poruszenia się. Dowolny badacz w twojej lokalizacji lub połączonej lokalizacji może wydać 1 żeton wskazówki, aby twój test automatycznie zakończył się sukcesem.",
+        "traits": "Ruiny.",
+        "back_flavor": "„... przez zatopione w lodzie megalityczne korytarze, aż do podnóża wielkiej wieży i dalej, po archaicznej spiralnej pochylni, machinalnie, jak szaleńcy – w stronę otwartej, zdrowej przestrzeni i rozumnego światła dnia”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Tytaniczna pochylnia jest połączona z lokalizacjami na prawo i na lewo od niej."
+    },
+    {
+        "code": "08685",
+        "name": "Tytaniczna pochylnia",
+        "text": "Tytaniczna pochylnia jest połączona z lokalizacjami na prawo i na lewo od niej.\nJako dodatkowy koszt twojego opuszczenia Tytanicznej pochylni wykonaj test [agility] (1). Jeśli test zakończy się porażką, anuluj efekty poruszenia się. Dowolny badacz w twojej lokalizacji lub połączonej lokalizacji może wydać 1 żeton wskazówki, aby twój test automatycznie zakończył się sukcesem.",
+        "traits": "Ruiny.",
+        "back_flavor": "„... przez zatopione w lodzie megalityczne korytarze, aż do podnóża wielkiej wieży i dalej, po archaicznej spiralnej pochylni, machinalnie, jak szaleńcy – w stronę otwartej, zdrowej przestrzeni i rozumnego światła dnia”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Tytaniczna pochylnia jest połączona z lokalizacjami na prawo i na lewo od niej."
+    },
+    {
+        "code": "08686",
+        "name": "Ukryty tunel",
+        "subname": "Droga na zewnątrz",
+        "text": "Ukryty tunel jest połączony z lokalizacją na lewo od niego.\n<b>Cel</b> – Jeśli każdy niepokonany badacz znajduje się w Ukrytym tunelu, talia aktów postępuje.",
+        "flavor": "„Nawet jednak lęk przed omdleniem nie zmusiłby nas do odpoczynku – wpierw musieliśmy wydostać się na górę, ujrzeć nad sobą słońce i niebo normalnego świata”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Ruiny.",
+        "back_flavor": "„Dzięki niebiosom, że nie zwolniliśmy biegu. Kłęby mgły zgęstniały na nowo i pędziły naprzód korytarzem z coraz większą chyżością, a zbłąkane pingwiny za nami skrzeczały wrzaskliwie...”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "back_text": "Ukryty tunel jest połączony z lokalizacją na lewo od niego."
+    },
+    {
+        "code": "08687",
+        "name": "Pierwotne zło",
+        "text": "Łowca. Mściwy.\n<b>Wymuszony</b> – Kiedy zadasz dowolną liczbę obrażeń Pierwotnemu złu: wtasuj wierzchnią kartę z talii Tekeli-li do twojej talii bez podglądania jej (jeśli nie możesz tego zrobić, Pierwotne zło atakuje cię).",
+        "traits": "Potwór. Złuda."
+    },
+    {
+        "code": "08688",
+        "name": "Obłęd w oczach",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (4). Za każdy punkt, o który twój test się nie powiódł (porażka), wtasuj wierzchnią kartę z talii Tekeli-li do twojej talii bez podglądania jej (za każdą kartę, której nie możesz wtasować, otrzymujesz 1 punkt przerażenia).",
+        "traits": "Klątwa."
+    },
+    {
+        "code": "08689",
+        "name": "Manifestacja szaleństwa",
+        "text": "Łowca.\n<b>Wymuszony</b> – Kiedy Manifestacja szaleństwa atakuje cię: wtasuj 2 wierzchnie karty z talii Tekeli-li do twojej talii bez podglądania jej (za każdą kartę, której nie możesz wtasować, do tego ataku Manifestacja szaleństwa zadaje +1 obrażenie i +1 punkt przerażenia).",
+        "traits": "Potwór. Złuda."
+    },
+    {
+        "code": "08690",
+        "name": "Lodowcowa zjawa",
+        "text": "<b>Wymuszony</b> – Koniec fazy wrogów, jeśli Lodowcowa zjawa jest przygotowana: porusz ją jeden raz w kierunku lokalizacji z największą liczbą badaczy. W kolejności badaczy każdy badacz znajdujący się w lokalizacji Lodowcowej zjawy lub w połączonej lokalizacji wtasowuje wierzchnią kartę z talii Tekeli-li do swojej talii bez podglądania jej (każdy gracz, który nie może tego zrobić, otrzymuje 1 punkt przerażenia).",
+        "traits": "Potwór. Złuda."
+    },
+    {
+        "code": "08691",
+        "name": "Bratnia mgła",
+        "text": "<b>Odkrycie</b> – Dołącz do najbliższej lokalizacji, do której nie jest dołączona kopia Bratniej mgły.\n<b>Wymuszony</b> – Kiedy do twojej talii miałoby zostać wtasowanych 1 lub więcej kart z talii Tekeli-li, dopóki znajdujesz się w lokalizacji, do której dołączono tę kartę: zamiast tego dobierz je, rozpatrz i umieść na spodzie twojej talii zamiast na spodzie talii Tekeli-li. Na końcu tej rundy odrzuć Bratnią mgłę.",
+        "traits": "Klątwa."
+    },
+    {
+        "code": "08692",
+        "name": "Wichry Antarktydy",
+        "text": "<b>Odkrycie</b> – Dołącz do najbliższej lokalizacji, do której nie jest dołączona kopia Wichrów Antarktydy.\nBadacze znajdujący się w lokalizacji, do której dołączono tę kartę, nie mogą zagrywać kart ani dobierać kart ze swojej talii.\n<b>Wymuszony</b> – Koniec rundy: odrzuć Wichry Antarktydy.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08693",
+        "name": "Śnieżyca",
+        "text": "<b>Odkrycie</b> – Dołącz do twojej lokalizacji.\nKażdy badacz w lokalizacji, do której dołączono tę kartę, dostaje –1 [willpower], –1 [intellect], –1 [combat] i –1 [agility].\n<b>Wymuszony</b> – Koniec rundy: odrzuć Śnieżycę.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08694",
+        "name": "Wir polarny",
+        "text": "<b>Odkrycie</b> – Dołącz do twojej lokalizacji.\n<b>Wymuszony</b> – Kiedy kończysz twoją turę w lokalizacji, do której dołączono tę kartę: każda karta, którą kontrolujesz, posiadająca wartość wytrzymałości <i>(łącznie z twoim badaczem)</i> otrzymuje 1 bezpośrednie obrażenie.\n<b>Wymuszony</b> – Koniec rundy: odrzuć Wir polarny.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08695",
+        "name": "Przeszukująca Starsza Istota",
+        "text": "Łowca.\n<b>Wymuszony</b> – Po tym, jak Przeszukująca Starsza Istota zaatakuje cię: odrzuć 3 wierzchnie karty z twojej talii. Dobierz każde odrzucone w ten sposób osłabienie.",
+        "flavor": "„O życiu Przedwiecznych, zarówno tym podmorskim, jak i późniejszym, gdy część z nich wywędrowała już na suchy ląd, można by napisać tomy”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Potwór. Starsza Istota."
+    },
+    {
+        "code": "08696",
+        "name": "Strażnik Starszych Istot",
+        "text": "Łowca.\n<b>Wymuszony</b> – Kiedy zadasz obrażenia Strażnikowi Starszych Istot: za każdy zadany punkt obrażenia odrzuć wierzchnią kartę z twojej talii. Dobierz każde odrzucone w ten sposób osłabienie.",
+        "traits": "Potwór. Starsza Istota."
+    },
+    {
+        "code": "08697",
+        "name": "Powstanie Starszych Istot",
+        "text": "<b>Odkrycie</b> – Znajdź wroga z cechą [[Starsza Istota]] znajdującego się najbliżej wierzchu stosu odrzuconych kart spotkań i rozstaw go w zwarciu z tobą. Każdy wróg z cechą [[Starsza Istota]] będący obecnie z tobą w zwarciu dostaje +1 do walki i +1 do wymykania się do końca rundy. Jeśli Powstanie Starszych Istot nie umieści w grze żadnych wrogów, zyskuje słowo kluczowe Mroczna fala.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08698",
+        "name": "Lodowy szyb",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (3). Za każdy odkryty podczas tego testu żeton [frost], otrzymujesz 1 obrażenie. Jeśli test zakończy się porażką, otrzymujesz 2 obrażenia.",
+        "flavor": "Jeden fałszywy krok...",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08699",
+        "name": "Pod taflą lodu",
+        "text": "<b>Odkrycie</b> – Dołącz do najbliższej lokalizacji, do której nie jest dołączona kopia Pod taflą lodu.\nJako dodatkowy koszt twojego wejścia lub opuszczenia lokalizacji, do której dołączono tę kartę (z wyjątkiem efektów kart scenariusza), wykonaj test [agility] (2). Jeśli test zakończy się porażką, anuluj efekty danego ruchu, otrzymaj 1 obrażenie i 1 punkt przerażenia i odrzuć Pod taflą lodu.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08700",
+        "name": "Zaginiony naukowiec",
+        "text": "<b>Rozstawienie</b> – Dowolna lokalizacja (pusta, jeśli taka jest).\nZaginiony naukowiec wchodzi do gry z 1 żetonem zagłady na nim.\n<b>Wymuszony</b> – Kiedy Zaginiony naukowiec zostanie pokonany: porusz każdy znajdujący się na nim żeton zagłady na jego lokalizację.\n[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] lub [intellect] (3). Jeśli test zakończy się sukcesem, przejmij kontrolę nad 1 żetonem zagłady na Zaginionym naukowcu i odwróć go na jego stronę wskazówki. Następnie, jeśli na Zaginionym naukowcu nie ma żadnych żetonów zagłady, odrzuć go.",
+        "traits": "Humanoid. Opętany."
+    },
+    {
+        "code": "08701",
+        "name": "Oszalały odkrywca",
+        "text": "Oszalały odkrywca wchodzi do gry z 1 żetonem zagłady na nim.\n<b>Wymuszony</b> – Kiedy Oszalały odkrywca zostanie pokonany: porusz każdy znajdujący się na nim żeton zagłady na jego lokalizację.\n[reaction] Po tym, jak uda ci się wymknąć Oszalałemu odkrywcy z sukcesem o 2 lub więcej: przejmij kontrolę nad 1 żetonem zagłady znajdującym się na Oszalałym odkrywcy i odwróć go na jego stronę wskazówki. Następnie, jeśli na Oszalałym odkrywcy nie ma żadnych żetonów zagłady, odrzuć go.",
+        "traits": "Humanoid. Opętany."
+    },
+    {
+        "code": "08702",
+        "name": "Na pastwę szaleństwa",
+        "text": "<b>Odkrycie</b> – Dołącz tę kartę do najbliższego wroga z cechą [[Opętany]] i umieść 1 żeton zagłady na danym wrogu. Jeśli w grze nie ma żadnych wrogów z cechą [[Opętany]], przeszukaj talię spotkań oraz stos odrzuconych kart spotkań w poszukiwaniu karty wroga z cechą [[Opętany]], dobierz ją i dołącz do niej Na pastwę szaleństwa (potasuj talię spotkań).\nPodnieś o 1 trudność walki, wymykania się lub pertraktacji wroga, do którego dołączono tę kartę.",
+        "traits": "Klątwa."
+    },
+    {
+        "code": "08703",
+        "name": "Bluźniercze wizje",
+        "text": "<b>Odkrycie</b> – Wtasuj wierzchnią kartę z talii Tekeli-li do twojej talii bez podglądania jej. Następnie umieść Bluźniercze wizje w grze, w twoim obszarze zagrożenia.\nRozpatrz dodatkowy raz efekty każdego osłabienia Tekeli-li, które dobierzesz.\n[action]: Wykonaj test [willpower] (3). Jeśli test zakończy się sukcesem, odrzuć Bluźniercze wizje.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "08704",
+        "name": "Przebłysk nieopisywalnego",
+        "text": "Zagrożenie.\n<b>Odkrycie</b> – Dobierz wierzchnią kartę z talii Tekeli-li <i>(i rozpatrz jej efekty)</i>. Wtasuj ją do talii dowolnego badacza zamiast umieszczać ją na spodzie talii Tekeli-li. Jeśli w wyniku tego efektu nie zostało dobrane żadne osłabienie Tekeli-li, Przebłysk nieopisywalnego zyskuje słowo kluczowe Mroczna fala.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "08705",
+        "name": "Koszmarne opary",
+        "text": "Zagrożenie.\n<b>Odkrycie</b> – Musisz zdecydować (wybierz jedno):\n- Tracisz 2 akcje.\n- Wtasuj 2 wierzchnie karty z talii Tekeli-li do twojej talii, bez podglądania ich.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "08706",
+        "name": "Miazmatyczna udręka",
+        "text": "<b>Odkrycie</b> – Jeśli kontrolujesz atut z cechą Towarzysz, wyczerp go i dołącz do niego Miazmatyczną udrękę. W przeciwnym razie Miazmatyczna udręka zyskuje słowo kluczowe Mroczna fala.\nAtut, do którego dołączono tę kartę, nie może zostać przygotowany.\n<b>Wymuszony</b> – Koniec twojej tury: atut, do którego dołączono tę kartę, otrzymuje 1 obrażenie lub 1 punkt przerażenia.\n[action]: Wykonaj test [willpower] lub [intellect] (3). Jeśli test zakończy się sukcesem, odrzuć Miazmatyczną udrękę.",
+        "traits": "Klątwa."
+    },
+    {
+        "code": "08707",
+        "name": "Mglisty miazmat",
+        "text": "<b>Odkrycie</b> – Dołącz do twojej lokalizacji.\n<b>Wymuszony</b> – Kiedy kończysz twoją turę w lokalizacji, do której dołączono tę kartę: każda karta, którą kontrolujesz, posiadająca wartość poczytalności <i>(łącznie z twoim badaczem)</i> otrzymuje 1 bezpośredni punkt przerażenia.\n<b>Wymuszony</b> – Koniec rundy: odrzuć Mglisty miazmat.",
+        "traits": "Klątwa. Niebezpieczeństwo."
+    },
+    {
+        "code": "08708",
+        "name": "Potężny pingwin albinos",
+        "text": "Powściągliwy.\nJako dodatkowy koszt twojego wejścia lub opuszczenia lokalizacji tego wroga, musisz wydać 1 akcję.",
+        "flavor": "„Był to bowiem tylko pingwin – aczkolwiek należący do jakiegoś olbrzymiego, nieznanego nam gatunku, większy niż najpotężniejsze ze znanych pingwinów królewskich, i tym potworniejszy, że był albinosem, w dodatku niemal pozbawionym oczu”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Stworzenie."
+    },
+    {
+        "code": "08709",
+        "name": "Pingwini trel",
+        "text": "<b>Odkrycie</b> – Znajdź wroga Potężny pingwin albinos znajdującego się najdalej od ciebie. Musisz poruszyć go do twojej lokalizacji albo umieścić na nim 1 żeton zagłady. Jeśli w grze nie ma żadnego Potężnego pingwina albinosa, przeszukaj talię spotkań oraz stos odrzuconych kart spotkań w poszukiwaniu Potężnego pingwina albinosa, dobierz go i potasuj talię spotkań.",
+        "traits": "Niebezpieczeństwo."
+    },
+    {
+        "code": "08710",
+        "name": "Zapomniany shoggoth",
+        "text": "Łowca.\n<b>Wymuszony</b> – Po tym, jak Zapomniany shoggoth wejdzie z tobą w zwarcie: dobierz wierzchnią kartę talii Tekeli-li (jeśli nie możesz tego zrobić, Zapomniany shoggoth atakuje cię).",
+        "flavor": "„... nikt na świecie nie powinien portretować shoggothów i ich straszliwego żniwa, a istoty ludzkie nie powinny ich oglądać”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Potwór. Shoggoth."
+    },
+    {
+        "code": "08711",
+        "name": "Szalejący shoggoth",
+        "text": "Łowca. Masywny.\nSzalejący shoggoth dostaje +2 [per_investigator] wytrzymałości.\n<b>Wymuszony</b> – Koniec fazy wrogów: zadaj 2 obrażenia każdemu badaczowi i wrogowi bez cechy [[Shoggoth]] znajdującym się w lokalizacji Szalejącego shoggotha. Każdy z danych badaczy dobiera wierzchnią kartę z talii Tekeli-li.",
+        "traits": "Potwór. Shoggoth. Elitarny."
+    },
+    {
+        "code": "08712",
+        "name": "Polarny miraż",
+        "text": "<b>Odkrycie</b> – Dołącz do najbliższej lokalizacji z przynajmniej 1 żetonem wskazówki i bez dołączonej kopii Polarnego mirażu.\n<b>Wymuszony</b> – Po tym, jak odkryjesz lub przejmiesz kontrolę nad 1 lub więcej żetonami wskazówek w lokalizacji, do której dołączono tę kartę: odrzuć każdą niebędącą osłabieniem kartę z twojej ręki. Odrzuć Polarny miraż.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "08713",
+        "name": "Mroczna zorza",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (3). Za każdy odkryty podczas tego testu żeton [frost] otrzymujesz 1 punkt przerażenia. Jeśli test zakończy się porażką, otrzymujesz 2 punkty przerażenia.",
+        "flavor": "„Bardzo przydatne okazały się również fosforyzujące organizmy – niewątpliwie rekompensowały Przedwiecznym brak polarnych zórz, które na powierzchni swojskim blaskiem rozświetlały mrok antarktycznych nocy”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "08714",
+        "name": "Profesor William Dyer",
+        "subname": "Profesor geologii",
+        "text": "Towarzysz. Zużywalny (3 sekrety).\n[action] Wydaj 1 sekret i wyczerp Profesora Williama Dyera: wylecz 2 punkty przerażenia z dowolnego badacza lub innego atutu z cechą [[Sprzymierzeniec]] w twojej lokalizacji.",
+        "flavor": "„Odkryję tu najprawdziwsze fakty, wszelako jestem pewien, że zostaną przyjęte z powątpiewaniem”.\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Sprzymierzeniec. Miskatonic."
+    },
+    {
+        "code": "08715",
+        "name": "Danforth",
+        "subname": "Genialny student",
+        "text": "Towarzysz. Zużywalny (5 sekretów).\n[reaction] Po tym, jak badacz w twojej lokalizacji rozpatrzy osłabienie Tekeli-li, wyczerp Danfortha i wydaj 1 sekret: dany badacz dobiera 2 karty.",
+        "flavor": "„Danforth był bardzo oczytany w literaturze niesamowitej…”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Sprzymierzeniec. Miskatonic."
+    },
+    {
+        "code": "08716",
+        "name": "Eliyah Ashevak",
+        "subname": "Opiekun psów",
+        "text": "Towarzysz. Zużywalny (3 sekrety).\n[action] Wydaj 1 sekret i wyczerp Eliyaha Ashevaka: <b>Wymykanie się.</b> Podejmij próbę wymknięcia się z podstawową umiejętnością [agility] o wartości 5. Jeśli test zakończy się sukcesem, możesz poruszyć się do połączonej lokalizacji.",
+        "flavor": "„Anyu złapała trop. Co tam czujesz, mała?”",
+        "traits": "Sprzymierzeniec. Podróżnik."
+    },
+    {
+        "code": "08717",
+        "name": "Dr Mala Sinha",
+        "subname": "Odważna lekarka",
+        "text": "Towarzysz. Zużywalny (3 zapasy).\n[action] Wydaj 1 zapasy i wyczerp Dr Malę Sinhę: wylecz 2 obrażenia z dowolnego badacza lub innego atutu z cechą [[Sprzymierzeniec]] w twojej lokalizacji.",
+        "flavor": "„Chcesz przeżyć tę podróż? W porządku. W takim razie lepiej mnie nie denerwuj”.",
+        "traits": "Sprzymierzeniec. Podróżnik."
+    },
+    {
+        "code": "08718",
+        "name": "Avery Claypool",
+        "subname": "Przewodnik po Antarktydzie",
+        "text": "Towarzysz. Zużywalny (5 zapasów).\n[reaction] Kiedy badacz w twojej lokalizacji podczas testu umiejętności odkryje żeton [frost], wyczerp Avery’ego Claypoola i wydaj 1 zapasy: anuluj dany żeton i odkryj nowy żeton.",
+        "flavor": "„Pogoda znów się psuje. Radziłbym ci zawrócić, ale domyślam się, że i tak odmówisz... prawda?”",
+        "traits": "Sprzymierzeniec. Podróżnik."
+    },
+    {
+        "code": "08719",
+        "name": "James „Cookie” Fredericks",
+        "subname": "Wątpliwy wybór",
+        "text": "Towarzysz. Zużywalny (3 naboje).\n[action] Wydaj 1 nabój i wyczerp Jamesa „Cookiego” Fredericksa: <b>Walka.</b> Walczysz z podstawową umiejętnością [combat] o wartości 5. Jeśli test zakończy się sukcesem i zaatakowany wróg jest nie-[[Elitarny]], do końca rundy nie może atakować.",
+        "flavor": "„Nie ma mowy, nie zostawię spluwy w obozie!”",
+        "traits": "Sprzymierzeniec. Weteran. Podróżnik."
+    },
+    {
+        "code": "08720",
+        "name": "Dr Amy Kensler",
+        "subname": "Profesor biologii",
+        "text": "Towarzysz. Zużywalny (3 sekrety).\n[action] Wydaj 1 sekret i wyczerp Dr Amy Kensler: <b>Badanie.</b> Badasz z podstawową umiejętnością [intellect] równą 5. Jeśli test zakończy się sukcesem, podejrzyj wierzchnią kartę z dowolnej talii badacza lub z talii spotkań. Możesz odrzucić daną kartę.",
+        "flavor": "„To wszystko jest takie fascynujące! Nieprawdaż?”",
+        "traits": "Sprzymierzeniec. Miskatonic."
+    },
+    {
+        "code": "08721",
+        "name": "Roald Ellsworth",
+        "subname": "Nieustraszony odkrywca",
+        "text": "Towarzysz. Zużywalny (5 zapasów).\n[fast] Podczas tury dowolnego badacza wyczerp Roalda Ellswortha i wydaj 1 zapasy: wybierz kartę podstępu dołączoną do dowolnej lokalizacji. Do końca tej tury traktuj pole tekstowe danej karty podstępu tak, jakby było puste.",
+        "flavor": "„Zwiedziłem niemal cały świat. Proszę, po prostu mi zaufaj”.",
+        "traits": "Sprzymierzeniec. Miskatonic. Podróżnik."
+    },
+    {
+        "code": "08722",
+        "name": "Takada Hiroko",
+        "subname": "Mechanik lotniczy",
+        "text": "Towarzysz. Zużywalny (9 zasobów).\n[action] Wyczerp Takadę Hiroko: porusz do 3 zasobów z Takady Hiroko do twojej puli zasobów.",
+        "flavor": "„Nikt nie zna tych maszyn lepiej niż ja”.",
+        "traits": "Sprzymierzeniec. Podróżnik."
+    },
+    {
+        "code": "08723",
+        "name": "Tekeli-li!",
+        "text": "<b>Odkrycie</b> – Otrzymujesz 1 punkt przerażenia. Umieść Tekeli-li na spodzie talii Tekeli-li.",
+        "flavor": "„I wciąż rozbrzmiewał ów wrzask infernalny, szydliwy: «Tekeli-li! Tekeli-li!»”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Szaleństwo."
+    },
+    {
+        "code": "08724",
+        "name": "Tekeli-li",
+        "text": "<b>Odkrycie</b> – Otrzymujesz 1 obrażenie. Umieść Tekeli-li na spodzie talii Tekeli-li.",
+        "flavor": "„I wciąż rozbrzmiewał ów wrzask infernalny, szydliwy: «Tekeli-li! Tekeli-li!»”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Szaleństwo."
+    },
+    {
+        "code": "08725",
+        "name": "Tekeli-li",
+        "text": "<b>Odkrycie</b> – Odrzuć 1 losową kartę z twojej ręki. Umieść Tekeli-li na spodzie talii Tekeli-li.",
+        "flavor": "„I wciąż rozbrzmiewał ów wrzask infernalny, szydliwy: «Tekeli-li! Tekeli-li!»”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Szaleństwo."
+    },
+    {
+        "code": "08726",
+        "name": "Tekeli-li",
+        "text": "<b>Odkrycie</b> – Tracisz 2 żetony zasobów. Umieść Tekeli-li na spodzie talii Tekeli-li.",
+        "flavor": "„I wciąż rozbrzmiewał ów wrzask infernalny, szydliwy: «Tekeli-li! Tekeli-li!»”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Szaleństwo."
+    },
+    {
+        "code": "08727",
+        "name": "Tekeli-li",
+        "text": "<b>Odkrycie</b> – Jeśli trwa twoja tura, tracisz 1 akcję. W przeciwnym razie podczas twojej następnej tury tracisz 1 akcję. Umieść Tekeli-li na spodzie talii Tekeli-li.",
+        "flavor": "„I wciąż rozbrzmiewał ów wrzask infernalny, szydliwy: «Tekeli-li! Tekeli-li!»”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Szaleństwo."
+    },
+    {
+        "code": "08728",
+        "name": "Tekeli-li",
+        "text": "<b>Odkrycie</b> – Umieść 1 z twoich żetonów wskazówek na twojej lokalizacji. Umieść Tekeli-li na spodzie talii Tekeli-li.",
+        "flavor": "„I wciąż rozbrzmiewał ów wrzask infernalny, szydliwy: «Tekeli-li! Tekeli-li!»”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Szaleństwo."
+    },
+    {
+        "code": "08729",
+        "name": "Tekeli-li",
+        "text": "<b>Odkrycie</b> – Odrzuć dowolny atut, który kontrolujesz. Umieść Tekeli-li na spodzie talii Tekeli-li.",
+        "flavor": "„I wciąż rozbrzmiewał ów wrzask infernalny, szydliwy: «Tekeli-li! Tekeli-li!»”\n– H. P. Lovecraft, „W górach szaleństwa”",
+        "traits": "Szaleństwo."
+    },
+    {
+        "code": "08730",
+        "name": "Futro Claypoola",
+        "text": "Szybka.\n[reaction] Kiedy podczas wykonywanego przez ciebie testu umiejętności odkryjesz żeton [frost], zadaj 1 obrażenie Futru Claypoola: anuluj dany żeton chaosu i odłóż go z powrotem do worka. Odkryj nowy żeton chaosu.",
+        "traits": "Przedmiot. Ubranie.",
+        "slot": "Ciało"
+    },
+    {
+        "code": "08731",
+        "name": "Dzieła zebrane E.A. Poe",
+        "text": "Zużywalny (3 ładunki).\n[action] Wydaj 1 ładunek: wybierz dowolnego badacza w twojej lokalizacji, aby przeszukał 6 wierzchnich kart swojej talii w poszukiwaniu każdej kopii Tekeli-li i umieścił je na spodzie talii Tekeli-li. Potasuj talię danego badacza. Dany badacz dobiera 1 kartę.",
+        "traits": "Przedmiot. Księga.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "08732",
+        "name": "Spersonalizowana .32 Cookiego",
+        "text": "Szybka. Zużywalny (2 naboje).\n[action] Wydaj 1 nabój: <b>Walka.</b> Walczysz z podstawową umiejętnością [combat] o wartości 5 albo do tego ataku dostajesz +2 [combat]. Ten atak zadaje +1 obrażenie.",
+        "traits": "Przedmiot. Broń. Palna.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "08733",
+        "flavor": "Profesor Dyer zachował wiele szkiców przedstawiających napotkane stworzenia.",
+        "name": "Szkice Dyera",
+        "text": "Szybka. Zagraj podczas dowolnego okna [fast].\nDobierz 3 karty.",
+        "traits": "Informacja."
+    },
+    {
+        "code": "08734",
+        "name": "Buty Ellswortha",
+        "text": "Limit 1 [[Obuwie]] na badacza.\n[reaction] Po tym, jak zostanie odkryta ostatnia wskazówka z twojej lokalizacji, wyczerp Buty Ellswortha: porusz się do połączonej lokalizacji albo odrzuć Buty Ellswortha, aby poruszyć się do dowolnej odkrytej lokalizacji.",
+        "traits": "Przedmiot. Ubranie. Obuwie."
+    },
+    {
+        "code": "08735",
+        "name": "Dziennik Kensler",
+        "text": "Szybka. Zużywalny (2 sekrety).\n[action] Wydaj 1 sekret: <b>Badanie.</b> Badasz z podstawową umiejętnością [intellect] o wartości 5 albo do tego badania dostajesz +2 [intellect]. Jeśli test zakończy się sukcesem, odkryj 1 dodatkowy żeton wskazówki w twojej lokalizacji.",
+        "traits": "Przedmiot. Księga.",
+        "slot": "Ręka"
+    },
+    {
+        "code": "08736",
+        "name": "Zestaw lekarski Sinhy",
+        "text": "Zużywalny (3 zapasy).\n[fast] Wyczerp Zestaw lekarski Sinhy i wydaj 1 zapasy: wylecz 1 obrażenie lub 1 punkt przerażenia z dowolnego badacza lub atutu z cechą [[Sprzymierzeniec]] w twojej lokalizacji.",
+        "traits": "Przedmiot. Nauka."
+    },
+    {
+        "code": "08737",
+        "flavor": "Takada zostawiła tu część zapasów. Może do czegoś wam się przydadzą.",
+        "name": "Rzeczy Takady",
+        "text": "Szybka. Zagraj podczas dowolnego okna [fast].\nZyskujesz 3 żetony zasobów i dobierasz 1 kartę. Usuń Rzeczy Takady z gry.",
+        "traits": "Zapasy."
+    },
+    {
+        "code": "08738",
+        "name": "Anyu",
+        "subname": "Wierna towarzyszka",
+        "text": "[fast] Wyczerp Anyu: wybierz jedno albo odrzuć Anyu, aby wybrać do trzech (w dowolnej kolejności) –\n- Porusz się do połączonej lokalizacji.\n- Dostajesz +2 do wartości umiejętności do następnego testu umiejętności w tej rundzie.\n- <b>Wymykanie się.</b> Podejmij próbę wymknięcia się z podstawową umiejętnością [agility] o wartości 4.",
+        "traits": "Sprzymierzeniec. Stworzenie.",
+        "slot": "Sprzymierzeniec"
+    }
+]

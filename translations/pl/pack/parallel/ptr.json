@@ -1,0 +1,26 @@
+[
+    {
+        "code": "90059",
+        "flavor": "„Jego praca jeszcze się nie skończyła”.",
+        "name": "Zoey Samaras",
+        "subname": "Szef kuchni",
+        "text": "[reaction] Po tym, jak zadasz wrogowi 1 lub więcej obrażeń: dodaj 1 żeton [bless] do worka chaosu. (Limit raz na fazę).\n[fast] Przed odkryciem żetonów chaosu podczas ataku, usuń 3 żetony [bless] z worka chaosu: ten atak zadaje +1 obrażenie. (Limit raz na rundę).\nEfekt [elder_sign]: +1 za każdy żeton [bless] w worku chaosu.",
+        "traits": "Wyznawca. Łowca.",
+        "back_flavor": "Zoey wiedziała, że jest wyjątkowa. Wiedziała to od chwili, gdy Bóg przemówił do niej pamiętnej nocy, kiedy miała zaledwie sześć lat… nocy, kiedy straszliwy pożar odebrał jej rodziców. Powiedział jej wtedy, że wybrał ją spośród wszystkich ludzi na świecie, aby została Jego posłańcem. Będzie bronić niewinnych i karać niegodziwców. Od tamtej pory On przemawia do niej w ciężkich chwilach, przynosząc radę i wsparcie. Zoey podróżuje od miasta do miasta, zatrudniając się jako szef kuchni, aby zarobić na życie. Kiedy nie pracuje, nocami skrada się w ciemnościach, prowadzona głosem Pana. Jeśli natrafi na niegodziwość, niszczy ją bez wahania i wyrzutów sumienia.",
+        "back_text": "<b>Rozmiar talii</b>: 30.\n<b>Opcje tworzenia talii</b>: Karty Strażnika ([guardian]) o poziomie 0–3, karty z cechą [[Błogosławiony]] i [[Amulet]] o poziomie 0–4, karty neutralne o poziomie 0–5, do 5 innych kart Mistyka ([mystic]) o poziomie 0.\n<b>Wymogi tworzenia talii</b> (nie wliczane do wielkości talii): Krzyż Zoey, Ukarać niegodziwców, 1 losowe podstawowe osłabienie."
+    },
+    {
+        "code": "90060",
+        "name": "Krzyż Zoey",
+        "subname": "Symbol praworządności",
+        "text": "Tylko talia Zoey Samaras. Zaawansowana.\n[reaction] Po tym, jak wejdziesz w zwarcie z wrogiem, wyczerp Krzyż Zoey i wydaj 1 żeton zasobu: zadaj 1 obrażenie danemu wrogowi.\n[fast] Usuń 2 żetony [bless] z worka chaosu: wejdź w zwarcie z wrogiem w twojej lokalizacji.",
+        "traits": "Przedmiot. Amulet.",
+        "slot": "Drobiazg"
+    },
+    {
+        "code": "90061",
+        "name": "Ukarać niegodziwców",
+        "text": "Zaawansowana. Wróg, do którego dołączono tę kartę, dostaje +2 do walki i +2 do wytrzymałości.\n<b>Odkrycie</b> – Odrzucaj karty z wierzchu talii spotkań, dopóki nie odrzucisz wroga. Dołącz Ukarać niegodziwców do danego wroga i rozstaw go w lokalizacji znajdującej się najdalej od ciebie.\n<b>Wymuszony</b> – Kiedy gra się kończy, jeśli wróg, do którego dołączono tę kartę, znajduje się w grze: Zoey Samaras otrzymuje 1 punkt traumy psychicznej.",
+        "traits": "Zadanie."
+    }
+]

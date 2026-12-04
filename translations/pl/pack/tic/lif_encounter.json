@@ -1,0 +1,238 @@
+[
+    {
+        "code": "07231",
+        "name": "Światło pośród mgieł",
+        "text": "Łatwy / Standardowy\n[skull]: –1. Jeśli twoja lokalizacja jest zalana, odkryj dodatkowy żeton chaosu.\n[cultist]: –2. Jeśli ten test zakończy się porażką, po jego zakończeniu podnieś poziom zalania twojej lokalizacji.\n[tablet]: –3. Jeśli ten test zakończy się porażką i twoja lokalizacja jest zalana, otrzymujesz 1 obrażenie.\n[elder_thing]: –4. Jeśli ten test zakończy się porażką, porusz najbliższego przygotowanego, niebędącego w zwarciu wroga 1 raz w stronę twojej lokalizacji. Podczas tego ruchu traci on słowo kluczowe Powściągliwy.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –2. Jeśli twoja lokalizacja jest zalana, odkryj dodatkowy żeton chaosu.\n[cultist]: –2. Jeśli ten test zakończy się porażką, po jego zakończeniu podnieś poziom zalania twojej lokalizacji (jeśli nie możesz, zamiast tego otrzymujesz 1 punkt przerażenia).\n[tablet]: –3. Jeśli ten test zakończy się porażką i twoja lokalizacja jest zalana, otrzymujesz 2 obrażenia.\n[elder_thing]: –4. Porusz najbliższego, niebędącego w zwarciu wroga 1 raz w stronę twojej lokalizacji. Podczas tego ruchu traci on słowo kluczowe Powściągliwy."
+    },
+    {
+        "code": "07232",
+        "flavor": "Gęsta mgła spowija latarnię morską niczym pozaziemska zasłona. Fale uderzają o przybrzeżne skały niczym głodne, mokre języki. Na niebie nad wami księżyc świeci nienaturalnie jasno. Macie dziwne przeczucie, że nie jesteście tu sami...",
+        "name": "Mgła nad zatoką",
+        "text": "Lokalizacje znajdujące się w tym samym rzędzie są ze sobą połączone.\n<b>Wymuszony</b> – Kiedy ta tajemnica postępuje: porusz wszystkie znajdujące się na niej żetony zagłady na następną tajemnicę.",
+        "back_name": "Zasadzka!",
+        "back_flavor": "Nie zauważacie nadchodzącego ataku, dopóki nie jest za późno. Gdy tylko skręcacie za róg, coś uderza was w głowę i zataczacie się. Napastnik przygniata was do ściany, a jego uśmiech jest pełen ostrych, spiczastych zębów. Rozpoznajecie odpychającą twarz z waszych wspomnień.\n„To znowu wy” – mówi Oceiros z nutką zaskoczenia w skrzekliwym głosie. – „Więc to wy ciągle węszycie. To bez znaczenia. To koniec waszych knowań”.",
+        "back_text": "Rozstaw odłożonego na bok wroga Oceirosa Marsha w zwarciu z głównym badaczem. Umieść odłożony na bok niebieski klucz na Oceirosie Marshu.\nWtasuj do talii spotkań każdą odłożoną na bok kopię karty Solą w oku.\nKażdy badacz traci wszystkie swoje żetony wskazówek.\nUmieść odłożoną na bok lokalizację Piwnica latarni w grze, bezpośrednio pod Schodami w latarni.\nSpowoduj postęp talii aktów bezpośrednio do aktu 2a <i>(nie rozpatruj aktu 1b)</i>."
+    },
+    {
+        "code": "07233",
+        "flavor": "Zakon wie, że tu jesteście. Nie macie czasu do stracenia – musicie znaleźć drogę do ich kryjówki, nim was złapią!",
+        "name": "Niezmienny jak morze",
+        "text": "Lokalizacje znajdujące się w tym samym rzędzie są ze sobą połączone.\n<b>Wymuszony</b> – Kiedy badacz zostanie pojmany: spowoduj postęp tej tajemnicy.\n<b>Wymuszony</b> – Kiedy ta tajemnica postępuje: porusz wszystkie znajdujące się na niej żetony zagłady na następną tajemnicę.",
+        "back_name": "Schwytani przez Istoty z Głębin",
+        "back_flavor": "Nagle wpadacie w zasadzkę tak wielu odrażających hybryd, że nie jesteście w stanie ich odeprzeć. Zimne, pokryte łuskami dłonie chwytają was za ręce i wykręcają je do tyłu. Nawet nie wiecie kiedy, zarzucają wam worki na głowy. Próbujecie opierać się waszym porywaczom, jednak bezskutecznie: mają zarówno przewagę liczebną, jak i siłową. „Zabrać ich na dół” – rozkazuje skrzeczący głos. – „Muszą ponieść konsekwencje wtargnięcia na świętą ziemię”.",
+        "back_text": "Każdy badacz zostaje pojmany. Umieść wszystkie posiadane przez nich klucze na Celach. Jeśli Oceiros Marsh jest w grze, odłóż go na bok, poza grę. Wtasuj do talii spotkań każdą odłożoną na bok kopię Wziętego do niewoli.\nOdkryj Piwnicę latarni. Umieść Zatopioną grotę <i>(Dolne głębiny)</i> w grze, bezpośrednio pod Zatopioną grotą <i>(Górne głębiny)</i> oraz Zatopioną grotę <i>(Ostateczne głębiny)</i> w grze, bezpośrednio pod Zatopioną grotą <i>(Dolne głębiny)</i>. Następnie umieszczaj w grze losowe odłożone na bok lokalizacje Podmokły tunel, dopóki w każdym rzędzie nie będzie dokładnie 4 lokalizacji, z wyjątkiem rzędu z Pomieszczeniem z lampą. <i>(Sprawdź rozmieszczenie lokalizacji w Księdze kampanii)</i>.\nSpowoduj postęp talii aktów bezpośrednio do aktu 3a <i>(nie rozpatruj aktu 2b)</i>."
+    },
+    {
+        "code": "07234",
+        "flavor": "Dopada was znajome uczucie chłodu, gdy zauważacie podnoszący się poziom wody w tunelach. Nadciąga przypływ. Jeśli się nie pospieszycie, niewiele pozostanie do zbadania. Na szczęście nadal macie drogę ucieczki, nawet jeśli fala nadejdzie zbyt szybko...",
+        "name": "Przypływ",
+        "text": "Lokalizacje znajdujące się w tym samym rzędzie są ze sobą połączone.",
+        "back_name": "W zamknięciu",
+        "back_flavor": "Znajome, ciężkie oddechy odbijają się od gładkich skał jaskiń i kamiennych ścian latarni morskiej. Chowacie się za jakąś osłoną, gdy słyszycie zbliżające się kroki. Do waszych uszu dociera głośne skrzypienie i trzask ciężkich metalowych drzwi, a następnie charakterystyczne kliknięcie, przez które na chwilę zamieracie. Ktoś zamknął drzwi do latarni morskiej na górze...",
+        "back_text": "Przeszukaj wszystkie obszary poza grą w poszukiwaniu Oceirosa Marsha i rozstaw go w Zatopionej grocie <i>(Górne głębiny)</i>.\nUsuń z gry każdą lokalizację [[Sokoli Przylądek]] (lub dodaj ją do puli zwycięstwa, jeśli posiada wartość <b>Zwycięstwo X</b> i nie ma na niej żadnych żetonów wskazówek). Porusz każdego znajdującego się w danych lokalizacjach wroga i badacza do Zatopionej groty <i>(Górne głębiny)</i>. Każda inna karta w danych lokalizacjach zostaje odrzucona.\nZnajdź 4 znajdujące się najniżej lokalizacje, którym można podnieść poziom zalania. Podnieś poziom zalania każdej z nich."
+    },
+    {
+        "code": "07235",
+        "flavor": "Odgłos rozbijających się o brzeg fal rozbrzmiewa echem w porowatych tunelach pod latarnią morską. Krew pulsuje wam w uszach, gdy staracie się zdążyć przed napływem wody.",
+        "name": "Koszmar na Sokolim Przylądku",
+        "text": "Oceiros Marsh dostaje +2 [per_investigator] do wytrzymałości.\nLokalizacje znajdujące się w tym samym rzędzie są ze sobą połączone.\n<i>(Uwaga – scenariusz może się nie zakończyć, gdy ta tajemnica postąpi, jednak fala będzie coraz bliżej...)</i>.",
+        "back_name": "Pełen przypływ",
+        "back_flavor": "Poziom wody nieustannie się podnosi...",
+        "back_text": "Znajdź 4 znajdujące się najniżej lokalizacje, którym można podnieść poziom zalania. Podnieś poziom zalania każdej z nich. Jeśli nie możesz, przejdź do <b>(→Z3)</b>. W przeciwnym razie odwróć tę tajemnicę z powrotem i kontynuuj grę."
+    },
+    {
+        "code": "07236",
+        "flavor": "Wszystkie dowody wskazują na to, że ta latarnia morska jest bazą dla działań Ezoterycznego Zakonu Dagona. Nie zostało już zbyt wiele Innsmouth do zbadania, więc to wasza największa szansa na znalezienie odpowiedzi. Co właściwie planuje Zakon? Musicie się dowiedzieć, zanim zorientują się, że tu jesteście...",
+        "name": "Latarnia morska",
+        "text": "<b>Cel</b> – Wydaj wymaganą liczbę żetonów wskazówek, zanim nastąpi postęp tajemnicy.",
+        "back_name": "Podsłuchiwanie wroga",
+        "back_flavor": "Przechodząc na palcach przez starą, dotkniętą zębem czasu konstrukcję, słyszycie stłumioną rozmowę z małego domku przy latarni morskiej. Przyciskacie uszy do pobliskiej ściany i zamieracie w idealnym bezruchu, a wasze serca walą jak szalone.\n„Znajdźcie ich” – rozlega się głęboki, rechoczący głos. – „Nie pozwólcie im dotrzeć do groty. Należy chronić tajemnice Zakonu”.\n„Tak, Oceirosie” – kilka cichych głosów odpowiada jednomyślnie. Czekacie, aż odgłos kroków ucichnie, i wracacie do swojego śledztwa. Wygląda na to, że przeczucie was nie myliło. Oceiros tu jest!",
+        "back_text": "Rozstaw odłożonego na bok wroga Oceirosa Marsha w Domu latarnika, wyczerpanego. Umieść na nim odłożony na bok niebieski klucz.\nWtasuj do talii spotkań każdą odłożoną na bok kopię karty Solą w oku.\nUmieść odłożoną na bok lokalizację Piwnica latarni w grze, bezpośrednio pod Schodami w latarni.\nSpowoduj postęp talii tajemnic bezpośrednio do tajemnicy 2a <i>(nie rozpatruj tajemnicy 1b)</i>."
+    },
+    {
+        "code": "07237",
+        "flavor": "Sokoli Przylądek kryje wiele sekretów, które Zakon wolałby zachować przed wami w tajemnicy. Być może uporanie się z Oceirosem otworzy wam drogę.",
+        "name": "Szukanie ścieżki",
+        "text": "<b>Cel</b> – Jeśli dowolny badacz wejdzie do Piwnicy latarni, zanim nastąpi postęp tajemnicy, spowoduj postęp tej talii.",
+        "back_name": "Eksplorowanie głębin",
+        "back_flavor": "Używacie klucza Oceirosa, by otworzyć drzwi do piwnicy latarni morskiej, spodziewając się, że zobaczycie małą kamienną piwniczkę. Zamiast tego znajdujecie sieć zalanych jaskiń rozciągających się w głąb zbocza Sokolego Przylądka, być może nawet poniżej poziomu morza. Mieliście rację, przybywając tutaj – kto wie, jakie tajemnice ukrywa Zakon z dala od wścibskich oczu?",
+        "back_text": "Jeśli Oceiros Marsh jest w grze, dodaj go do puli zwycięstwa.\nUmieść Zatopioną grotę <i>(Dolne głębiny)</i> w grze, bezpośrednio pod Zatopioną grotą <i>(Górne głębiny)</i> oraz Zatopioną grotę <i>(Ostateczne głębiny)</i> w grze, bezpośrednio pod Zatopioną grotą <i>(Dolne głębiny)</i>. Następnie umieszczaj w grze losowe odłożone na bok lokalizacje Podmokły tunel, dopóki w każdym rzędzie nie będzie dokładnie 4 lokalizacji, z wyjątkiem rzędu z Pomieszczeniem z lampą. <i>(Sprawdź rozmieszczenie lokalizacji w Księdze kampanii)</i>.\nWtasuj do talii spotkań każdą odłożoną na bok kopię Wziętego do niewoli.\nSpowoduj postęp talii tajemnic bezpośrednio do tajemnicy 3a <i>(nie rozpatruj tajemnicy 2b)</i>."
+    },
+    {
+        "code": "07238",
+        "flavor": "Głęboko pod latarnią morską znajduje się sieć tuneli skrywająca informacje na temat działalności Zakonu. Musicie dowiedzieć się jak najwięcej, zanim stąd uciekniecie.",
+        "name": "Wyznawcy Głębi",
+        "text": "<b>Wymuszony</b> – Koniec fazy badaczy: każdy badacz w całkowicie zalanej lokalizacji musi otrzymać 3 obrażenia albo poruszyć się do lokalizacji znajdującej się bezpośrednio pod jego lokalizacją.\n<b>Cel</b> – Jeśli każdy niepokonany badacz zrezygnował, talia postępuje. <i>(Wskazówka – Zanim opuścicie to miejsce, warto znaleźć to, po co tu przyszliście. Czarny i czerwony klucz reprezentują rzeczy, których potrzebujecie najbardziej)</i>.",
+        "back_name": "Droga do Y’ha-nthlei",
+        "back_text": "<b>Jeśli przynajmniej 1 badacz zrezygnował w Sali księżycowej:</b>\n<blockquote><i>Podwodne tunele zdają się ciągnąć w nieskończoność, zamieniając się w pogrążone w mroku wiry. Ciemna, słona woda uderza o szklane hełmy waszych kombinezonów. Wydaje wam się, że minęła cała wieczność, zanim wyłaniacie się z wody w zimne wieczorne powietrze, wyziębieni do szpiku kości. Gdy tylko docieracie do brzegu, zdejmujecie z siebie ciężkie skafandry, kawałek po kawałku.</i></blockquote>\n<b>(→Z1)</b>\n<hr><b>Jeśli każdy badacz, który zrezygnował, zrobił to w Stróżówce na Sokolim Przylądku:</b>\n<blockquote><i>Uciekacie w samotny las, z trudem łapiąc powietrze. W jakiś sposób po raz kolejny udało wam się wymknąć mieszkańcom Głębi.</i></blockquote>\n<b>(→Z2)</b>"
+    },
+    {
+        "code": "07239",
+        "name": "Stróżówka na Sokolim Przylądku",
+        "text": "Stróżówka na Sokolim Przylądku nie może zostać całkowicie zalana.\n[action]: <b>Rezygnacja.</b> Zmierzasz z powrotem w stronę lasu, pozostawiając latarnię i jej tajemnice daleko w tyle. Jeśli kontrolujesz czarny lub czerwony klucz, umieść każdy z nich na obecnym akcie.",
+        "traits": "Sokoli Przylądek.",
+        "back_flavor": "Gęsta mgła osłania was, gdy wspinacie się szlakiem prowadzącym na Sokoli Przylądek. Przy odrobinie szczęścia może okazać się, że latarnia morska została porzucona... Ale szczęście jakoś ostatnio nie jest po waszej stronie.",
+        "back_text": "Stróżówka na Sokolim Przylądku nie może zostać całkowicie zalana."
+    },
+    {
+        "code": "07240",
+        "name": "Schody w latarni",
+        "text": "Schody w latarni nie mogą zostać całkowicie zalane.\n[fast] Jeśli jakieś atuty fabularne z cechą [[Relikwia]] są obecnie odłożone na bok: dodaj 1 z nich na twoją rękę.",
+        "traits": "Sokoli Przylądek.",
+        "back_flavor": "Ciężkie drzwi prowadzące do latarni morskiej są uchylone. Ktoś tu niedawno był…",
+        "back_text": "Schody w latarni nie mogą zostać całkowicie zalane."
+    },
+    {
+        "code": "07241",
+        "name": "Pomieszczenie z lampą",
+        "text": "Pomieszczenie z lampą nie może zostać zalane.\n<b>Wymuszony</b> – Po tym, jak Pomieszczenie z lampą zostanie odkryte: umieść na nim odłożony na bok biały klucz.",
+        "traits": "Sokoli Przylądek.",
+        "back_flavor": "Schody zwieńczone są wąskimi, drewnianymi drzwiami powykrzywianymi od ciągłych deszczy. Drzwi blokują drogę do pomieszczenia z lampą na szczycie latarni morskiej.",
+        "back_text": "Pomieszczenie z lampą nie może zostać zalane."
+    },
+    {
+        "code": "07242",
+        "name": "Urwisko Sokolego Przylądka",
+        "text": "Urwisko Sokolego Przylądka nie może zostać całkowicie zalane.\n[fast] Jeśli kontrolujesz biały klucz: przy pomocy białego klucza spoglądasz w ciemny, ogarnięty burzą horyzont i coś rozbłyska w twojej pamięci. Przeczytaj <b>Wspomnienie XII</b> z Księgi kampanii.",
+        "traits": "Sokoli Przylądek.",
+        "back_flavor": "Ostre klify sterczą nad wybrzeżem Innsmouth. Ciemne fale rozbijają się o poszarpane skały. Upadek stąd z pewnością byłby śmiertelny.",
+        "back_text": "Urwisko Sokolego Przylądka nie może zostać całkowicie zalane."
+    },
+    {
+        "code": "07243",
+        "name": "Dom latarnika",
+        "text": "Dom latarnika nie może zostać całkowicie zalany.\n<b>Wymuszony</b> – Po tym, jak Dom latarnika zostanie odkryty: umieść na nim odłożony na bok żółty klucz.",
+        "traits": "Sokoli Przylądek.",
+        "back_flavor": "Stojący obok latarni domek jest w ruinie. To dziwne, że drzwi nie wypadły jeszcze z zawiasów. Kryjące się za nimi wnętrze budynku śmierdzi rybami i pleśnią.",
+        "back_text": "Dom latarnika nie może zostać całkowicie zalany."
+    },
+    {
+        "code": "07244",
+        "flavor": "Cóż, to z pewnością nie jest piwnica.",
+        "name": "Zatopiona grota",
+        "subname": "Górne głębiny",
+        "text": "[fast] Badacze w tej lokalizacji mogą, jako grupa, wydać 1 [per_investigator] żetonów wskazówek: podejrzyj odkrytą stronę dowolnej lokalizacji Podmokły tunel w tym rzędzie.",
+        "traits": "Jaskinia.",
+        "back_name": "Piwnica latarni",
+        "back_flavor": "Solidna kłódka blokuje drogę prowadzącą prawdopodobnie do małej piwnicy pod latarnią morską.",
+        "back_text": "Drzwi prowadzące do piwnicy latarni są zablokowane. Nie możesz wejść do tej lokalizacji, chyba że kontrolujesz niebieski klucz."
+    },
+    {
+        "code": "07245",
+        "name": "Zatopiona grota",
+        "subname": "Dolne głębiny",
+        "text": "[fast] Badacze w tej lokalizacji mogą, jako grupa, wydać 1 [per_investigator] żetonów wskazówek: podejrzyj odkrytą stronę dowolnej lokalizacji Podmokły tunel w tym rzędzie.",
+        "traits": "Jaskinia.",
+        "back_flavor": "Rozchwiane drewniane schody przecinają skorupę klifu, prowadząc głębiej pod ziemię."
+    },
+    {
+        "code": "07246",
+        "name": "Zatopiona grota",
+        "subname": "Ostateczne głębiny",
+        "text": "[fast] Badacze w tej lokalizacji mogą, jako grupa, wydać 1 [per_investigator] żetonów wskazówek: podejrzyj odkrytą stronę dowolnej lokalizacji Podmokły tunel w tym rzędzie.",
+        "traits": "Jaskinia.",
+        "back_flavor": "Rozchwiane drewniane schody przecinają skorupę klifu, prowadząc głębiej pod ziemię."
+    },
+    {
+        "code": "07247",
+        "name": "Świątynia Hydry",
+        "text": "Żetony wskazówek na Świątyni Hydry nie mogą być odkrywane inaczej niż w wyniku badania.\nDopóki badacz w Świątyni Hydry kontroluje zielony klucz, Świątynia Hydry dostaje –3 do wartości zasłony.\n<b>Wymuszony</b> – Po tym, jak Świątynia Hydry zostanie odkryta: umieść na niej odłożony na bok czerwony klucz.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07248",
+        "name": "Wylęgarnia Istot z Głębin",
+        "text": "[fast] Jeśli kontrolujesz fioletowy klucz: porównujesz fioletowy klucz do nienaturalnie dużych jaj wyściełających zalaną komorę i coś sobie przypominasz. Przeczytaj <b>Wspomnienie XIII</b> z Księgi kampanii.\n<b>Wymuszony</b> – Po tym, jak Wylęgarnia Istot z Głębin zostanie odkryta: podnieś jej poziom zalania.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07249",
+        "name": "Sala księżycowa",
+        "text": "[action] Jeśli Sala księżycowa jest niezalana: <b>Rezygnacja.</b> Ubierasz jeden z porzuconych skafandrów i nurkujesz w lustrzaną taflę. Jeśli kontrolujesz czarny lub czerwony klucz, umieść każdy z nich na obecnym akcie.\n<b>Wymuszony</b> – Po tym, jak Sala księżycowa zostanie odkryta: podnieś jej poziom zalania.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07250",
+        "name": "Zatopione archiwa",
+        "text": "Dopóki Zatopione archiwa są zalane, nie można odkrywać w nich żetonów wskazówek.\n<b>Wymuszony</b> – Po tym, jak Zatopione archiwa zostaną odkryte: zostają całkowicie zalane. Umieść na nich odłożony na bok czarny klucz.",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07251",
+        "name": "Pompownia",
+        "text": "[action]: wykonaj test [intellect] (2) lub [agility] (2). Jeśli test zakończy się sukcesem, wybierz 2 lokalizacje. Obniż poziom zalania jednej z danych lokalizacji i podnieś poziom zalania drugiej (jeśli test zakończył się sukcesem o 2 lub więcej, możesz zamiast tego wybrać tylko jedną lokalizację i obniżyć jej poziom zalania).",
+        "traits": "Jaskinia.",
+        "back_name": "Podmokły tunel",
+        "back_flavor": "Powietrze jest tutaj lodowate i nie słychać żadnego dźwięku oprócz cichego kapania na szorstkie, kamienne podłoże. Drżysz, ale idziesz dalej..."
+    },
+    {
+        "code": "07252",
+        "name": "Pojmani!",
+        "text": "<b>Za pierwszym razem, gdy badacz zostanie pojmany, odczytaj poniższy fragment:</b>\n<blockquote><i>Zostałeś związany i zawleczony głęboko pod ziemię, a następnie wrzucony do zamkniętej celi, otoczonej ze wszystkich stron wilgotnymi kamiennymi ścianami. Kroki porywacza cichną w oddali i nikt nie jest w stanie usłyszeć twojego krzyku.</i></blockquote>\nUsuń pojmanego badacza z jego lokalizacji i cofnij na jego rękę każdy atut znajdujący się w jego strefach rąk.\nPrzekręć małą kartę danego badacza o 90 stopni, aby zaznaczyć, że został on pojmany. Pojmani badacze nie mogą się poruszać, walczyć ani wchodzić w zwarcie.\nOdwróć tę kartę fabuły na stronę z „Celami” i umieść ją w grze. Nie znajduje się ona w żadnym z istniejących rzędów ani kolumn i jest połączona jedynie z lokalizacjami Zatopiona grota poprzez jej symbole połączeń. Umieść pojmanego badacza w Celach.\nOd tego momentu za każdym razem, gdy badacz zostaje pojmany, rozpatrz ten sam efekt (cofnij na jego rękę wszystkie atuty znajdujące się w jego strefach rąk, przekręć o 90 stopni jego małą kartę badacza i umieść go w Celach)."
+    },
+    {
+        "code": "07252b",
+        "name": "Cele",
+        "text": "Cele nie mogą być zalane.\nWrogowie nie mogą wejść ani zostać rozstawieni w Celach (jeśli jakiś miałby zostać tu rozstawiony, zamiast tego rozstaw go w dowolnej Zatopionej grocie).\n[action]: wykonaj test [combat] (3), aby wyłamać kraty, albo [agility] (3), aby otworzyć zamek. Jeśli kontrolujesz żółty klucz, ten test automatycznie kończy się sukcesem. Jeśli test zakończy się sukcesem, uwolnij badacza, który jest tu pojmany.",
+        "traits": "Jaskinia."
+    },
+    {
+        "code": "07253",
+        "name": "Oceiros Marsh",
+        "subname": "Latarnik",
+        "text": "Łowca. Mściwy.\nOceiros Marsh dostaje +2 do wymykania się, dopóki jego lokalizacja jest zalana.\n<b>Wymuszony</b> – Po tym, jak próba wymknięcia się Oceirosowi Marshowi zakończy się sukcesem: za każdy punkt, o który twój test zakończył się sukcesem, przejmij kontrolę nad 1 znajdującym się na nim kluczem.\n<b>Wymuszony</b> – Po tym, jak Oceiros Marsh zaatakuje cię podczas fazy wrogów: zostajesz pojmany. Umieść wszystkie twoje klucze na Oceirosie Marshu.",
+        "traits": "Humanoid. Istota z Głębin. Hybryda. Elitarny."
+    },
+    {
+        "code": "07254",
+        "name": "Opiekunka Istot z Głębin",
+        "text": "Powściągliwy. Mściwy.\nDopóki Opiekunka Istot z Głębin nie jest w zwarciu, każdy inny wróg z cechą [[Istota z Głębin]] w jej lokalizacji lub połączonej lokalizacji dostaje +1 do walki i +1 do wymykania się.\n<b>Wymuszony</b> – Po tym, jak Opiekunka Istot z Głębin wejdzie z tobą w zwarcie: dobierz wierzchnią kartę talii spotkań. Dana karta traci słowo kluczowe Mroczna fala.",
+        "traits": "Humanoid. Potwór. Istota z Głębin."
+    },
+    {
+        "code": "07255",
+        "name": "Nowo wykluta Istota z Głębin",
+        "text": "Mroczna fala.\n<b>Wymuszony</b> – Po tym, jak wejdziesz w zwarcie z Nowo wyklutą Istotą z Głębin: musisz stracić 1 akcję albo atakuje cię.\n<b>Wymuszony</b> – Po tym, jak pokonasz Nowo wyklutą Istotę z Głębin: porusz najbliższego, niebędącego w zwarciu wroga z cechą [[Istota z Głębin]] 1 raz w kierunku twojej lokalizacji. Podczas tego ruchu dany wróg traci słowo kluczowe Powściągliwy.",
+        "traits": "Potwór. Istota z Głębin."
+    },
+    {
+        "code": "07256",
+        "name": "Ohydna kołysanka",
+        "text": "<b>Odkrycie</b> – Jeśli w grze nie ma żadnych wrogów z cechą [[Istota z Głębin]], Ohydna kołysanka zyskuje słowo kluczowe Mroczna fala. W przeciwnym razie znajdź wroga z cechą [[Istota z Głębin]] o najwyższej wartości walki. Wykonaj test [willpower] (X), gdzie X to wartość walki danego wroga. Jeśli test zakończy się porażką, otrzymujesz 2 punkty przerażenia.",
+        "traits": "Koszmar."
+    },
+    {
+        "code": "07257",
+        "name": "Pocałunek morza",
+        "text": "<b>Odkrycie</b> – Wykonaj test [combat] (2). Podnieś poziom trudności tego testu o 2, jeśli znajdujesz się w zalanej lokalizacji. Jeśli test zakończy się porażką, otrzymujesz 1 obrażenie i umieść Pocałunek morza w grze, w twoim obszarze zagrożenia.\nNie możesz zyskiwać żetonów zasobów ani dobierać kart.\n<b>Wymuszony</b> – Koniec fazy wrogów: odrzuć Pocałunek morza.",
+        "traits": "Klątwa. Niebezpieczeństwo."
+    },
+    {
+        "code": "07258",
+        "name": "Pełnia",
+        "text": "<b>Odkrycie</b> – Wykonaj test [willpower] (3). Jeśli test zakończy się porażką, umieść Pełnię w grze, w twoim obszarze zagrożenia.\n<b>Wymuszony</b> – Po tym, jak wejdziesz do zalanej lokalizacji: otrzymujesz 1 punkt przerażenia.\n<b>Wymuszony</b> – Koniec twojej tury: odrzuć Pełnię.",
+        "traits": "Omen. Koszmar."
+    },
+    {
+        "code": "07259",
+        "name": "Solą w oku",
+        "text": "<b>Odkrycie</b> – Dołącz do Oceirosa Marsha, nawet jeśli znajduje się w puli zwycięstwa.\n<b>Wymuszony</b> – Po tym, jak Oceiros Marsh poruszy się w wyniku działania jego słowa kluczowego Łowca, jeśli nie jest w zwarciu: rozpatrz ponownie jego słowo kluczowe Łowca. Nie może atakować podczas tej fazy. (Limit raz na rundę).\n<b>Wymuszony</b> – Kiedy Oceiros atakuje: ten atak zadaje +1 obrażenie i +1 punkt przerażenia. Odrzuć tę kartę.",
+        "traits": "Zamiar."
+    },
+    {
+        "code": "07260",
+        "flavor": "Zostajesz wrzucony do ciemnej celi i słyszysz mrożące krew w żyłach kliknięcie zamykającego się za tobą zamka.",
+        "name": "Wzięty do niewoli",
+        "text": "<b>Odkrycie</b> – Wykonaj test [agility] (4). Jeśli test zakończył się porażką, zostajesz pojmany; umieść wszystkie twoje klucze na Celach.",
+        "traits": "Zamiar."
+    }
+]

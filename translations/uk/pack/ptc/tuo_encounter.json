@@ -221,26 +221,28 @@
     {
         "code": "03184",
         "flavor": "Sometimes the most terrifying of foes is one’s own mind.",
-        "name": "Mad Patient",
-        "text": "<b>Spawn</b> - Nearest Asylum Halls.\n<b>Prey</b> - Most remaining sanity.\n<b>Forced</b> - When you attack Mad Patient: Take 1 horror.",
+        "name": "Haunted Patient",
+        "text": "<b>Spawn</b> - Nearest Asylum Halls.\n<b>Prey</b> - Most remaining sanity.\n<b>Forced</b> - When you attack Haunted Patient: Take 1 horror.",
         "traits": "Humanoid. Lunatic."
     },
     {
         "code": "03185",
         "flavor": "\"What are you doing? I’m not crazy!\"",
         "name": "Straitjacket",
-        "text": "<b>Revelation</b> - If there is no copy of Straitjacket in your threat area, put Straitjacket into play in your threat area as an asset that takes up a body slot and 2 hand slots. Return each asset in those slots to your hand. This card cannot leave play except by the ability below.\n[action] [action]: Discard Straitjacket.",
+        "text": "<b>Revelation</b> - If there is no copy of Straitjacket in your threat area, put Straitjacket into play in your threat area as an asset that takes up a body slot and 2 hand slots. Return each asset in those slots to your hand. This card cannot leave play except by the ability below.\n[action][action]: Discard Straitjacket.",
         "traits": "Item. Clothing."
     },
     {
         "code": "03186",
-        "name": "Gift of Madness (Pity)",
+        "name": "Gift of Madness",
+        "subname": "Pity",
         "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add Gift of Madness (Pity) to your hand.\nYou cannot attack [[Lunatic]] enemies.\n[action]: Randomly choose 1 enemy from among the set-aside [[Monster]] enemies and place it beneath the act deck without looking at it. Discard Gift of Madness (Pity) from your hand.",
         "traits": "Terror."
     },
     {
         "code": "03187",
-        "name": "Gift of Madness (Misery)",
+        "name": "Gift of Madness",
+        "subname": "Misery",
         "text": "Peril. Hidden.\n<b>Revelation</b> - Secretly add Gift of Madness (Misery) to your hand.\nYou cannot trigger [action] abilities on locations.\n[action]: Randomly choose 1 enemy from among the set-aside [[Monster]] enemies and place it beneath the act deck without looking at it. Discard Gift of Madness (Misery) from your hand.",
         "traits": "Terror."
     },

@@ -28,13 +28,13 @@
     {
         "code": "60104",
         "name": "Selbstzerstörerisch",
-        "text": "<b>Enthüllung</b> - Bringe Selbstzerstörerisch in deiner Bedrohungszone ins Spiel.\n<b>Erzwungen</b> - Sobald du einem Gegner 1 oder mehr Schaden zufügst: Du nimmst 1 Schaden.\n[action] [action]: Lege Selbstzerstörerisch ab.",
+        "text": "<b>Enthüllung</b> - Bringe Selbstzerstörerisch in deiner Bedrohungszone ins Spiel.\n<b>Erzwungen</b> - Sobald du einem Gegner 1 oder mehr Schaden zufügst: Du nimmst 1 Schaden.\n[action][action]: Lege Selbstzerstörerisch ab.",
         "traits": "Makel."
     },
     {
         "code": "60105",
         "name": "Boxhandschuhe",
-        "text": "Du bekommst +1 [combat], solange du kämpfst.\n[reaction] Nachdem du einen Gegner besiegt hast, erschöpfe Boxhandschuhe: Durchsuche die obersten 6 Karten deines Decks nach einer [[Geist]]-Ereigniskarte und füge sie deiner Hand hinzu. Miche dein Deck.",
+        "text": "Du bekommst +1 [combat], solange du kämpfst.\n[reaction] Nachdem du einen Gegner besiegt hast, erschöpfe Boxhandschuhe: Durchsuche die obersten 6 Karten deines Decks nach einer [[Geist]]-Ereigniskarte und füge sie deiner Hand hinzu. Mische dein Deck.",
         "traits": "Gegenstand. Waffe.",
         "slot": "Hand x2"
     },
@@ -50,14 +50,14 @@
         "flavor": "„Mit Eisen und Salz. Mit Wasser und Feuer.”",
         "name": "Grete Wagner",
         "subname": "Die Läuternde",
-        "text": "Du bekommst +1 [combat].\n[reaction] NAchdem du einen Gegner besiegt hast, erschöpfe Grete Wagner und füge ihr 1 Schaden zu: Du entdeckst 1 Hinweis an deinem Ort.",
+        "text": "Du bekommst +1 [combat].\n[reaction] Nachdem du einen Gegner besiegt hast, erschöpfe Grete Wagner und füge ihr 1 Schaden zu: Du entdeckst 1 Hinweis an deinem Ort.",
         "traits": "Verbündeter. Jäger.",
         "slot": "Verbündeter"
     },
     {
         "code": "60109",
         "name": "Unnachgiebig",
-        "text": "[reaction] Sobald du einem Gegner überschüssigen Schaden zufügst, erschöpfe Unnachgiebig: Platziere jenen überschüssigen Schaden auf Unnachgiebig.\n[fast] Lege Unnachgiebig ab: Du erhälst Ressourcen in Höhe der Schadensmenge auf dieser Karte.",
+        "text": "[reaction] Sobald du einem Gegner überschüssigen Schaden zufügst, erschöpfe Unnachgiebig: Platziere jenen überschüssigen Schaden auf Unnachgiebig.\n[fast] Lege Unnachgiebig ab: Du erhältst Ressourcen in Höhe der Schadensmenge auf dieser Karte.",
         "traits": "Talent."
     },
     {
@@ -71,7 +71,7 @@
         "code": "60111",
         "flavor": "Es ist Zeit, die Daumenschrauben anzulegen.",
         "name": "Ausquetschen",
-        "text": "<b>Kampf.</b> Sobald diese Aktion beginnt, erhälst du 2 Ressourcen.",
+        "text": "<b>Kampf.</b> Sobald diese Aktion beginnt, erhältst du 2 Ressourcen.",
         "traits": "Geist. Taktik."
     },
     {
@@ -90,12 +90,12 @@
         "code": "60115",
         "flavor": "Ding, ding, ding!",
         "name": "Ruhm",
-        "text": "SChnell. Spiele diese Karte, nachem du einen Gegner besiegt hast.\nZiehe 2 Karten.",
+        "text": "Schnell. Spiele diese Karte, nachem du einen Gegner besiegt hast.\nZiehe 2 Karten.",
         "traits": "Geist."
     },
     {
         "code": "60116",
-        "name": "Monsterschlächterr",
+        "name": "Monsterschlächter",
         "text": "<b>Kampf.</b> Dieser Angriff fügt +1 Schaden zu.",
         "traits": "Geist."
     },
@@ -147,7 +147,7 @@
     {
         "code": "60125",
         "name": "Mano-a-Mano",
-        "text": "Spiele diese Karte nur als deine erste Aktion.\nFüge einem Gegner, der mit dir in einen Kampf verweickelt ist, 2 Schaden zu. Diese Aktion provoziert keine Gelegenheitsangriffe.",
+        "text": "Spiele diese Karte nur als deine erste Aktion.\nFüge einem Gegner, der mit dir in einen Kampf verwickelt ist, 2 Schaden zu. Diese Aktion provoziert keine Gelegenheitsangriffe.",
         "traits": "Geist. Kühn."
     },
     {

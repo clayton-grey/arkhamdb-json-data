@@ -1,0 +1,101 @@
+[
+    {
+        "code": "90065",
+        "name": "Relikty przeszłości",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to liczba lokalizacji, na których znajduje się żeton zagłady.\n[cultist]: –1. Jeśli jesteś zatruty, odkryj kolejny żeton.\n[tablet]: –3. Jeśli test zakończył się porażką, umieść 1 żeton zagłady na twojej lokalizacji.\n[elder_thing]: –3. Jeśli test zakończył się porażką, porusz najbliższego przygotowanego, niebędącego w zwarciu wroga z cechą [[Wąż]] raz w twoim kierunku.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to o 1 więcej niż liczba lokalizacji, na których znajduje się żeton zagłady.\n[cultist]: –2. Jeśli jesteś zatruty, odkryj kolejny żeton.\n[tablet]: –4. Umieść 1 żeton zagłady na twojej lokalizacji.\n[elder_thing]: –5. Po rozpatrzeniu tego testu porusz najbliższego przygotowanego, niebędącego w zwarciu wroga z cechą [[Wąż]] raz w twoim kierunku."
+    },
+    {
+        "code": "90066a",
+        "flavor": "Udałeś się do ruin Eztli w poszukiwaniu starożytnych artefaktów.",
+        "name": "Coś jeszcze się szykuje...",
+        "text": "*Ta tajemnica dostaje +1 [per_investigator] do progu zagłady.\n<b>Wymuszony</b> – Kiedy ta tajemnica postępuje: nie usuwaj żetonów zagłady z żadnej lokalizacji w grze.\n<b>Wymuszony</b> – Kiedy badacz zostanie pokonany: dany badacz wtasowuje każdy atut fabularny z cechą [[Starożytna]], który kontroluje, do talii eksploracji."
+    },
+    {
+        "code": "90066b",
+        "name": "Mieszkaniec otchłani",
+        "subname": "Strażnik przeszłości",
+        "text": "Łowca. Mściwy.\n<b>Rozstawienie</b> – W zwarciu z Monterey Jackiem.\nMieszkaniec otchłani dostaje +1 [per_investigator] do wytrzymałości i +1 do walki za każdy punkt zemsty w puli zwycięstwa (maksymalnie +3 do walki).\n<b>Wymuszony</b> – Po tym, jak Mieszkaniec otchłani zada ci obrażenia, sprawdź twój ekwipunek: jeśli nie posiadasz torby, wtasuj każdy atut z cechą [[Starożytna]], który kontrolujesz do talii eksploracji.",
+        "traits": "Stworzenie. Elitarny."
+    },
+    {
+        "code": "90067",
+        "flavor": "Z ciemności tunelu przed tobą z gadzim sykiem wyłania się istota.",
+        "name": "Strażnik reliktów",
+        "text": "*Ta tajemnica dostaje +1 [per_investigator] do progu zagłady.\n<b>Wymuszony</b> – Kiedy badacz zostanie pokonany: dany badacz wtasowuje każdy atut fabularny z cechą [[Starożytna]], który kontroluje do talii eksploracji.",
+        "back_name": "Katastrofalna ruina",
+        "back_flavor": "Ciągłe syczenie odbija się echem po ruinach. Węże i wężoludzie zbliżają się do ciebie z wyszczerzonymi kłami i uniesionymi ostrzami. Zagłębianie się w te ruiny okazało się zbyt niebezpieczne, aby kontynuować. Rzucasz w prześladowców kilka odzyskanych przedmiotów, a następnie odwracasz się i uciekasz drogą, którą przyszedłeś. Przynajmniej myślisz, że tędy przyszedłeś…",
+        "back_text": "Każdy badacz, który nie został wyeliminowany, zostaje pokonany i otrzymuje 1 punkt traumy fizycznej."
+    },
+    {
+        "code": "90068",
+        "flavor": "Przemierzając ciasne korytarze ruin, czujesz głębokie dudnienie pod stopami.",
+        "name": "Rozpadająca się ruina",
+        "text": "[action] Jeśli na twojej lokalizacji nie ma żadnych wskazówek: <b>Eksploracja.</b> Dobierz wierzchnią kartę z talii eksploracji. Jeśli jest to połączona lokalizacja, umieść ją w grze i porusz się na nią.\n<b>Cel</b> – Kiedy każdy ocalały badacz znajduje się w Wewnętrznej komnacie, badacze mogą, jako grupa, wydać wymaganą liczbę wskazówek, aby spowodować postęp talii.",
+        "back_name": "Uwięzieni w grobowcach",
+        "back_flavor": "Ostrożnie wkraczasz do wewnętrznej komnaty, pomieszczenia zamkniętego na niezliczone wieki. Kiedy rozglądasz się po różnych oznaczeniach pokrywających podłogę i ściany, słyszysz za sobą zgrzyt kamienia o kamień. Odwracasz się i widzisz, jak tajne przejście się zamyka. Z hukiem zatrzaskuje się, pozostawiając na swoim miejscu jedynie nieoznakowaną ścianę. Jesteś uwięziony!",
+        "back_text": "Porusz każdego niebędącego w zwarciu [[Elitarnego]] wroga bezpośrednio do Wewnętrznej komnaty.\nWtasuj do talii eksploracji każdą z następujących kart: każdy odłożony na bok atut fabularny z cechą [[Starożytna]], odłożoną na bok kartę podstępu Mściwa przeszłość, każdą jednostronną lokalizację w grze oraz 1 kopię odłożonego na bok wroga Pomiot Yiga za każdy punkt zemsty w puli zwycięstwa.\nUmieść 1 [per_investigator] wskazówek na każdej odkrytej lokalizacji (do jej wartości wskazówek)."
+    },
+    {
+        "code": "90069",
+        "name": "Znajdź wyjście!",
+        "text": "[action] Jeśli na twojej lokalizacji nie ma żadnych wskazówek: <b>Eksploracja.</b> Dobierz wierzchnią kartę z talii eksploracji. Jeśli jest to połączona lokalizacja, umieść ją w grze i porusz się na nią.\n<b>Cel</b> – Wydostań się z jak największą liczbą reliktów z cechą [[Starożytna]]! Jeśli każdy ocalały badacz zrezygnował, talia postępuje.",
+        "back_name": "Nareszcie ucieczka",
+        "back_flavor": "Nareszcie znalazłeś drogę powrotną do wejścia grobowca i pozostawiłeś stworzenia w ciemności za tobą.",
+        "back_text": "<b>(→Z1)</b>"
+    },
+    {
+        "code": "90070",
+        "name": "Tajne przejście",
+        "text": "<b>Odkrycie</b> – Jeśli Tajne przejście jest połączone z twoją lokalizacją, umieść je i odłożoną na bok Wewnętrzną komnatę w grze. W przeciwnym razie wtasuj je do talii eksploracji.\n<b>Wymuszony</b> – Po tym, jak wejdziesz do Tajnego przejścia: sprawdź twój ekwipunek. Jeśli posiadasz kompas, odkryj 1 wskazówkę z Tajnego przejścia.",
+        "traits": "Starożytna. Ruiny."
+    },
+    {
+        "code": "90071",
+        "name": "Wewnętrzna komnata",
+        "text": "[action] Wydaj X wskazówek: Odkryj X wierzchnich kart z talii eksploracji. Dobierz 1 odkrytą kartę nie-lokalizację i sprawdź twój ekwipunek. Jeśli posiadasz kredę, możesz wybrać 1 dodatkową odkrytą kartę nie-lokalizację i dobrać ją. Wtasuj pozostałe karty z powrotem do talii eksploracji.",
+        "traits": "Zapomniany. Ruiny.",
+        "back_flavor": "Posadzka tej centralnej komnaty jest misternie rzeźbiona i dziwnie świeci. Ściany i podłoga pokryte są śladami dawnych zmagań."
+    },
+    {
+        "code": "90072",
+        "flavor": "Rozpadający się korytarz zachęca cię do zapuszczenia się głębiej.",
+        "name": "Pradawny korytarz",
+        "text": "<b>Wymuszony</b> – Po tym, jak na Pradawnym korytarzu zostanie umieszczony żeton zagłady: wtasuj wierzchnią kartę talii spotkań do talii eksploracji. Dowolny badacz znajdujący się w Pradawnym korytarzu może wydać 3 zasoby, aby anulować ten efekt.",
+        "traits": "Starożytna. Ruiny."
+    },
+    {
+        "code": "90073",
+        "name": "Jadeitowy krokodyl",
+        "subname": "Wizerunek strażnika",
+        "text": "<b>Odkrycie</b> – Umieść Jadeitowego krokodyla w grze, pod twoją kontrolą. Musisz albo umieścić 1 żeton zagłady na twojej lokalizacji, albo otrzymać 2 obrażenia.\n<b>Wymuszony</b> – Kiedy rezygnujesz: dodaj Jadeitowego krokodyla do puli zwycięstwa.",
+        "traits": "Przedmiot. Relikwia. Starożytna."
+    },
+    {
+        "code": "90074",
+        "name": "Obsydianowy jaguar",
+        "subname": "Wizerunek łowczyni",
+        "text": "<b>Odkrycie</b> – Umieść Obsydianowego jaguara w grze, pod twoją kontrolą. Musisz albo umieścić 1 żeton zagłady na twojej lokalizacji, albo najbliższy wróg atakuje cię.\n<b>Wymuszony</b> – Kiedy rezygnujesz: dodaj Obsydianowego jaguara do puli zwycięstwa.",
+        "traits": "Przedmiot. Relikwia. Starożytna."
+    },
+    {
+        "code": "90075",
+        "name": "Cytrynowy wąż",
+        "subname": "Wizerunek dziecka",
+        "text": "<b>Odkrycie</b> – Umieść Cytrynowego węża w grze, pod twoją kontrolą. Jeśli jesteś zatruty, otrzymujesz 1 bezpośrednie obrażenie. Jeśli nie jesteś zatruty, umieść odłożone na bok osłabienie Zatrucie w grze, w twoim obszarze zagrożenia.\n<b>Wymuszony</b> – Kiedy rezygnujesz: dodaj Cytrynowego węża do puli zwycięstwa.",
+        "traits": "Przedmiot. Relikwia. Starożytna."
+    },
+    {
+        "code": "90076",
+        "name": "Turkusowy orzeł",
+        "subname": "Wizerunek obserwatora",
+        "text": "<b>Odkrycie</b> – Umieść Turkusowego orła w grze, pod twoją kontrolą. Musisz albo umieścić 1 żeton zagłady na twojej lokalizacji, albo otrzymać 2 punkty przerażenia.\n<b>Wymuszony</b> – Kiedy rezygnujesz: dodaj Turkusowego orła do puli zwycięstwa.",
+        "traits": "Przedmiot. Relikwia. Starożytna."
+    },
+    {
+        "code": "90077",
+        "name": "Mściwa przeszłość",
+        "text": "Zagrożenie.\n<b>Odkrycie</b> – Za każdy atut fabularny z cechą [[Starożytna]] kontrolowany przez badacza, musisz <i>(wybierz jedno)</i>:\n- Zadaj 1 obrażenie lub 1 punkt przerażenia badaczowi kontrolującemu dany atut.\n- Wtasuj dany atut do talii eksploracji.\nPo tym, jak ten efekt zostanie rozpatrzony, wtasuj Mściwą przeszłość do talii eksploracji.",
+        "traits": "Moc."
+    }
+]

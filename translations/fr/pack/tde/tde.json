@@ -16,7 +16,7 @@
         "text": "[reaction] Quand un investigateur dans votre lieu devrait chercher dans son deck ou dans le deck Rencontre : il peut soit chercher parmi 3 cartes supplémentaires, soit résoudre 1 cible supplémentaire de la recherche. (Limite d'une fois par round.)\n[elder_sign] : +0. Cherchez une carte parmi les 3 cartes du dessus de votre deck. Soit vous la piochez, soit vous l'attribuez à ce test, si possible. Mélangez votre deck.",
         "traits": "Assistant. Érudit.",
         "back_flavor": "Depuis son enfance, Mandy se plonge dans un livre lorsqu'elle n'arrive pas à dormir – ce qui fut le cas de très nombreuses nuits. Sa mémoire exceptionnelle et sa capacité à corréler les faits lui ont permis de décrocher un poste de chercheuse à l'Université Miskatonic. Elle a passé des heures à étudier les pages profanes d'anciens textes interdits. Ce faisant, elle a découvert des similitudes indiquant un cataclysme imminent. La paranoïa l'a-t-elle finalement rattrapée ? Ou un désastre aux proportions épiques se prépare-t-il vraiment ?",
-        "back_text": "<b>Taille du Deck</b> : à la création du deck, choisissez 30, 40 ou 50.\n<b>Choix d'une Classe Secondaire</b> : à la création du deck, choissisez Mystique ([mystic]), Truand ([rogue]) ou Survivant ([survivor]).\n<b>Construction du Deck</b> : cartes Chercheur ([seeker]) de niveaux 0 à 5, cartes neutres de niveaux 0 à 5, jusqu'à 10 cartes Événement et/ou Compétence de niveaux 0 à 1 de la classe secondaire choisie.\n<b>Exigences du Deck</b> (ne comptent pas dans la limite de taille du deck) : 1 exemplaire de Preuve Occulte (2 exemplaires à la place si la taille de votre deck est de 40 ; 3 exemplaires à la place si la taille de votre deck est de 50), Découverte Choquante, 1 faiblesse de base au hasard."
+        "back_text": "<b>Taille du Deck</b> : à la création du deck, choisissez 30, 40 ou 50.\n<b>Choix d'une Classe Secondaire</b> : à la création du deck, choisissez Mystique ([mystic]), Truand ([rogue]) ou Survivant ([survivor]).\n<b>Construction du Deck</b> : cartes Chercheur ([seeker]) de niveaux 0 à 5, cartes neutres de niveaux 0 à 5, jusqu'à 10 cartes Événement et/ou Compétence de niveaux 0 à 1 de la classe secondaire choisie.\n<b>Exigences du Deck</b> (ne comptent pas dans la limite de taille du deck) : 1 exemplaire de Preuve Occulte (2 exemplaires à la place si la taille de votre deck est de 40 ; 3 exemplaires à la place si la taille de votre deck est de 50), Découverte Choquante, 1 faiblesse de base au hasard."
     },
     {
         "code": "06003",
@@ -82,7 +82,7 @@
     {
         "code": "06011",
         "name": ".38 Long Colt de Tony",
-        "text": "Deck de Tony Morgan uniquement. Utilisations (3 munitions).\n[reaction] Après avoir joué le .38 Long Colt de Tony: jouez gratuitement un autre exemplaire du .38 Long Colt de Tony depuis votre main.\n[action] Dépensez 1 munition : <b>Combattre</b>. Vous gagnez +1 [combat] pour chaque prime sur l'ennemi attaqué. Cette attaque inflige +1 dégât. Si cette attaque vainc un ennemi avec au moins une prime sur lui, placez 1 prime sur Têtes Mises à Prix.",
+        "text": "Deck de Tony Morgan uniquement. Utilisations (3 munitions).\n[reaction] Après avoir joué le .38 Long Colt de Tony : jouez gratuitement un autre exemplaire du .38 Long Colt de Tony depuis votre main.\n[action] Dépensez 1 munition : <b>Combattre</b>. Vous gagnez +1 [combat] pour chaque prime sur l'ennemi attaqué. Cette attaque inflige +1 dégât. Si cette attaque vainc un ennemi avec au moins une prime sur lui, placez 1 prime sur Têtes Mises à Prix.",
         "traits": "Objet. Arme. Arme à feu.",
         "slot": "Main"
     },
@@ -137,8 +137,8 @@
         "code": "06018",
         "name": "La Lame Affamée",
         "subname": "Lame Dévastatrice de Céléphaïs",
-        "text": "Limite de 1 par deck. En tant que coût supplémentaire pour mettre en jeu cette carte, vous devez chercher 3 exemplaires de Soif de Sang parmi vos cartes liées et les mélanger dans votre deck.\n[action] : <b>Combattre</b>. Vous gagnez +1 [combat] pour cette attaque pour chaque exemplaire de Soif de Sang attaché. Cette attaque inflige +1 dégât. Si un ennemi est vaincu par cette attaque, placez 1 ressource <i>(prise dans la réserve de pions)</i> sur cette carte en tant qu'offrande",
-        "traits": "Objet. Arme. Corps-à-corps. Relique. Maudit",
+        "text": "Limite de 1 par deck. En tant que coût supplémentaire pour jouer cette carte, vous devez chercher 3 exemplaires de Soif de Sang parmi vos cartes liées et les mélanger dans votre deck.\n[action] : <b>Combattre</b>. Vous gagnez +1 [combat] pour cette attaque pour chaque exemplaire de Soif de Sang attaché. Cette attaque inflige +1 dégât. Si un ennemi est vaincu par cette attaque, placez 1 ressource <i>(prise dans la réserve de pions)</i> sur cette carte en tant qu'offrande",
+        "traits": "Objet. Arme. Corps-à-corps. Relique. Maudit.",
         "slot": "Main"
     },
     {
@@ -150,7 +150,7 @@
     {
         "code": "06020",
         "name": "Engagement Solennel",
-        "text": "Myriade. Rapide.\nJouez Engagement Solennel sous le contrôle d'un autre investigateur dans votre lieu.\n[fast] Si le propriétaire d'Engagement Solennel est dans votre lieu, inclinez Engagement Solennel : déplacez 1 dégât ou 1 horreur d'une carte que vous contrôlez vers une carte controlée par cet investigateur.",
+        "text": "Myriade. Rapide.\nJouez Engagement Solennel sous le contrôle d'un autre investigateur dans votre lieu.\n[fast] Si le propriétaire d'Engagement Solennel est dans votre lieu, inclinez Engagement Solennel : déplacez 1 dégât ou 1 horreur d'une carte que vous contrôlez vers une carte contrôlée par cet investigateur.",
         "traits": "Esprit."
     },
     {
@@ -163,7 +163,7 @@
         "code": "06022",
         "name": "Pendentif de la Reine",
         "subname": "De Rien du Tout",
-        "text": "Liée (Segment d'Onyx). Utilisations (3 charges). Si cette carte n'a pas de charges, mettez-la de côté, hors-jeu, et mélangez dans votre deck les 3 exemplaires de Segment d'Onyx mis de coté.\n[free] Inclinez le Pendentif de la Reine et dépensez 1 charge : choisissez un lieu révélé et choisissez une des options suivantes\n– déplacez-vous vers ce lieu, découvrez 1 indice dans ce lieu ou échappez automatiquement à un ennemi dans ce lieu.",
+        "text": "Liée (Segment d'Onyx). Utilisations (3 charges). Si cette carte n'a pas de charges, mettez-la de côté, hors-jeu, et mélangez dans votre deck les 3 exemplaires de Segment d'Onyx mis de coté.\n[free] Inclinez le Pendentif de la Reine et dépensez 1 charge : choisissez un lieu révélé et choisissez une des options suivantes – déplacez-vous vers ce lieu, découvrez 1 indice dans ce lieu ou échappez automatiquement à un ennemi dans ce lieu.",
         "traits": "Objet. Relique.",
         "slot": "Accessoire"
     },
@@ -176,7 +176,7 @@
     {
         "code": "06024",
         "name": "Cristallisoir de Rêves",
-        "text": "En tant que coût supplémentaire pour mettre en jeu cette carte, vous devez chercher 1 exemplaire du Gardien du Cristallisoir parmi vos cartes liées et le mélanger dans votre deck.\n[reaction] Après que vous avez joué un événement : attachez-le face cachée au Cristallisoir de Rêves (jusqu'à un maximum de 5 événements attachés). Les événements attachés peuvent être attribués aux tests de compétence comme s'ils étaient dans votre main.",
+        "text": "En tant que coût supplémentaire pour jouer cette carte, vous devez chercher 1 exemplaire du Gardien du Cristallisoir parmi vos cartes liées et le mélanger dans votre deck.\n[reaction] Après que vous avez joué un événement : attachez-le face cachée au Cristallisoir de Rêves (jusqu'à un maximum de 5 événements attachés). Les événements attachés peuvent être attribués aux tests de compétence comme s'ils étaient dans votre main.",
         "traits": "Objet. Relique.",
         "slot": "Accessoire"
     },
@@ -214,7 +214,7 @@
         "code": "06030",
         "name": "Miss Doyle",
         "subname": "Générale des Chats d'Ulthar",
-        "text": "Limite de 1 par deck.\n<b>Forcé</b> – Après l'entrée en jeu de Miss Doyle : cherchez Espoir, Zèle et Augure parmi vos cartes liées. Prenez-en 1 au hasard, mettez-le en jeu et mélangez les 2 autres dans votre deck. Quand Miss Doyle quitte le jeu, trouvez chacun de ces soutiens (même s'ils sont hors jeu) et retirez-les de la partie.",
+        "text": "Limite de 1 par deck.\n<b>Forcé</b> – Après l'entrée en jeu de Miss Doyle : cherchez Espoir, Zèle et Augure parmi vos cartes liées. Prenez-en 1 au hasard, mettez-le en jeu et mélangez les 2 autres dans votre deck. Quand Miss Doyle quitte le jeu, trouvez chacun de ces soutiens (même s'ils sont hors jeu) et mettez-les de côté, hors jeu (avec vos cartes liées).",
         "traits": "Allié. Créature. Contrées du Rêve.",
         "slot": "Allié"
     },
@@ -245,7 +245,7 @@
     {
         "code": "06035",
         "name": "Égocentrique",
-        "text": "Multijoueur uniquement.\n<b>Révélation</b> – Mettez en jeu Égocentrique dans votre zone de menace.\nVous ne pouvez ni attribuer de cartes aux tests de compétence des autres investigateurs, ni affecter les autres investigateurs avec des effets de carte Joueur (sauf les effets qui infligent des dégâts ou des horreurs).\n[action] [action] : défaussez Égocentrique.",
+        "text": "Multijoueur uniquement.\n<b>Révélation</b> – Mettez en jeu Égocentrique dans votre zone de menace.\nVous ne pouvez ni attribuer de cartes aux tests de compétence des autres investigateurs, ni affecter les autres investigateurs avec des effets de carte Joueur (sauf les effets qui infligent des dégâts ou des horreurs).\n[action][action] : défaussez Égocentrique.",
         "traits": "Défaut."
     },
     {

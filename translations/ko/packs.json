@@ -1,5 +1,13 @@
 [
     {
+        "code": "and",
+        "name": "앙드레 파텔"
+    },
+    {
+        "code": "aof",
+        "name": "신념의 오라"
+    },
+    {
         "code": "aon",
         "name": "모 아니면 도"
     },
@@ -16,8 +24,12 @@
         "name": "검은 옥좌 앞에"
     },
     {
+        "code": "blbe",
+        "name": "(그거 빼고) 모든 것을 집어삼켜버린 멍울"
+    },
+    {
         "code": "blob",
-        "name": "모든 것을 집어삼키는 멍울"
+        "name": "The Blob That Ate Everything"
     },
     {
         "code": "bob",
@@ -36,16 +48,28 @@
         "name": "수칙대로"
     },
     {
+        "code": "car",
+        "name": "캐롤린 펀"
+    },
+    {
+        "code": "cob",
+        "name": "Children of Blood"
+    },
+    {
         "code": "coh",
-        "name": "공포의 사육제"
+        "name": "Carnevale of Horrors"
     },
     {
         "code": "core",
         "name": "기본판"
     },
     {
+        "code": "core_2026",
+        "name": "기본판 (2026)"
+    },
+    {
         "code": "cotr",
-        "name": "루가루의 저주"
+        "name": "Curse of the Rougarou"
     },
     {
         "code": "dca",
@@ -68,6 +92,18 @@
         "name": "던위치의 유산"
     },
     {
+        "code": "dwlc",
+        "name": "던위치의 유산 캠페인 확장"
+    },
+    {
+        "code": "dwlp",
+        "name": "던위치의 유산 조사자 확장"
+    },
+    {
+        "code": "enc",
+        "name": "매혹적인 앙코르"
+    },
+    {
         "code": "eoec",
         "name": "지구의 끝자락 캠페인 확장"
     },
@@ -84,12 +120,32 @@
         "name": "대의를 위하여"
     },
     {
+        "code": "fhvc",
+        "name": "햄록 베일의 축일 캠페인 확장"
+    },
+    {
+        "code": "fhvp",
+        "name": "햄록 베일의 축일 조사자 확장"
+    },
+    {
+        "code": "film_fatale",
+        "name": "Film Fatale"
+    },
+    {
+        "code": "fof",
+        "name": "한탕과 허탕"
+    },
+    {
         "code": "guardians",
         "name": "심연의 수호자"
     },
     {
         "code": "har",
         "name": "하비 월터스"
+    },
+    {
+        "code": "hfa",
+        "name": "해답을 찾아서"
     },
     {
         "code": "hhg",
@@ -121,7 +177,7 @@
     },
     {
         "code": "itm",
-        "name": "혼돈의 소용돌이로"
+        "name": "몰아치는 소용돌이 속으로"
     },
     {
         "code": "jac",
@@ -137,19 +193,43 @@
     },
     {
         "code": "lod",
-        "name": "데이곤의 처소"
+        "name": "데이곤의 침소"
     },
     {
         "code": "lol",
         "name": "광기의 미궁"
     },
     {
+        "code": "ltr",
+        "name": "영면"
+    },
+    {
+        "code": "mar",
+        "name": "마리 램부"
+    },
+    {
+        "code": "mig",
+        "name": "미겔 데 라 크루스"
+    },
+    {
+        "code": "mtt",
+        "name": "시간을 초월한 음모"
+    },
+    {
         "code": "nat",
         "name": "너새니얼 조"
     },
     {
+        "code": "otr",
+        "name": "또다시 길거리로"
+    },
+    {
+        "code": "pap",
+        "name": "권총과 진주"
+    },
+    {
         "code": "pnr",
-        "name": "돌아올 수 없는 다리"
+        "name": "돌아갈 수 없는 다리"
     },
     {
         "code": "promo",
@@ -160,12 +240,28 @@
         "name": "카르코사로 가는 길"
     },
     {
+        "code": "ptcc",
+        "name": "카르코사로 가는 길 캠페인 확장"
+    },
+    {
+        "code": "ptcp",
+        "name": "카르코사로 가는 길 조사자 확장"
+    },
+    {
+        "code": "ptr",
+        "name": "정의의 길"
+    },
+    {
         "code": "rcore",
         "name": "개정 기본판"
     },
     {
         "code": "rod",
         "name": "책이 아니면 죽음을"
+    },
+    {
+        "code": "rop",
+        "name": "과거의 유물"
     },
     {
         "code": "rtdwl",
@@ -178,6 +274,10 @@
     {
         "code": "rtptc",
         "name": "돌아온 카르코사로 가는 길"
+    },
+    {
+        "code": "rtr",
+        "name": "붉은 밀물 차오르니"
     },
     {
         "code": "rttcu",
@@ -212,8 +312,32 @@
         "name": "끝맺지 못한 의식"
     },
     {
+        "code": "tcuc",
+        "name": "끝맺지 못한 의식 캠페인 확장"
+    },
+    {
+        "code": "tcup",
+        "name": "끝맺지 못한 의식 조사자 확장"
+    },
+    {
+        "code": "tdcc",
+        "name": "수몰된 도시 캠페인 확장"
+    },
+    {
+        "code": "tdcp",
+        "name": "수몰된 도시 조사자 확장"
+    },
+    {
         "code": "tde",
         "name": "꿈을 먹는 자"
+    },
+    {
+        "code": "tdec",
+        "name": "꿈을 먹는 자 캠페인 확장"
+    },
+    {
+        "code": "tdep",
+        "name": "꿈을 먹는 자 조사자 확장"
     },
     {
         "code": "tdg",
@@ -236,12 +360,32 @@
         "name": "잊힌 시대"
     },
     {
+        "code": "tfac",
+        "name": "잊힌 시대 캠페인 확장"
+    },
+    {
+        "code": "tfap",
+        "name": "잊힌 시대 조사자 확장"
+    },
+    {
         "code": "tftbw",
         "name": "검은 바람에 맞서서"
     },
     {
         "code": "tic",
         "name": "인스머스에 드리운 음모"
+    },
+    {
+        "code": "ticc",
+        "name": "인스머스에 드리운 음모 캠페인 확장"
+    },
+    {
+        "code": "ticp",
+        "name": "인스머스에 드리운 음모 조사자 확장"
+    },
+    {
+        "code": "tmg",
+        "name": "The Midwinter Gala"
     },
     {
         "code": "tmm",
@@ -252,12 +396,28 @@
         "name": "운명의 실 가닥"
     },
     {
+        "code": "tom",
+        "name": "토미 멀둔"
+    },
+    {
         "code": "tpm",
         "name": "창백한 가면"
     },
     {
+        "code": "traces_to_nowhere_pack",
+        "name": "Traces to Nowhere"
+    },
+    {
         "code": "tsh",
         "name": "천 가지 무시무시한 형체"
+    },
+    {
+        "code": "tskc",
+        "name": "진홍색 열쇠 캠페인 확장"
+    },
+    {
+        "code": "tskp",
+        "name": "진홍색 열쇠 조사자 확장"
     },
     {
         "code": "tsn",
@@ -293,7 +453,7 @@
     },
     {
         "code": "wog",
-        "name": "이계 신의 전쟁"
+        "name": "War of the Outer Gods"
     },
     {
         "code": "wos",

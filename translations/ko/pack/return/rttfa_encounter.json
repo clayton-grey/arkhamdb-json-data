@@ -95,7 +95,7 @@
         "flavor": "Several caretakers and members of the expedition lie paralyzed and comatose nearby. What in the hell happened here?",
         "name": "헤이스팅스 저택",
         "text": "<b>Revelation</b> - Put The Hastings Estate into play.\n[action] Cross medicine off from your supplies: Discover all of the clues on The Hastings Estate.",
-        "traits": "Arkham."
+        "traits": "아컴."
     },
     {
         "code": "53030",
@@ -176,7 +176,7 @@
         "subname": "노련한 식물학자",
         "text": "[fast] Exhaust Veda Whitsley: Look at the top card of the exploration deck or encounter deck. If it is an enemy, you may deal 1 damage to Veda Whitsley to discard it. If it is a treachery, you may deal 1 horror to Veda Whitsley to discard it. Otherwise, return it to the top of its deck.",
         "traits": "조력자. 여행자.",
-        "slot": "Ally"
+        "slot": "조력자"
     },
     {
         "code": "53038",
@@ -260,7 +260,7 @@
     {
         "code": "53049",
         "name": "크느 얀의 유적",
-        "text": "[action] [action]: Check your supplies. If you have a compass, discover 2 clues on Ruins of K'n-yan. (Group limit once per game.)",
+        "text": "[action][action]: Check your supplies. If you have a compass, discover 2 clues on Ruins of K'n-yan. (Group limit once per game.)",
         "traits": "고대. 동굴. 유적."
     },
     {
@@ -306,7 +306,7 @@
     {
         "code": "53056",
         "name": "지하 기록보관소",
-        "text": "[action]: Discard each non-weakness card in your hand.\n[action] If you have no cards in your hand: Remember that you \"read about Earth.\"\n[action] [action] If you have fewer than 5 cards in your hand: Draw cards until you have exactly 5 cards in your hand.",
+        "text": "[action]: Discard each non-weakness card in your hand.\n[action] If you have no cards in your hand: Remember that you \"read about Earth.\"\n[action][action] If you have fewer than 5 cards in your hand: Draw cards until you have exactly 5 cards in your hand.",
         "traits": "고대. 프나코투스.",
         "back_flavor": "I came at last to a low, circular crypt with arches - still in a marvellous state of preservation - opening off on every side. The walls, or such parts of them as lay within reach of my torchlight, were densely hieroglyphed and chiselled with typical curvilinear symbols - some added since the period of my dreams. - H. P. Lovecraft, <u>The Shadow out of Time</u>"
     },
@@ -345,7 +345,7 @@
         "code": "53062",
         "name": "셀라에노의 대전당",
         "text": "[reaction] After you move to Great Hall of Celeano, place 1 doom on it: Look at the top card of the encounter deck, the exploration deck, or any player deck. You may discard that card.",
-        "traits": "다른 세계."
+        "traits": "산산조각난."
     },
     {
         "code": "53063",

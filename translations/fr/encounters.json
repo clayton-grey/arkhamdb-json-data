@@ -400,10 +400,6 @@
         "name": "Devant le Trône Noir"
     },
     {
-        "code": "return_to_the_wages_of_sin",
-        "name": "Renouveau - Le Salaire du Péché"
-    },
-    {
         "code": "agents_of_atlach_nacha",
         "name": "Agents d'Atlach-Nacha"
     },
@@ -493,7 +489,7 @@
     },
     {
         "code": "ghouls_of_umôrdhoth",
-        "name": "Les Goules d'Umordoth"
+        "name": "Les Goules d'Umôrdhoth"
     },
     {
         "code": "the_devourers_cult",
@@ -653,7 +649,7 @@
     },
     {
         "code": "murder_at_the_excelsior_hotel",
-        "name": "Meutre à l'Hôtel Excelsior"
+        "name": "Meurtre à l'Hôtel Excelsior"
     },
     {
         "code": "alien_interference",
@@ -705,7 +701,11 @@
     },
     {
         "code": "by_the_book",
-        "name": "By the Book"
+        "name": "Suivre les Règles"
+    },
+    {
+        "code": "red_tide_rising",
+        "name": "Marée Montante Rouge"
     },
     {
         "code": "return_to_the_untamed_wilds",
@@ -858,5 +858,701 @@
     {
         "code": "swarm_of_assimilation",
         "name": "La Nuée de l'Assimilation"
+    },
+    {
+        "code": "machinations_through_time",
+        "name": "Machinations au Fil du Temps"
+    },
+    {
+        "code": "machinations_through_time_epic_multiplayer",
+        "name": "Multijoueur Épique"
+    },
+    {
+        "code": "machinations_through_time_single_group",
+        "name": "Groupe Unique"
+    },
+    {
+        "code": "return_to_disappearance_at_the_twilight_estate",
+        "name": "Renouveau – Disparitions dans la Demeure du Crépuscule"
+    },
+    {
+        "code": "return_to_the_witching_hour",
+        "name": "Renouveau – L’Heure des Sorcières"
+    },
+    {
+        "code": "return_to_at_deaths_doorstep",
+        "name": "Renouveau – Aux Portes de la Mort"
+    },
+    {
+        "code": "return_to_the_secret_name",
+        "name": "Renouveau – Le Nom Secret"
+    },
+    {
+        "code": "return_to_the_wages_of_sin",
+        "name": "Renouveau – Le Salaire du Péché"
+    },
+    {
+        "code": "return_to_for_the_greater_good",
+        "name": "Renouveau – Pour le Bien Commun"
+    },
+    {
+        "code": "return_to_union_and_disillusion",
+        "name": "Renouveau – Union et Désillusion"
+    },
+    {
+        "code": "return_to_in_the_clutches_of_chaos",
+        "name": "Renouveau – Dans les Griffes du Chaos"
+    },
+    {
+        "code": "return_to_before_the_black_throne",
+        "name": "Renouveau – Devant le Trône Noir"
+    },
+    {
+        "code": "hexcraft",
+        "name": "Sorcellerie Occulte"
+    },
+    {
+        "code": "bloodthirsty_spirits",
+        "name": "Esprits Assoiffés de Sang"
+    },
+    {
+        "code": "unspeakable_fate",
+        "name": "Destin Indicible"
+    },
+    {
+        "code": "unstable_realm",
+        "name": "Royaume Instable"
+    },
+    {
+        "code": "city_of_the_damned",
+        "name": "Cité des Damnés"
+    },
+    {
+        "code": "chilling_mists",
+        "name": "Un Froid Brumeux"
+    },
+    {
+        "code": "impending_evils",
+        "name": "Fléaux Imminents"
+    },
+    {
+        "code": "ice_and_death",
+        "name": "De Glace et de Mort"
+    },
+    {
+        "code": "the_crash",
+        "name": "L'Accident"
+    },
+    {
+        "code": "creatures_in_the_ice",
+        "name": "Créatures dans la Glace"
+    },
+    {
+        "code": "deadly_weather",
+        "name": "Climat Mortel"
+    },
+    {
+        "code": "hazards_of_antarctica",
+        "name": "Les Dangers de l'Antarctique"
+    },
+    {
+        "code": "silence_and_mystery",
+        "name": "Silence et Mystère"
+    },
+    {
+        "code": "to_the_forbidden_peaks",
+        "name": "Vers les Sommets Interdits"
+    },
+    {
+        "code": "the_great_seal",
+        "name": "Le Grand Sceau"
+    },
+    {
+        "code": "city_of_the_elder_things",
+        "name": "La Cité des Anciens"
+    },
+    {
+        "code": "seeping_nightmares",
+        "name": "Cauchemars Suintants"
+    },
+    {
+        "code": "nameless_horrors",
+        "name": "Horreurs Sans Nom"
+    },
+    {
+        "code": "memorials_of_the_lost",
+        "name": "Souvenirs des Disparus"
+    },
+    {
+        "code": "fatal_mirage",
+        "name": "Mirage Fatal"
+    },
+    {
+        "code": "elder_things",
+        "name": "Choses Très Anciennes"
+    },
+    {
+        "code": "the_heart_of_madness",
+        "name": "Le Cœur de la Folie"
+    },
+    {
+        "code": "stirring_in_the_deep",
+        "name": "Agitation dans les Profondeurs"
+    },
+    {
+        "code": "shoggoths",
+        "name": "Les Shoggoths"
+    },
+    {
+        "code": "penguins",
+        "name": "Manchots"
+    },
+    {
+        "code": "miasma",
+        "name": "Miasme"
+    },
+    {
+        "code": "lost_in_the_night",
+        "name": "Perdus dans la Nuit"
+    },
+    {
+        "code": "left_behind",
+        "name": "Laissés en Arrière"
+    },
+    {
+        "code": "expedition_team",
+        "name": "Membres de l'Expédition"
+    },
+    {
+        "code": "agents_of_the_unknown",
+        "name": "Agents de l'Inconnu"
+    },
+    {
+        "code": "tekelili",
+        "name": "Tekeli-Li"
+    },
+    {
+        "code": "riddles_and_rain",
+        "name": "La Pluie et les Énigmes"
+    },
+    {
+        "code": "mysteries_abound",
+        "name": "Toujours Plus de Mystères"
+    },
+    {
+        "code": "shades_of_suffering",
+        "name": "L'Ombre de la Souffrance"
+    },
+    {
+        "code": "agents_of_the_outside",
+        "name": "Agents de l'Ailleurs"
+    },
+    {
+        "code": "beyond_the_beyond",
+        "name": "Par-Delà l'Au-Delà"
+    },
+    {
+        "code": "congress_of_the_keys",
+        "name": "Congrès des Clefs"
+    },
+    {
+        "code": "dancing_mad",
+        "name": "Danse Macabre"
+    },
+    {
+        "code": "dead_heat",
+        "name": "Chaleur Mortelle"
+    },
+    {
+        "code": "dogs_of_war",
+        "name": "Chiens de Guerre"
+    },
+    {
+        "code": "outsiders",
+        "name": "Ceux d'Ailleurs"
+    },
+    {
+        "code": "scarlet_sorcery",
+        "name": "Sorcellerie Écarlate"
+    },
+    {
+        "code": "spatial_anomaly",
+        "name": "Anomalie Spatiale"
+    },
+    {
+        "code": "strange_happenings",
+        "name": "Étranges Événements"
+    },
+    {
+        "code": "secret_war",
+        "name": "Guerre Secrète"
+    },
+    {
+        "code": "shadow_of_a_doubt",
+        "name": "L'Ombre d'un Doute"
+    },
+    {
+        "code": "without_a_trace",
+        "name": "Sans la Moindre Trace"
+    },
+    {
+        "code": "agents_of_yuggoth",
+        "name": "Agents de Yuggoth"
+    },
+    {
+        "code": "cleanup_crew",
+        "name": "Équipe de Nettoyage"
+    },
+    {
+        "code": "crimson_conspiracy",
+        "name": "Conspiration Carmine"
+    },
+    {
+        "code": "dark_veiling",
+        "name": "Sombre Dissimulation"
+    },
+    {
+        "code": "dealings_in_the_dark",
+        "name": "Transactions Nocturnes"
+    },
+    {
+        "code": "globetrotting",
+        "name": "Autour du Globe"
+    },
+    {
+        "code": "on_thin_ice",
+        "name": "Terrain Glissant"
+    },
+    {
+        "code": "red_coterie",
+        "name": "Coterie Rouge"
+    },
+    {
+        "code": "sanguine_shadows",
+        "name": "Ombres Rouge Sang"
+    },
+    {
+        "code": "spreading_corruption",
+        "name": "Corruption Rampante"
+    },
+    {
+        "code": "fortune_and_folly",
+        "name": "Fortune et Folie"
+    },
+    {
+        "code": "fortunes_chosen",
+        "name": "Les Élus de la Fortune"
+    },
+    {
+        "code": "plan_in_shambles",
+        "name": "Plans Chamboulés"
+    },
+    {
+        "code": "blob_that_ate_everything_else",
+        "name": "Le Dévoreur de Toute Chose... et du RESTE !"
+    },
+    {
+        "code": "migo_incursion_2",
+        "name": "Invasion de Mi-Go II"
+    },
+    {
+        "code": "laid_to_rest",
+        "name": "Repos Éternel"
+    },
+    {
+        "code": "relics_of_the_past",
+        "name": "Reliques du Passé"
+    },
+    {
+        "code": "the_first_day",
+        "name": "Le Premier Jour"
+    },
+    {
+        "code": "the_second_day",
+        "name": "Le Deuxième Jour"
+    },
+    {
+        "code": "the_final_day",
+        "name": "Le Dernier Jour"
+    },
+    {
+        "code": "agents_of_the_colour",
+        "name": "Agents de la Couleur"
+    },
+    {
+        "code": "fate_of_the_vale",
+        "name": "Destin de Vale"
+    },
+    {
+        "code": "heirlooms",
+        "name": "Héritages"
+    },
+    {
+        "code": "horrors_in_the_rock",
+        "name": "Horreurs des Roches"
+    },
+    {
+        "code": "myconids",
+        "name": "Myconides"
+    },
+    {
+        "code": "residents",
+        "name": "Habitants"
+    },
+    {
+        "code": "the_longest_night",
+        "name": "La Nuit la Plus Longue"
+    },
+    {
+        "code": "the_silent_heath",
+        "name": "La Lande Silencieuse"
+    },
+    {
+        "code": "the_twisted_hollow",
+        "name": "Le Vallon Tortueux"
+    },
+    {
+        "code": "transfiguration",
+        "name": "Transfiguration"
+    },
+    {
+        "code": "day_of_rest",
+        "name": "Jour du repos"
+    },
+    {
+        "code": "day_of_rain",
+        "name": "Jour de Pluie"
+    },
+    {
+        "code": "day_of_the_feast",
+        "name": "Jour du Festin"
+    },
+    {
+        "code": "blight",
+        "name": "Décrépitude"
+    },
+    {
+        "code": "fire",
+        "name": "Au Feu !"
+    },
+    {
+        "code": "hemlock_house",
+        "name": "Hemlock House"
+    },
+    {
+        "code": "mutations",
+        "name": "Mutations"
+    },
+    {
+        "code": "refractions",
+        "name": "Réfractions"
+    },
+    {
+        "code": "the_forest",
+        "name": "La Forêt"
+    },
+    {
+        "code": "the_lost_sister",
+        "name": "La Sœur Perdue"
+    },
+    {
+        "code": "the_thing_in_the_depths",
+        "name": "La Chose des Profondeurs"
+    },
+    {
+        "code": "the_vale",
+        "name": "Le Val"
+    },
+    {
+        "code": "written_in_rock",
+        "name": "Gravé Dans la Pierre"
+    },
+    {
+        "code": "the_midwinter_gala",
+        "name": "Gala au Cœur de l'Hiver"
+    },
+    {
+        "code": "alien_machinery",
+        "name": "Machinerie Extraterrestre"
+    },
+    {
+        "code": "the_apiary",
+        "name": "Le Rucher"
+    },
+    {
+        "code": "cosmic_legacy",
+        "name": "Héritage Cosmique"
+    },
+    {
+        "code": "court_of_the_ancients",
+        "name": "Cour des Ancients"
+    },
+    {
+        "code": "deep_ones",
+        "name": "Profonds"
+    },
+    {
+        "code": "domination",
+        "name": "Domination"
+    },
+    {
+        "code": "the_doom_of_arkham_part_1",
+        "name": "La Chute d'Arkham Partie I"
+    },
+    {
+        "code": "the_doom_of_arkham_part_2",
+        "name": "La Chute d'Arkham Partie II"
+    },
+    {
+        "code": "dreams",
+        "name": "Rêves"
+    },
+    {
+        "code": "the_drowned_quarter",
+        "name": "Le Quartier Englouti"
+    },
+    {
+        "code": "elder_mist",
+        "name": "Brume Vénérable"
+    },
+    {
+        "code": "tdc_expedition",
+        "name": "Expédition"
+    },
+    {
+        "code": "tdc_flood",
+        "name": "Inondation"
+    },
+    {
+        "code": "the_grand_vault",
+        "name": "La Grande Crypte"
+    },
+    {
+        "code": "the_inescapable",
+        "name": "L'Inéluctable"
+    },
+    {
+        "code": "obsidian_canyons",
+        "name": "Canyons d'Obsidienne"
+    },
+    {
+        "code": "one_last_job",
+        "name": "Un Dernier Travail"
+    },
+    {
+        "code": "pilgrims",
+        "name": "Pèlerins"
+    },
+    {
+        "code": "rlyeh",
+        "name": "R'lyeh"
+    },
+    {
+        "code": "sepulchre_of_the_sleeper",
+        "name": "Sépulcre du Dormeur"
+    },
+    {
+        "code": "star_spawn",
+        "name": "Larve Stellaire"
+    },
+    {
+        "code": "stowaways",
+        "name": "Clandestins"
+    },
+    {
+        "code": "tasks",
+        "name": "Tâches"
+    },
+    {
+        "code": "undersea_creatures",
+        "name": "Créatures Sous-Marines"
+    },
+    {
+        "code": "the_western_wall",
+        "name": "Le Mur Occidental"
+    },
+    {
+        "code": "film_fatale",
+        "name": "Film Fatal"
+    },
+    {
+        "code": "forgotten_island",
+        "name": "Île Oubliée"
+    },
+    {
+        "code": "abominable_contessa",
+        "name": "Abominable Contessa"
+    },
+    {
+        "code": "cosmic_journey",
+        "name": "Voyage Cosmique"
+    },
+    {
+        "code": "enthralling_encore",
+        "name": "Rappel Captivant"
+    },
+    {
+        "code": "arcane_lock",
+        "name": "Verrou Arcanique"
+    },
+    {
+        "code": "arkham_ch2",
+        "name": "Arkham"
+    },
+    {
+        "code": "arkham_sewers",
+        "name": "Égouts"
+    },
+    {
+        "code": "ashen_pilgrims",
+        "name": "Pèlerins des Cendres"
+    },
+    {
+        "code": "bad_weather",
+        "name": "Mauvais Temps"
+    },
+    {
+        "code": "bystanders",
+        "name": "Témoins"
+    },
+    {
+        "code": "cosmic_evils",
+        "name": "Fléaux Cosmiques"
+    },
+    {
+        "code": "cultists_ch2",
+        "name": "Cultistes"
+    },
+    {
+        "code": "dead_ends",
+        "name": "Culs-de-Sac"
+    },
+    {
+        "code": "eldritch_lore",
+        "name": "Savoir Occulte"
+    },
+    {
+        "code": "fire_ch2",
+        "name": "Au Feu !"
+    },
+    {
+        "code": "flying_terrors",
+        "name": "Terreurs Volantes"
+    },
+    {
+        "code": "gangs_of_arkham",
+        "name": "Gangs d'Arkham"
+    },
+    {
+        "code": "hallucinations",
+        "name": "Hallucinations"
+    },
+    {
+        "code": "mad_science",
+        "name": "Science Sans Conscience"
+    },
+    {
+        "code": "miskatonic_university",
+        "name": "Université Miskatonic"
+    },
+    {
+        "code": "people_of_arkham",
+        "name": "Habitants d'Arkham"
+    },
+    {
+        "code": "queen_of_ash",
+        "name": "La Reine des Cendres"
+    },
+    {
+        "code": "reeking_decay",
+        "name": "Pourriture Nauséabonde"
+    },
+    {
+        "code": "smoke_and_mirrors",
+        "name": "Une Vaste Fumisterie"
+    },
+    {
+        "code": "spreading_flames",
+        "name": "Les Flammes S'Étendent"
+    },
+    {
+        "code": "torment",
+        "name": "Tourment"
+    },
+    {
+        "code": "whippoorwills_ch2",
+        "name": "Engoulevents"
+    },
+    {
+        "code": "river_of_blood",
+        "name": "Rivière de Sang"
+    },
+    {
+        "code": "new_horizons",
+        "name": "Nouveaux Horizons"
+    },
+    {
+        "code": "blood_money",
+        "name": "L'Argent du Sang"
+    },
+    {
+        "code": "afflicted",
+        "name": "Affecté"
+    },
+    {
+        "code": "agents_of_zburamoarte",
+        "name": "Agents de Zburamoarte"
+    },
+    {
+        "code": "blood_blight",
+        "name": "Sang Corrompu"
+    },
+    {
+        "code": "blood_moon",
+        "name": "Lune de Sang"
+    },
+    {
+        "code": "bloodthirst",
+        "name": "Soif de Sang"
+    },
+    {
+        "code": "children_of_blood",
+        "name": "Enfants du Sang"
+    },
+    {
+        "code": "friends_in_low_places",
+        "name": "Des Amis Peu Recommandables"
+    },
+    {
+        "code": "hunted",
+        "name": "Pourchassé"
+    },
+    {
+        "code": "infected",
+        "name": "Infecté"
+    },
+    {
+        "code": "misinformation",
+        "name": "Désinformation"
+    },
+    {
+        "code": "mongrels",
+        "name": "Hybrides"
+    },
+    {
+        "code": "preyed_upon",
+        "name": "Prédation"
+    },
+    {
+        "code": "sanguine_secrets",
+        "name": "Secrets Sanguins"
+    },
+    {
+        "code": "stalked",
+        "name": "Traqué"
+    },
+    {
+        "code": "vermin",
+        "name": "Vermine"
     }
 ]

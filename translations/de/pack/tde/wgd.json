@@ -3,7 +3,7 @@
         "code": "06276",
         "name": "Leeres Gefäß",
         "subname": "Von den Göttern zurückgelassen",
-        "text": "Nur 1 pro Deck. Anwendungen (0 Ladungen).\n[reaction] Nachdem du einen Gegner besiegt hast: Platziere 1 Ladung auf Leeres Gefäß.\n[fast] Falls sich mindestens 3 Ladungen auf Leeres Gefäß befindenÖ Durchsuche deine gebundenen Karten nach Wunschfresser und tausche ihn gegen Leeres Gefäß aus, wobei alle Ladungen von Leeres Gefäß auf Wunschfresser bewegt werden.",
+        "text": "Nur 1 pro Deck. Anwendungen (0 Ladungen).\n[reaction] Nachdem du einen Gegner besiegt hast: Platziere 1 Ladung auf Leeres Gefäß.\n[fast] Falls sich mindestens 3 Ladungen auf Leeres Gefäß befinden: Durchsuche deine gebundenen Karten nach Wunschfresser und tausche ihn gegen Leeres Gefäß aus, wobei alle Ladungen von Leeres Gefäß auf Wunschfresser bewegt werden.",
         "traits": "Gegenstand. Relikt. Gesegnet.",
         "slot": "Zubehör"
     },
@@ -40,14 +40,14 @@
         "flavor": "„Sheldon? O'Bannion? Interessiert mich nicht. Hauptsache, ich werde bezahlt.”",
         "name": "Delilah O'Rourke",
         "subname": "Auftragsmörderin des Syndikats",
-        "text": "Du bekommst +1 [combat] und +1 [agility].\n[fast] Erschöpfe Delilah O'Rourke und gib X Ressourcen aus: Wöhle einen Gegner an deinem Ort. X ist der Entkommen-Wet des Gegners. Füge ihm 1 Schaden zu (stattdessen 2 Schaden, falls jener Gegner erschöpft ist).",
+        "text": "Du bekommst +1 [combat] und +1 [agility].\n[fast] Erschöpfe Delilah O'Rourke und gib X Ressourcen aus: Wähle einen Gegner an deinem Ort. X ist der Entkommen-Wert des Gegners. Füge ihm 1 Schaden zu (stattdessen 2 Schaden, falls jener Gegner erschöpft ist).",
         "traits": "Verbündeter. Krimineller. Syndikat.",
         "slot": "Verbündeter"
     },
     {
         "code": "06282",
         "name": "Beschworener Hund",
-        "text": "Als zusätzliche Kosten, um Beschworener Hund zu spielen, musst du deine gebundenen Karten nach 1 Kopie von Entfesselte Bestie durchsuchen und sie in dein Deck mischen.\n[free] Erschöpfe Beschworener Hund während deines Zuges, außer während einer Aktion: <b>Kampf/Ermitteln.</b> Greife entweder mit einem Grund-[combat]-Fertigkeitswert von 5 an oder ermittle mit einem Grund-[intellect]-Fertigkeitswert von 5.",
+        "text": "Als zusätzliche Kosten, um Beschworener Hund zu spielen, musst du deine gebundenen Karten nach 1 Kopie von Entfesselte Bestie durchsuchen und sie in dein Deck mischen.\n[fast] Erschöpfe Beschworener Hund während deines Zuges, außer während einer Aktion: <b>Kampf/Ermitteln.</b> Greife entweder mit einem Grund-[combat]-Fertigkeitswert von 5 an oder ermittle mit einem Grund-[intellect]-Fertigkeitswert von 5.",
         "traits": "Verbündeter. Beschwörung.",
         "slot": "Verbündeter. Arkan"
     },

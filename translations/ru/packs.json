@@ -1,7 +1,11 @@
 [
     {
+        "code": "aof",
+        "name": "Аура веры"
+    },
+    {
         "code": "aon",
-        "name": "All or Nothing"
+        "name": "Всё или ничего"
     },
     {
         "code": "apot",
@@ -9,15 +13,19 @@
     },
     {
         "code": "bad",
-        "name": "Bad Blood"
+        "name": "Кровная вражда"
     },
     {
         "code": "bbt",
         "name": "Перед Чёрным престолом"
     },
     {
+        "code": "blbe",
+        "name": "The Blob That Ate Everything ELSE!"
+    },
+    {
         "code": "blob",
-        "name": "The Blob That Ate Everything"
+        "name": "Капля, поглотившая всё"
     },
     {
         "code": "bob",
@@ -30,6 +38,10 @@
     {
         "code": "bsr",
         "name": "Восход чёрных звёзд"
+    },
+    {
+        "code": "btb",
+        "name": "По букве закона"
     },
     {
         "code": "coh",
@@ -49,7 +61,7 @@
     },
     {
         "code": "def",
-        "name": "Devil Reef"
+        "name": "Риф Дьявола"
     },
     {
         "code": "dre",
@@ -57,11 +69,19 @@
     },
     {
         "code": "dsm",
-        "name": "Dark Side of the Moon"
+        "name": "Тёмная сторона Луны"
     },
     {
         "code": "dwl",
         "name": "Наследие Данвича"
+    },
+    {
+        "code": "eoec",
+        "name": "На краю земли. Кампания"
+    },
+    {
+        "code": "eoep",
+        "name": "На краю земли. Сыщики"
     },
     {
         "code": "eotp",
@@ -72,16 +92,32 @@
         "name": "Ради высшего блага"
     },
     {
+        "code": "fhvc",
+        "name": "Пир в Хемлок-Вейл. Кампания"
+    },
+    {
+        "code": "fhvp",
+        "name": "Пир в Хемлок-Вейл. Сыщики"
+    },
+    {
+        "code": "fof",
+        "name": "Фортуна и безрассудство"
+    },
+    {
         "code": "guardians",
         "name": "Стражи Бездны"
     },
     {
         "code": "har",
-        "name": "Harvey Walters"
+        "name": "Харви Уолтерс"
+    },
+    {
+        "code": "hfa",
+        "name": "Hunting for Answers"
     },
     {
         "code": "hhg",
-        "name": "Horror in High Gear"
+        "name": "Кошмар на полном ходу"
     },
     {
         "code": "hote",
@@ -89,7 +125,7 @@
     },
     {
         "code": "hotel",
-        "name": "Murder at the Excelsior Hotel"
+        "name": "Убийство в отеле «Эксельсиор»"
     },
     {
         "code": "hoth",
@@ -105,19 +141,19 @@
     },
     {
         "code": "itd",
-        "name": "In Too Deep"
+        "name": "В пучину"
     },
     {
         "code": "itm",
-        "name": "Into the Maelstrom"
+        "name": "Сквозь водоворот"
     },
     {
         "code": "jac",
-        "name": "Jacqueline Fine"
+        "name": "Жаклин Файн"
     },
     {
         "code": "lif",
-        "name": "A Light in the Fog"
+        "name": "Свет в тумане"
     },
     {
         "code": "litas",
@@ -125,19 +161,35 @@
     },
     {
         "code": "lod",
-        "name": "The Lair of Dagon"
+        "name": "Обитель Дагона"
     },
     {
         "code": "lol",
         "name": "Лабиринты безумия"
     },
     {
+        "code": "ltr",
+        "name": "Упокоение"
+    },
+    {
+        "code": "mtt",
+        "name": "Махинации сквозь время"
+    },
+    {
         "code": "nat",
-        "name": "Nathaniel Cho"
+        "name": "Натаниэль Чо"
+    },
+    {
+        "code": "otr",
+        "name": "Снова в пути"
+    },
+    {
+        "code": "pap",
+        "name": "Пистолеты и жемчуг"
     },
     {
         "code": "pnr",
-        "name": "Point of No Return"
+        "name": "Точка невозврата"
     },
     {
         "code": "promo",
@@ -148,28 +200,48 @@
         "name": "Путь в Каркозу"
     },
     {
+        "code": "ptr",
+        "name": "Путь праведных"
+    },
+    {
+        "code": "rcore",
+        "name": "Revised Core Set"
+    },
+    {
         "code": "rod",
         "name": "Прочти или умри"
     },
     {
+        "code": "rop",
+        "name": "Реликвии прошлого"
+    },
+    {
         "code": "rtdwl",
-        "name": "Return to the Dunwich Legacy"
+        "name": "Наследие Данвича. Возвращение"
     },
     {
         "code": "rtnotz",
-        "name": "Return to the Night of the Zealot"
+        "name": "Ночь фанатички. Возвращение"
     },
     {
         "code": "rtptc",
-        "name": "Return to the Path to Carcosa"
+        "name": "Путь в Каркозу. Возвращение"
+    },
+    {
+        "code": "rtr",
+        "name": "Алый прилив"
+    },
+    {
+        "code": "rttcu",
+        "name": "Нарушенный круг. Возвращение"
     },
     {
         "code": "rttfa",
-        "name": "Return to the Forgotten Age"
+        "name": "Забытая эпоха. Возвращение"
     },
     {
         "code": "sfk",
-        "name": "The Search for Kadath"
+        "name": "В поисках Кадата"
     },
     {
         "code": "sha",
@@ -177,7 +249,7 @@
     },
     {
         "code": "ste",
-        "name": "Stella Clark"
+        "name": "Стелла Кларк"
     },
     {
         "code": "tbb",
@@ -192,8 +264,16 @@
         "name": "Нарушенный круг"
     },
     {
+        "code": "tdcc",
+        "name": "Затонувший город. Кампания"
+    },
+    {
+        "code": "tdcp",
+        "name": "Затонувший город. Сыщики"
+    },
+    {
         "code": "tde",
-        "name": "The Dream-Eaters"
+        "name": "Пожиратели снов"
     },
     {
         "code": "tdg",
@@ -221,7 +301,11 @@
     },
     {
         "code": "tic",
-        "name": "The Innsmouth Conspiracy"
+        "name": "Заговор в Инсмуте"
+    },
+    {
+        "code": "tmg",
+        "name": "Йольский бал"
     },
     {
         "code": "tmm",
@@ -237,7 +321,15 @@
     },
     {
         "code": "tsh",
-        "name": "A Thousand Shapes of Horror"
+        "name": "Тысяча кошмарных форм"
+    },
+    {
+        "code": "tskc",
+        "name": "Алые ключи. Кампания"
+    },
+    {
+        "code": "tskp",
+        "name": "Алые ключи. Сыщики"
     },
     {
         "code": "tsn",
@@ -261,22 +353,106 @@
     },
     {
         "code": "wgd",
-        "name": "Where the Gods Dwell"
+        "name": "Где обитают боги"
     },
     {
         "code": "win",
-        "name": "Winifred Habbamock"
+        "name": "Уинифред Хаббамок"
     },
     {
         "code": "woc",
-        "name": "Weaver of the Cosmos"
+        "name": "Плетущая космос"
     },
     {
         "code": "wog",
-        "name": "War of the Outer Gods"
+        "name": "Война Внешних богов"
     },
     {
         "code": "wos",
         "name": "Расплата за грехи"
+    },
+    {
+        "code": "film_fatale",
+        "name": "Роковые съёмки"
+    },
+    {
+        "code": "core_2026",
+        "name": "Базовый набор (2026)"
+    },
+    {
+        "code": "dwlp",
+        "name": "Наследие Данвича. Сыщики"
+    },
+    {
+        "code": "dwlc",
+        "name": "Наследие Данвича. Кампания"
+    },
+    {
+        "code": "ptcp",
+        "name": "Путь в Каркозу. Сыщики"
+    },
+    {
+        "code": "ptcc",
+        "name": "Путь в Каркозу. Кампания"
+    },
+    {
+        "code": "tfap",
+        "name": "Забытая эпоха. Сыщики"
+    },
+    {
+        "code": "tfac",
+        "name": "Забытая эпоха. Кампания"
+    },
+    {
+        "code": "tcup",
+        "name": "Нарушенный круг. Сыщики"
+    },
+    {
+        "code": "tcuc",
+        "name": "Нарушенный круг. Кампания"
+    },
+    {
+        "code": "tdep",
+        "name": "Пожиратели снов. Сыщики"
+    },
+    {
+        "code": "tdec",
+        "name": "Пожиратели снов. Кампания"
+    },
+    {
+        "code": "ticp",
+        "name": "Заговор в Инсмуте. Сыщики"
+    },
+    {
+        "code": "ticc",
+        "name": "Заговор в Инсмуте. Кампания"
+    },
+    {
+        "code": "hfa",
+        "name": "Поиск ответов"
+    },
+    {
+        "code": "enc",
+        "name": "Увлекательный бис"
+    },
+    {
+        "code": "tom",
+        "name": "Томми Малдун"
+    },
+    {
+        "code": "car",
+        "name": "Кэролин Ферн"
+    },
+    {
+        "code": "and",
+        "name": "Андре Патель"
+    },
+    {
+        "code": "mar",
+        "name": "Мари Ламбо"
+    },
+    {
+        "code": "mig",
+        "name": "Мигель де ла Крус"
     }
 ]

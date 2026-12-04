@@ -16,12 +16,20 @@
         "name": "적"
     },
     {
+        "code": "enemy_location",
+        "name": "적-장소"
+    },
+    {
         "code": "event",
         "name": "이벤트"
     },
     {
         "code": "investigator",
         "name": "조사자"
+    },
+    {
+        "code": "key",
+        "name": "열쇠"
     },
     {
         "code": "location",

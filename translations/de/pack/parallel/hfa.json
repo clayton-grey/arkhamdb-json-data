@@ -1,0 +1,24 @@
+[
+    {
+        "code": "90078",
+        "flavor": "„Oh nein, nicht schon <u>wieder</u>!“",
+        "name": "Rex Murphy",
+        "subname": "Der Reporter",
+        "text": "[reaction] Sobald du entweder 1 deiner Hinweise auf deinem Ort platzieren oder dem Chaosbeutel 2 [curse]-Marker hinzufügen würdest: Mache stattdessen das Gegenteil. (Dies kann weiterhin die Kosten einer Fertigkeit erfüllen.)\n[elder_sign]-Effekt: +2 für jeden [curse]-Marker, der während dieser Probe enthüllt worden ist. Ziehe 1 Karte für jeden [curse]-Marker, der bei dieser Probe enthüllt worden ist.",
+        "traits": "Reporter. Verflucht.",
+        "back_flavor": "Wenn etwas Schreckliches passiert, ist Rex Murphy in der Regel sofort zur Stelle und nimmt dabei sämtliche Konsequenzen in Kauf. Nach einem Tag mit Rex gibt es selbst der größte Skeptiker zu, dass dieser Mann verflucht ist. Immer wenn er einer großen Geschichte auf der Spur ist, geht etwas schief. Diese Sache in Innsmouth mit den Fotografien, die aufs Meer hinaus geweht wurden. Die Spuren in Dunwich, die der Regen fortgewaschen hatte, kurz bevor der Sheriff eingetroffen war. Sein fürchterliches Pech hat ihn mehr als ein Mal in Berührung mit scheußlichen Kreaturen und okkulten Verschwörungen gebracht. Um zu überleben, hat Rex eine Wissbegier entwickelt, mit der er hofft der nächsten Katastrophe einen Schritt voraus sein zu können.",
+        "back_text": "<b>Deckgröße</b>: 30.\n<b>Deckbau-Optionen</b>: Sucherkarten ([seeker]) Stufe 0-3, [[Verflucht]]- und [[Schachzug]]-Karten Stufe 0-4, Neutrale Karten Stufe 0-5, bis zu fünf andere Schurkenkarten ([rogue]) der Stufe 0.\n<b>Deckbau-Voraussetzungen</b> (zählen nicht gegen die Deckgröße): Suche nach der Wahrheit, Rex' Fluch, 1 zufällige Grundschwäche.\n<b>Deckbau-Einschränkungen</b>: Keine [[Glücksfall]]- oder [[Gesegnet]]-Karten (außer sie sind auch [[Verflucht]])."
+    },
+    {
+        "code": "90079",
+        "name": "Suche nach der Wahrheit",
+        "text": "Nur für das Deck von Rex Murphy. Weiterentwickelt.\nFür jeden Hinweis auf Rex Murphy (bis zu einem Maximum von 5) darfst du wählen, entweder:\n- Ziehe 1 Karte.\n- Platziere diesen Hinweis auf deinem Ort und schicke eine Karte von deinem Ablagestapel zurück auf deine Hand.",
+        "traits": "Erkenntnis."
+    },
+    {
+        "code": "90080",
+        "name": "Rex' Fluch",
+        "text": "Weiterentwickelt.\n<b>Enthüllung</b> - Bringe Rex' Fluch in deiner Bedrohungszone ins Spiel.\n<b>Erzwungen</b> - Sobald dir eine Fertigkeitsprobe gelingen würde: Enthülle einen zusätzlichen Chaosmarker. Falls die Probe durch diesen Effekt misslingt, mische Rex' Fluch in dein Deck. (Nur ein Mal pro Probe).",
+        "traits": "Fluch."
+    }
+]

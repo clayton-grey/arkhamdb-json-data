@@ -1,6 +1,6 @@
 [
     {
-        "back_text": "Hard / Expert\nskull]: -X. X is the number of [[Suspect]] and [[Hideout]] cards in the victory display.\n[cultist]: -3. (-5 instead if you are parleying with a [[Suspect]] enemy or investigating a [[Hideout]] location).\n[tablet]: -4. If you succeed, look at the top card of the Leads deck. You may choose to shuffle the Leads deck.\n[elder_thing]: -2. If you fail, shuffle the top card of the encounter deck into the Leads deck.",
+        "back_text": "Hard / Expert\n[skull]: -X. X is the number of [[Suspect]] and [[Hideout]] cards in the victory display.\n[cultist]: -3. (-5 instead if you are parleying with a [[Suspect]] enemy or investigating a [[Hideout]] location).\n[tablet]: -4. If you succeed, look at the top card of the Leads deck. You may choose to shuffle the Leads deck.\n[elder_thing]: -2. If you fail, shuffle the top card of the encounter deck into the Leads deck.",
         "code": "90041",
         "double_sided": true,
         "encounter_code": "red_tide_rising",
@@ -19,6 +19,7 @@
         "back_text": "Spawn the set-aside Angry Mob enemy at Innsmouth Square, exhausted.\nPlace 1 [per_investigator] clues on each [[Suspect]] enemy and [[Hideout]] location in play.",
         "code": "90042",
         "doom": 3,
+        "double_sided": true,
         "encounter_code": "red_tide_rising",
         "encounter_position": 2,
         "faction_code": "mythos",
@@ -29,7 +30,7 @@
         "position": 42,
         "quantity": 1,
         "stage": 1,
-        "text": "<b>Forced</b> - When this agenda would advance by reaching its doom threshold: Instead, remove all doom in play and shuffle a random set-aside [[Monster]] enemy into the [[Leads]] deck. Then, if there are no set-aside [[Monster]] enemies, advance to agenda 1b.",
+        "text": "<b>Forced</b> - When this agenda would advance by reaching its doom threshold: Instead, remove all doom in play and shuffle a random set-aside [[Monster]] enemy into the Leads deck. Then, if there are no set-aside [[Monster]] enemies, advance to agenda 1b.",
         "type_code": "agenda"
     },
     {
@@ -38,6 +39,7 @@
         "back_text": "<b>(→R2)</b>",
         "code": "90043",
         "doom": 9,
+        "double_sided": true,
         "encounter_code": "red_tide_rising",
         "encounter_position": 3,
         "faction_code": "mythos",
@@ -47,16 +49,17 @@
         "pack_code": "rtr",
         "position": 43,
         "quantity": 1,
-        "stage": 1,
+        "stage": 2,
         "text": "Angry Mob cannot be defeated.\n[reaction] After Wendy Adams evades Angry Mob: She may discover 1 clue from its location.\nEach [[Suspect]] enemy loses aloof and enters play with +1 [per_investigator] clues.\nEach [[Hideout]] location gets +1 [per_investigator] clue value.",
         "type_code": "agenda"
     },
     {
         "back_flavor": "It’s no use. Maybe Dad was in Innsmouth at some point, but he’s long gone now. And the townsfolk here don’t seem too keen on anybody asking about him. Might be they know more than they’re letting on, or it might just be they’re protecting other, unrelated secrets. Either way, it’s no longer safe to stick around.\nBut just as you are ready to give up and head back to the bus stop to return to Arkham, you spot a man in a familiar outfit: a long wool coat and a brown derby.",
         "back_name": "It's Him!",
-        "back_text": "<b>(→R2)</b>",
+        "back_text": "<b>(→R1)</b>",
         "code": "90044",
         "clues": null,
+        "double_sided": true,
         "encounter_code": "red_tide_rising",
         "encounter_position": 4,
         "faction_code": "mythos",
@@ -78,13 +81,12 @@
         "encounter_position": 5,
         "faction_code": "neutral",
         "illustrator": "Grzegorz Bobrowski",
-        "is_unique": true,
         "name": "Mysterious Photo",
         "pack_code": "rtr",
         "position": 45,
         "quantity": 1,
         "subname": "All I Have Left of Him",
-        "text": "[fast] Exhaust Mysterious Photo: Either take a parley action on a [[Suspect]] enemy or flip Mysterious Photo over.\n[fast] If there is a [[Suspect]] enemy with no clues on it at your location, investigators at your location spend 1 [per_investigator] clues, as a group (2 [per_investigator] clues instead if it is agenda 2): <i>“Have you seen my dad?”</i> Add that enemy to the victory display.",
+        "text": "[fast] Exhaust Mysterious Photo: Either take a parley action on a [[Suspect]] enemy or flip Mysterious Photo over.\n[fast] If there is a [[Suspect]] enemy with no clues on it at your location, investigators at your location spend 1 [per_investigator] clues, as a group (2 [per_investigator] clues instead if it is agenda 2): <i>\"Have you seen my dad?\"</i> Add that enemy to the victory display.",
         "traits": "Item.",
         "type_code": "asset"
     },
@@ -101,7 +103,7 @@
         "position": 45,
         "quantity": 1,
         "subname": "All I Have Left of Him",
-        "text": "[fast] Exhaust Mysterious Photo: Either take an investigate action at a [[Hideout]] location or flip Mysterious Photo over. [fast] If you are at a [[Hideout]] location with no clues on it, investigators at that location spend clues, as a group, equal to its clue value: <i>“Where is Dad now?”</i> Add that location to the victory display, moving each enemy and investigator there to a connecting location.",
+        "text": "[fast] Exhaust Mysterious Photo: Either take an investigate action at a [[Hideout]] location or flip Mysterious Photo over.\n[fast] If you are at a [[Hideout]] location with no clues on it, investigators at that location spend clues, as a group, equal to its clue value: <i>\"Where is Dad now?\"</i> Add that location to the victory display, moving each enemy and investigator there to a connecting location.",
         "traits": "Item.",
         "type_code": "asset"
     }

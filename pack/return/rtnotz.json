@@ -11,7 +11,7 @@
         "quantity": 2,
         "skill_combat": 2,
         "skill_willpower": 2,
-        "text": "[free] Spend 1 resource: You get +1 [willpower] for this skill test.\n[free] Spend 1 resource: You get +1 [combat] for this skill test.",
+        "text": "[fast] Spend 1 resource: You get +1 [willpower] for this skill test.\n[fast] Spend 1 resource: You get +1 [combat] for this skill test.",
         "traits": "Talent.",
         "type_code": "asset",
         "xp": 2
@@ -45,7 +45,7 @@
         "quantity": 2,
         "skill_agility": 2,
         "skill_intellect": 2,
-        "text": "[free] Spend 1 resource: You get +1 [intellect] for this skill test.\n[free] Spend 1 resource: You get +1 [agility] for this skill test.",
+        "text": "[fast] Spend 1 resource: You get +1 [intellect] for this skill test.\n[fast] Spend 1 resource: You get +1 [agility] for this skill test.",
         "traits": "Talent.",
         "type_code": "asset",
         "xp": 2
@@ -54,6 +54,7 @@
         "code": "50004",
         "cost": 0,
         "deck_limit": 2,
+        "errata_date": "2018-09-01",
         "faction_code": "seeker",
         "illustrator": "Stephen Somers",
         "name": "Barricade",
@@ -63,7 +64,7 @@
         "skill_agility": 1,
         "skill_intellect": 1,
         "skill_willpower": 1,
-        "text": "Attach to your location.\nNon-[[Elite]] enemies cannot move into or spawn at attached location. Each time an enemy would spawn at attached location, spawn it at a connecting location instead, if able.\n<b>Forced</b> - When an investigator leaves attached location: Discard Barricade.",
+        "text": "Attach to your location.\nNon-[[Elite]] enemies cannot move into or spawn at attached location. Each time a non-[[Elite]] enemy would spawn at attached location, spawn it at a connecting location instead, if able.\n<b>Forced</b> - When an investigator leaves attached location: Discard Barricade.",
         "traits": "Insight. Tactic.",
         "type_code": "event",
         "xp": 3
@@ -80,7 +81,7 @@
         "quantity": 2,
         "skill_agility": 2,
         "skill_combat": 2,
-        "text": "[free] Spend 1 resource: You get +1 [combat] for this skill test.\n[free] Spend 1 resource: You get +1 [agility] for this skill test.",
+        "text": "[fast] Spend 1 resource: You get +1 [combat] for this skill test.\n[fast] Spend 1 resource: You get +1 [agility] for this skill test.",
         "traits": "Talent.",
         "type_code": "asset",
         "xp": 2
@@ -114,7 +115,7 @@
         "quantity": 2,
         "skill_intellect": 2,
         "skill_willpower": 2,
-        "text": "[free] Spend 1 resource: You get +1 [willpower] for this skill test.\n[free] Spend 1 resource: You get +1 [intellect] for this skill test.",
+        "text": "[fast] Spend 1 resource: You get +1 [willpower] for this skill test.\n[fast] Spend 1 resource: You get +1 [intellect] for this skill test.",
         "traits": "Talent.",
         "type_code": "asset",
         "xp": 2
@@ -131,7 +132,7 @@
         "quantity": 2,
         "skill_combat": 1,
         "skill_willpower": 1,
-        "text": "Fast. Play after a phase begins.\nChoose a non-[[Elite]] enemy in your location. Until the end of the phase, reduce the chosen enemy's damage and horror values by 1, and treat its printed text box as if it were blank (except for [[Traits]]).",
+        "text": "Fast. Play after a phase begins.\nChoose a non-[[Elite]] enemy at your location. Until the end of the phase, reduce the chosen enemy's damage and horror values by 1, and treat its printed text box as if it were blank (except for [[Traits]]).",
         "traits": "Spell.",
         "type_code": "event",
         "xp": 3
@@ -148,7 +149,7 @@
         "quantity": 2,
         "skill_agility": 2,
         "skill_willpower": 2,
-        "text": "[free] Spend 1 resource: You get +1 [willpower] for this skill test.\n[free] Spend 1 resource: You get +1 [agility] for this skill test.",
+        "text": "[fast] Spend 1 resource: You get +1 [willpower] for this skill test.\n[fast] Spend 1 resource: You get +1 [agility] for this skill test.",
         "traits": "Talent.",
         "type_code": "asset",
         "xp": 2

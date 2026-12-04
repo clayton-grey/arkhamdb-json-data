@@ -2,7 +2,7 @@
     {
         "code": "05273",
         "name": "Granate Mk 1",
-        "text": "Utilizzo (3 scorte). Se non ci sono scorte sulle Granate Mk 1, scartale.\n[action] Spendi 1 scorta: Combatti. Ricevi +2 [combat] in questo attacco. Se questo attacco ha successo, invece dei danni standard, infliggi 2 danni a ogni nemico e a ogni altro investigatore nel tuo luogo <i>(gli eventuali danni aggiuntivi sono inflitti al nemico attaccato)</i>.",
+        "text": "Utilizzo (3 scorte). Se non ci sono scorte sulle Granate Mk 1, scartale.\n[action] Spendi 1 scorta: Combatti. Ricevi +2 [combat] in questo attacco. Se questo attacco ha successo, invece dei danni standard, infliggi 2 danni a ogni nemico e a ogni altro investigatore nel luogo del nemico attaccato <i>(gli eventuali danni aggiuntivi sono inflitti al nemico attaccato)</i>.",
         "traits": "Oggetto. Arma. Distanza."
     },
     {
@@ -63,7 +63,7 @@
         "code": "05282",
         "name": "Specchietto per le Allodole",
         "text": "Puoi scegliere uno degli effetti seguenti:\n- <b>Eludi.</b> Se hai successo e il nemico è non [[Elite]], eludilo e muovilo fino a un luogo collegato al tuo.\n- <b>Eludi.</b> Usa solo contro un nemico non [[Elite]] in un luogo collegato al tuo. Se hai successo, eludi quel nemico e scambiati di luogo con lui.",
-        "traits": "Tattica."
+        "traits": "Trucchetto."
     },
     {
         "code": "05283",

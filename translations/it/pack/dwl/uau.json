@@ -49,7 +49,7 @@
         "code": "02232",
         "name": "Alyssa Graham",
         "subname": "Colei Che Parla con i Morti",
-        "text": "Ricevi +1 [intellect].\n[free] Esaurisci Alyssa Graham: Guarda la carta in cima aal mazzo degli incontri o a un qualsiasi mazzo dell'investigatore. Poi puoi collocare 1 destino su Alyssa Graham per collocare la carta che hai guardato in fondo al suo mazzo.",
+        "text": "Ricevi +1 [intellect].\n[free] Esaurisci Alyssa Graham: Guarda la carta in cima al mazzo degli incontri o a un qualsiasi mazzo dell'investigatore. Poi puoi collocare 1 destino su Alyssa Graham per collocare la carta che hai guardato in fondo al suo mazzo.",
         "traits": "Alleato. Stregone.",
         "slot": "Alleato"
     },
@@ -63,7 +63,7 @@
     {
         "code": "02234",
         "name": "Competitore Sfavorito",
-        "text": "Limite di 1 per investigatore.\nDurante la fase di Gestione, puoi scegliere di non ottenere risorse.\nFinché non hai risorse nella tua riserva delle risorse, ricevi +1 [willpower], +1 [intellect], +1 [combat] e +1 [aglity].",
+        "text": "Limite di 1 per investigatore.\nDurante la fase di Gestione, puoi scegliere di non ottenere risorse.\nFinché non hai risorse nella tua riserva delle risorse, ricevi +1 [willpower], +1 [intellect], +1 [combat] e +1 [agility].",
         "traits": "Condizione."
     },
     {

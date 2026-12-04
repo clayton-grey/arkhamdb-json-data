@@ -8,8 +8,16 @@
         "name": "Наследие Данвича"
     },
     {
+        "code": "eoe",
+        "name": "На краю земли"
+    },
+    {
+        "code": "fhv",
+        "name": "Пир в Хемлок-Вейл"
+    },
+    {
         "code": "investigator",
-        "name": "Investigator Starter Decks"
+        "name": "Колоды сыщиков"
     },
     {
         "code": "parallel",
@@ -25,7 +33,7 @@
     },
     {
         "code": "return",
-        "name": "Возвращение в..."
+        "name": "Возвращение"
     },
     {
         "code": "side_stories",
@@ -36,8 +44,12 @@
         "name": "Нарушенный круг"
     },
     {
+        "code": "tdc",
+        "name": "Затонувший город"
+    },
+    {
         "code": "tde",
-        "name": "The Dream-Eaters"
+        "name": "Пожиратели снов"
     },
     {
         "code": "tfa",
@@ -45,6 +57,18 @@
     },
     {
         "code": "tic",
-        "name": "The Innsmouth Conspiracy"
+        "name": "Заговор в Инсмуте"
+    },
+    {
+        "code": "tsk",
+        "name": "Алые ключи"
+    },
+    {
+        "code": "core_ch2",
+        "name": "База (2026)"
+    },
+    {
+        "code": "investigator_decks_ch2",
+        "name": "Колоды сыщиков (2026)"
     }
 ]

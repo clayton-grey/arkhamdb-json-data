@@ -2,8 +2,8 @@
     {
         "code": "03200",
         "name": "진실의 망령",
-        "text": "Easy / Standard\n[skull]: -X. X is the amount of doom in play (max 5).\n[cultist]: -2. If you fail, move each unengaged [[Byakhee]] in play once toward the nearest investigator.\n[tablet]: -3. Cancel the effects and icons of each skill card committed to this test.\n[elder_thing]: -2. If you fail, lose 1 resource for each point you failed by.",
-        "back_text": "Hard / Expert\n[skull]: -X. X is the amount of doom in play.\n[cultist]: -2. Move each unengaged [[Byakhee]] in play once toward the nearest investigator.\n[tablet]: -4. Cancel the effects and icons of each skill card committed to this test.\n[elder_thing]: -3. If you fail, lose 1 resource for each point you failed by."
+        "text": "쉬움 / 보통\n[skull]: -X. X는 플레이 상태인 파멸 개수입니다(최대 5).\n[cultist]: -2. 실패하면, 플레이 상태이면서 교전 중이 아닌 모든 [[비야키]]가 각자 자신과 가장 가까운 조사자를 향해 1칸 이동합니다.\n[tablet]: -3. 이번 능력 테스트에 소모된 모든 능력 카드의 효과와 아이콘을 취소합니다.\n[elder_thing]: -2. 실패하면, 능력값이 난이도에 모자란 차이만큼 자원을 잃습니다.",
+        "back_text": "어려움 / 전문가\n[skull]: -X. X는 플레이 상태인 파멸 개수입니다.\n[cultist]: -2. 플레이 상태이면서 교전 중이 아닌 모든 [[비야키]]가 각자 자신과 가장 가까운 조사자를 향해 1칸 이동합니다.\n[tablet]: -4. 이번 능력 테스트에 소모된 모든 능력 카드의 효과와 아이콘을 취소합니다.\n[elder_thing]: -3. 실패하면, 능력값이 난이도에 모자란 차이만큼 자원을 잃습니다."
     },
     {
         "code": "03201",
@@ -38,7 +38,7 @@
         "name": "파리에서의 음모(v. I)",
         "text": "<b>Objective</b> - Spend the requisite number of clues to advance.\n<b>Objective</b> - At the end of the round, if there are 3 or more doom in play, advance.",
         "back_name": "생 바르나베",
-        "back_text": "<b>If you spent clues to advance</b>:\n<blockquote><i>You nearly bump into a tall man, his coat and hat as black as his skin is pale. You remember seeing him through the windows of St. Barnabé Church. His organ playing continues to haunt you…</i></blockquote>\nSpawn the set-aside The Organist enemy at the lead investigator's location, <i>(Draped in Mystery)</i> side face-up. Advance to Act 2a - Pursuing Shadows.\n<hr><b>Otherwise:</b>\n<blockquote><i>The organ you heard earlier continues to haunt you. No matter where you are, the torturous chords play over and over in your head. Startled, you ask a passerby about the church. \"St. Barnabé?\" she replies in a thick accent. \"There is no such place.\"</i></blockquote>\nEach investigator takes 2 horror.\nSpawn the set-aside The Organist enemy at the location farthest from all investigators, <i>(Draped in Mystery)</i> side face-up. Advance to Act 2a - Pursuing Shadows."
+        "back_text": "<b>If you spent clues to advance:</b>\n<blockquote><i>You nearly bump into a tall man, his coat and hat as black as his skin is pale. You remember seeing him through the windows of St. Barnabé Church. His organ playing continues to haunt you…</i></blockquote>\nSpawn the set-aside The Organist enemy at the lead investigator's location, <i>(Draped in Mystery)</i> side face-up. Advance to Act 2a - Pursuing Shadows.\n<hr><b>Otherwise:</b>\n<blockquote><i>The organ you heard earlier continues to haunt you. No matter where you are, the torturous chords play over and over in your head. Startled, you ask a passerby about the church. \"St. Barnabé?\" she replies in a thick accent. \"There is no such place.\"</i></blockquote>\nEach investigator takes 2 horror.\nSpawn the set-aside The Organist enemy at the location farthest from all investigators, <i>(Draped in Mystery)</i> side face-up. Advance to Act 2a - Pursuing Shadows."
     },
     {
         "code": "03205",
@@ -59,7 +59,7 @@
     },
     {
         "code": "03207",
-        "flavor": "I knew that every time I met him brought him nearer to the accomplishment of his purpose and my fate. And still I tried to save myself.\n–Robert W. Chambers, \"In the Court of the Dragon,\" <u>The King in Yellow</u>",
+        "flavor": "I knew that every time I met him brought him nearer to the accomplishment of his purpose and my fate. And still I tried to save myself.\n-Robert W. Chambers, \"In the Court of the Dragon,\" <u>The King in Yellow</u>",
         "name": "뒤쫓아오는 그림자",
         "text": "[free] Spend 1 [per_investigator] clues, as a group: Either place 1 doom on the current agenda, or automatically evade The Organist. (Group limit once per round.)\n<b>Objective</b> - Survive three nights. <i>(Do not advance until you are instructed.)</i>",
         "back_name": "양치기의 지팡이",
@@ -169,7 +169,7 @@
     },
     {
         "code": "03221",
-        "flavor": "…the point from which it would strike was his infernal eyes. – Robert W. Chambers, \"In the Court of the Dragon,\" <u>The King in Yellow</u>",
+        "flavor": "…the point from which it would strike was his infernal eyes. - Robert W. Chambers, \"In the Court of the Dragon,\" <u>The King in Yellow</u>",
         "name": "오르간 연주자",
         "subname": "외면할 수밖에 없는 절망적인 존재",
         "text": "Hunter. Cannot be damaged.\n<b>Forced</b> - After The Organist moves from the hunter keyword, if it is unengaged: Resolve its hunter keyword again. The Organist cannot attack this phase. (Limit once per round).",
@@ -177,7 +177,7 @@
     },
     {
         "code": "03221b",
-        "flavor": "I was creeping along, my feet almost refusing to move. – Robert W. Chambers, \"In the Court of the Dragon,\" <u>The King in Yellow</u>",
+        "flavor": "I was creeping along, my feet almost refusing to move. - Robert W. Chambers, \"In the Court of the Dragon,\" <u>The King in Yellow</u>",
         "name": "오르간 연주자",
         "subname": "의문투성이",
         "text": "Aloof. Cannot be damaged.\n<b>Forced</b> - At the end of the enemy phase: If The Organist is unengaged, move it 1 location away from the nearest investigator (to a location with no investigators, if possible). If it is engaged, disengage it instead.",
@@ -212,7 +212,7 @@
     {
         "code": "03226",
         "name": "공포에 얼어붙다",
-        "text": "<b>폭로</b> - ‘공포에 얼어붙다’를 플레이 영역 중 당신의 위협 영역에 둡니다.\n매 라운드마다 이동, 전투, 회피 행동 중 하나를 처음 수행할 때, 그 행동에는 행동이 하나 추가로 듭니다.\n<b>강제</b> - 당신의 차례 끝에: [willpower] (3)를 테스트합니다. 성공하면, ‘공포에 얼어붙다’를 버립니다.",
+        "text": "<b>Revelation</b> - Put Frozen in Fear into play in your threat area.\nThe first time you perform one of the following actions (move, fight, or evade) each round, it costs 1 additional action.\n<b>Forced</b> - At the end of your turn: Test [willpower] (3). If you succeed, discard Frozen in Fear.",
         "traits": "두려움."
     },
     {

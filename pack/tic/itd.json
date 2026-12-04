@@ -56,7 +56,7 @@
         "cost": 4,
         "deck_limit": 2,
         "faction_code": "seeker",
-        "flavor": "Once you let go of your assumptions, anything is possible",
+        "flavor": "Once you let go of your assumptions, anything is possible.",
         "health": 1,
         "illustrator": "Alexandre Dainche",
         "name": "Eldritch Sophist",
@@ -66,8 +66,8 @@
         "sanity": 3,
         "skill_willpower": 1,
         "slot": "Ally",
-        "text": "Uses (3 secrets).\n[fast]: Exhaust Eldritch Sophist: Move 1 secret or charge from an asset you control to another asset controlled by an investigator at your location.",
-        "traits": "Ally. Miskatonic",
+        "text": "Uses (3 secrets).\n[fast] Exhaust Eldritch Sophist: Move 1 secret or charge from an asset you control to another asset controlled by an investigator at your location.",
+        "traits": "Ally. Miskatonic.",
         "type_code": "asset",
         "xp": 0
     },
@@ -201,7 +201,7 @@
         "quantity": 2,
         "skill_agility": 1,
         "slot": "Arcane",
-        "text": "Uses (3 charges).\n[action] Spend 1 charge: <b>Evade.</b> This evasion uses [willpower] instead of [agility]. If you succeed and the evaded enemy is non-[[Elite]], you may move that enemy to a connecting location. If a [curse] token is revealed during this evasion attempt, you may move to a connecting location or place 1 charge on Shroud of Shadows.",
+        "text": "Uses (3 charges).\n[action] Spend 1 charge: <b>Evade.</b> This evasion attempt uses [willpower] instead of [agility]. If you succeed and the evaded enemy is non-[[Elite]], you may move that enemy to a connecting location. If a [curse] token is revealed during this evasion attempt, you may move to a connecting location or place 1 charge on Shroud of Shadows.",
         "traits": "Spell. Cursed.",
         "type_code": "asset",
         "xp": 0
@@ -217,7 +217,7 @@
         "permanent": true,
         "position": 120,
         "quantity": 1,
-        "text": "Permanent. Limit 1 [[Covenant]] per deck.\n[reaction] After an investigator at your location performs the \"reveal the chaos token\" step of a skill test, if both a [bless] token and a [curse] token were revealed during that test, exhaust Paradoxical Covenant: This test automatically succeeds. <i>(Remove each [bless] and [curse] token revealed from the chaos bag after this test ends.)</i>",
+        "text": "Permanent. Limit 1 [[Covenant]] per deck.\n[reaction] After an investigator at your location performs the \"reveal chaos token\" step of a skill test, if both a [bless] token and a [curse] token were revealed during that test, exhaust Paradoxical Covenant: This test automatically succeeds. <i>(Remove each [bless] and [curse] token revealed from the chaos bag after this test ends.)</i>",
         "traits": "Covenant. Blessed. Cursed.",
         "type_code": "asset",
         "xp": 2

@@ -16,12 +16,20 @@
         "name": "Wróg"
     },
     {
+        "code": "enemy_location",
+        "name": "Enemy-Location"
+    },
+    {
         "code": "event",
         "name": "Wydarzenie"
     },
     {
         "code": "investigator",
         "name": "Badacz"
+    },
+    {
+        "code": "key",
+        "name": "Klucz"
     },
     {
         "code": "location",

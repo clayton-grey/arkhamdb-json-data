@@ -12,6 +12,10 @@
         "name": "Ai Confini della Terra"
     },
     {
+        "code": "fhv",
+        "name": "La Festa di Hemlock Vale"
+    },
+    {
         "code": "investigator",
         "name": "Mazzi Precostruiti"
     },
@@ -40,6 +44,10 @@
         "name": "Il Circolo Spezzato"
     },
     {
+        "code": "tdc",
+        "name": "La Città Sommersa"
+    },
+    {
         "code": "tde",
         "name": "I Divoratori di Sogni"
     },
@@ -50,5 +58,9 @@
     {
         "code": "tic",
         "name": "La Cospirazione di Innsmouth"
+    },
+    {
+        "code": "tsk",
+        "name": "Le Chiavi Scarlatte"
     }
 ]

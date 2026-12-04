@@ -70,7 +70,7 @@
     {
         "code": "06009",
         "name": "Scoperta Sconvolgente",
-        "text": "<b>Rivelazione</b> – Rimescola la Scoperta Sconvolgente nel tuo mazzo.\n<b>Obbligo</b> – Quando cerchi nel tuo mazzo e questa carta si trova tra le carte in cui stai cercando: Scartala. Annulla la ricerca e tutti i suoi effetti. Rimescola il tuo mazzo. Pesca 1 carta dalla cima del mazzo degli incontri.",
+        "text": "<b>Rivelazione</b> – Rimescola la Scoperta Sconvolgente nel tuo mazzo. Se non puoi farlo, scartala e pesca invece 1 carta dalla cima del mazzo degli incontri.\n<b>Obbligo</b> – Quando cerchi nel tuo mazzo e questa carta si trova tra le carte in cui stai cercando: Scartala. Annulla la ricerca e tutti i suoi effetti. Rimescola il tuo mazzo. Pesca 1 carta dalla cima del mazzo degli incontri.",
         "traits": "Abbaglio. Mistero."
     },
     {
@@ -137,7 +137,7 @@
         "code": "06018",
         "name": "Lama Famelica",
         "subname": "Catastrofica Lama di Celephaïs",
-        "text": "Limite di 1 per mazzo. Come costo aggiuntivo per far entrare in gioco questa carta, cerca tra le tue carte vincolate 3 copie della Frenesia di Sangue e mescolale nel tuo mazzo.\n[action]: Combatti. Ricevi +1 [combat] in questo attacco ogni Frenesia di Sangue assegnata a questo supporto. Infliggi +1 danno in questo attacco. Se questo attacco sconfigge un nemico, colloca 1 risorsa <i>(dalla riserva dei segnalini)</i> su questa carta (trasformandola in offerta).",
+        "text": "Limite di 1 per mazzo. Come costo aggiuntivo per giocare questa carta, cerca tra le tue carte vincolate 3 copie della Frenesia di Sangue e mescolale nel tuo mazzo.\n[action]: Combatti. Ricevi +1 [combat] in questo attacco ogni Frenesia di Sangue assegnata a questo supporto. Infliggi +1 danno in questo attacco. Se questo attacco sconfigge un nemico, colloca 1 risorsa <i>(dalla riserva dei segnalini)</i> su questa carta (trasformandola in offerta).",
         "traits": "Oggetto. Arma. Mischia. Reliquia. Maledetto.",
         "slot": "Mano"
     },
@@ -176,7 +176,7 @@
     {
         "code": "06024",
         "name": "Materializzatore di Sogni",
-        "text": "Come costo aggiuntivo per far entrare in gioco questa carta, cerca tra le tue carte vincolate 1 Guardiano del Materializzatore e mescolalo nel tuo mazzo.\n[reaction] Dopo che hai giocato un evento: Assegnalo a faccia in giù al Materializzatore di Sogni invece di scartarlo (massimo 5 eventi assegnati). Gli eventi assegnati a questo supporto possono essere investiti nelle prove di abilità come se fossero nella tua mano.",
+        "text": "Come costo aggiuntivo per giocare questa carta, cerca tra le tue carte vincolate 1 Guardiano del Materializzatore e mescolalo nel tuo mazzo.\n[reaction] Dopo che hai giocato un evento: Assegnalo a faccia in giù al Materializzatore di Sogni invece di scartarlo (massimo 5 eventi assegnati). Gli eventi assegnati a questo supporto possono essere investiti nelle prove di abilità come se fossero nella tua mano.",
         "traits": "Oggetto. Reliquia.",
         "slot": "Accessorio"
     },
@@ -214,7 +214,7 @@
         "code": "06030",
         "name": "Miss Doyle",
         "subname": "Generale Felino di Ulthar",
-        "text": "Limite di 1 per mazzo.\n<b>Obbligo</b> – Dopo che Miss Doyle è entrata in gioco: Cerca tra le tue carte vincolate Speranza, Zelo e Presagio. Mettine in gioco 1 casuale e mescola le altre 2 nel tuo mazzo. Quando Miss Doyle esce dal gioco, trova ognuno di quei supporti (anche se sono fuori dal gioco) e rimuovili dal gioco.",
+        "text": "Limite di 1 per mazzo.\n<b>Obbligo</b> – Dopo che Miss Doyle è entrata in gioco: Cerca tra le tue carte vincolate Speranza, Zelo e Presagio. Mettine in gioco 1 casuale e mescola le altre 2 nel tuo mazzo. Quando Miss Doyle esce dal gioco, trova ognuno di quei supporti (anche se sono fuori dal gioco) e mettili da parte, temporaneamente fuori dal gioco.",
         "traits": "Alleato. Creatura. Mondo dei Sogni.",
         "slot": "Alleato"
     },

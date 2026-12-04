@@ -247,8 +247,8 @@
     },
     {
         "code": "53047",
-        "name": "Feathered Serpent",
-        "text": "X is the number of pillar tokens on Mouth of K'n-yan. While X is 3 or higher, Feathered Serpent gains alert and hunter.\n[action]: <b>Evade.</b> Check your supplies. If you have a mysterious scepter, you automatically evade the serpent and command it to deal its damage to another enemy at its location.",
+        "name": "Serpent à Plumes",
+        "text": "X est le nombre de pions Pilier sur la Bouche de K'n-yan. Tant que X est supérieur ou égal à 3, le Serpent à Plumes gagne Alerte et Chasseur.\n[action] : <b>Échapper à</b>. Vérifiez votre équipement. Si vous possédez un mystérieux sceptre, vous échappez automatiquement au Serpent à Plumes et lui commandez d'infliger ses dégâts à un autre ennemi dans son lieu.",
         "traits": "Créature. Serpent."
     },
     {
@@ -260,7 +260,7 @@
     {
         "code": "53049",
         "name": "Ruins of K'n-yan",
-        "text": "[action] [action]: Check your supplies. If you have a compass, discover 2 clues on Ruins of K'n-yan. (Group limit once per game.)",
+        "text": "[action][action]: Check your supplies. If you have a compass, discover 2 clues on Ruins of K'n-yan. (Group limit once per game.)",
         "traits": "Antique. Grotte. Ruines."
     },
     {
@@ -306,7 +306,7 @@
     {
         "code": "53056",
         "name": "Cyclopean Vaults",
-        "text": "[action]: Discard each non-weakness card in your hand.\n[action] If you have no cards in your hand: Remember that you \"read about Earth.\"\n[action] [action] If you have fewer than 5 cards in your hand: Draw cards until you have exactly 5 cards in your hand.",
+        "text": "[action]: Discard each non-weakness card in your hand.\n[action] If you have no cards in your hand: Remember that you \"read about Earth.\"\n[action][action] If you have fewer than 5 cards in your hand: Draw cards until you have exactly 5 cards in your hand.",
         "traits": "Antique. Pnakotus.",
         "back_flavor": "I came at last to a low, circular crypt with arches - still in a marvellous state of preservation - opening off on every side. The walls, or such parts of them as lay within reach of my torchlight, were densely hieroglyphed and chiselled with typical curvilinear symbols - some added since the period of my dreams. - H. P. Lovecraft, <u>The Shadow out of Time</u>"
     },
@@ -415,8 +415,8 @@
     },
     {
         "code": "53074",
-        "name": "Resentful Wilds",
-        "text": "<b>Revelation</b> - Take 1 horror and attach Resentful Wilds to the nearest location without a copy of Resentful Wilds attached.\n<b>Forced</b> - After you successfully explore at attached location: Add Resentful Wilds to the victory display.",
+        "name": "Nature Rancunière",
+        "text": "<b>Révélation</b> – Subissez 1 horreur et attachez Nature Rancunière au lieu le plus proche qui n'a pas déjà un exemplaire de Nature Rancunière attaché.\n<b>Forcé</b> – Après avoir exploré fructueusement dans le lieu attaché : ajoutez Nature Rancunière à la pile de victoire.",
         "traits": "Risque."
     },
     {
@@ -427,14 +427,14 @@
     },
     {
         "code": "53076",
-        "name": "Merging Timelines",
-        "text": "<b>Revelation</b> - Discard the top 5 cards of your deck. For each card in your hand that matches one of the cards <i>(by title)</i>, discard that card from your hand and lose 1 action. Shuffle each weakness discarded by this effect into your deck.",
+        "name": "Lignes Temporelles Convergentes",
+        "text": "<b>Révélation</b> - Défaussez les 5 cartes du dessus de votre deck. Pour chaque carte de votre main qui correspond à l'une des cartes défaussées <i>(par titre)</i>, défaussez cette carte de votre main et perdez 1 action. Mélangez dans votre deck chaque faiblesse défaussée par cet effet.",
         "traits": "Sortilège."
     },
     {
         "code": "53077",
         "name": "Tindalos Alpha",
-        "text": "Alert. Retaliate.\n<b>Forced</b> - After Tindalos Alpha attacks you: Shuffle a non-story asset you control into your deck, moving all damage and horror from that asset to your investigator. Discard Tindalos Alpha.\n<b>Forced</b> - At the end of the enemy phase: Discard Tindalos Alpha.",
+        "text": "Alerte. Riposte.\n<b>Forcé</b> - Après que le Tindalos Alpha vous a attaqué : mélangez dans votre deck un soutien que vous contrôlez et qui ne soit pas un soutien d'histoire, en déplaçant tous les dégâts et horreurs de ce soutien vers votre investigateur. Défaussez le Tindalos Alpha.\n<b>Forcé</b> - À la fin de la phase des Ennemis : défaussez le Tindalos Alpha.",
         "traits": "Monstre. Extradimensionnel. Tindalos."
     },
     {

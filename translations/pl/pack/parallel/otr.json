@@ -1,0 +1,25 @@
+[
+    {
+        "code": "90046",
+        "flavor": "„Dalej piesku. Mamy coś do zrobienia”.",
+        "name": "Pete „Włóczęga”",
+        "subname": "Tułacz",
+        "text": "Rozpoczynasz grę z Gitarą Pete’a w grze.\n[reaction] Kiedy twoja karta, która została dołączona do karty scenariusza, miałaby zostać odrzucona: zamiast tego dodaj ją na twoją rękę. (Limit raz na rundę).\nEfekt [elder_sign]: +1. Wybierz twoją kartę, która została dołączona do karty scenariusza. Możesz cofnąć daną kartę na twoją rękę.",
+        "traits": "Tułacz.",
+        "back_flavor": "Nocami Pete „Włóczęga” sypia tam, gdzie akurat zaprowadzą go nogi: w polu, w pociągu, a jeśli się mu poszczęści, w jakiejś stodole. Śpi ze swoim wiernym psem, Diukiem, z jednej strony i sfatygowaną gitarą z drugiej. Czasem nawiedzają go sny. Śni o nawiedzonych, udręczonych miejscach i straszliwych istotach. Kiedy się budzi, wie doskonale, że ktoś potrzebuje jego pomocy, ponieważ wszystkie jego sny się sprawdzają. Nie pamięta już, jak długo tuła się po drogach, zarabiając na życie sprytem, i wie jedynie, że żadne miejsce nie jest na tyle daleko, aby nie mógł komuś pomóc. Dopóki Pete jest w stanie pomagać ludziom, nie zamierza przerwać swojej wędrówki.",
+        "back_text": "<b>Rozmiar talii</b>: 30.\n<b>Opcje tworzenia talii</b>: Karty Ocalałego ([survivor]) o poziomie 0–3, karty z cechą [[Improwizowany]] i [[Taktyka]] o poziomie 0–4, karty neutralne o poziomie 0–5, do 5 innych kart Strażnika ([guardian]) o poziomie 0.\n<b>Wymogi tworzenia talii</b> (nie wliczane do wielkości talii): Diuk, Dręczony przez koszmary, 1 losowe podstawowe osłabienie."
+    },
+    {
+        "code": "90047",
+        "name": "Gitara Pete’a",
+        "subname": "Wciąż się trzyma",
+        "text": "Tylko talia Pete’a „Włóczęgi”. Zamiennik.\n[fast] Wyczerp Gitarę Pete’a: wybierz nie-[[Elitarnego]] wroga znajdującego się w twojej lub połączonej lokalizacji. Porusz danego wroga raz w dowolnym kierunku. Następnie, jeśli w twojej lokalizacji nie ma żadnych wrogów, wylecz 1 punkt przerażenia lub zyskaj 1 zasób.",
+        "traits": "Przedmiot. Instrument."
+    },
+    {
+        "code": "90048",
+        "name": "Ciężkie czasy",
+        "text": "Tylko talia Pete’a „Włóczęgi”. Zamiennik.\n<b>Odkrycie</b> – Umieść Ciężkie czasy w grze, w twoim obszarze zagrożenia.\n<b>Wymuszony</b> – Po tym, jak dobierzesz 1 lub więcej kart: wybierz i odrzuć taką samą liczbę kart z twojej ręki.\n[action][action]: Odrzuć Ciężkie czasy.",
+        "traits": "Przeciwność."
+    }
+]

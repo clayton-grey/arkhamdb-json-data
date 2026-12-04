@@ -4,6 +4,10 @@
         "name": "기본판"
     },
     {
+        "code": "core_ch2",
+        "name": "기본판 (2026)"
+    },
+    {
         "code": "dwl",
         "name": "던위치의 유산"
     },
@@ -12,8 +16,16 @@
         "name": "지구의 끝자락"
     },
     {
+        "code": "fhv",
+        "name": "햄록 베일의 축일"
+    },
+    {
         "code": "investigator",
         "name": "조사자 확장"
+    },
+    {
+        "code": "investigator_decks_ch2",
+        "name": "조사자 덱"
     },
     {
         "code": "parallel",
@@ -32,12 +44,24 @@
         "name": "돌아온..."
     },
     {
+        "code": "scenario_packs_ch2",
+        "name": "시나리오 팩"
+    },
+    {
         "code": "side_stories",
         "name": "독립/외전 시나리오"
     },
     {
+        "code": "small_campaign_expansions",
+        "name": "소형 캠페인 확장"
+    },
+    {
         "code": "tcu",
         "name": "끝맺지 못한 의식"
+    },
+    {
+        "code": "tdc",
+        "name": "수몰된 도시"
     },
     {
         "code": "tde",
@@ -50,5 +74,9 @@
     {
         "code": "tic",
         "name": "인스머스에 드리운 음모"
+    },
+    {
+        "code": "tsk",
+        "name": "진홍색 열쇠"
     }
 ]

@@ -1,0 +1,47 @@
+[
+    {
+        "code": "90054",
+        "name": "Pochowany",
+        "text": "Łatwy / Standardowy\n[skull]: –X. X to o 1 więcej niż liczba kopii Niedokończonych spraw w puli zwycięstwa.\n[cultist]: –X. X to liczba kart dołączonych do Zaświatów.\n[tablet]: –X. X to liczba lokalizacji z cechą [[Widmowy]] w grze.\n[elder_thing]: –2. Jeśli w twojej lokalizacji znajduje się wróg z cechą [[Echo duszy]], odkryj kolejny żeton.",
+        "back_text": "Trudny / Ekspercki\n[skull]: –X. X to o 2 więcej niż liczba kopii Niedokończonych spraw w puli zwycięstwa.\n[cultist]: –X. X to dwukrotność liczby kart dołączonych do Zaświatów.\n[tablet]: –X. X to dwukrotność liczby lokalizacji z cechą [[Widmowy]] w grze.\n[elder_thing]: –3. Jeśli w twojej lokalizacji znajduje się wróg z cechą [[Echo duszy]], ten test automatycznie kończy się porażką."
+    },
+    {
+        "code": "90055",
+        "flavor": "Wzgórze Wisielca jest pełne widm.",
+        "name": "Mgła się zbiera",
+        "text": "<b>Wymuszony</b> – Początek fazy wrogów: zadaj 1 obrażenie Jeanowi Devereux za każdego przygotowanego Żarłocznego ducha w jego lokalizacji.\n<b>Wymuszony</b> – Jeśli Jim Culver zostanie pokonany: talia aktów postępuje.\n[action] Wydajcie, jako grupa, 2 [per_investigator] wskazówek: <b>Pertraktacje.</b> Wyganiasz ducha. Odrzuć wierzchnią kartę z talii duchów. <i>(Podpowiedź: zwab Heretyków z Zaświatów i przywołaj ich z pomocą Jeana!)</i>",
+        "back_name": "Robi się późno...",
+        "back_flavor": "Zimny wiatr wieje z nawiedzonego wzgórza, mrożąc kości. Duchy stają się coraz bardziej niespokojne.",
+        "back_text": "Umieść 1 punkt przerażenia na karcie pomocy scenariusza na polu Duchowe zakłócenia. Jeśli na karcie pomocy scenariusza znajdują się 4 punkty przerażenia, każdy ocalały badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej. <b>(→Z2)</b>\nW przeciwnym razie <i>(jeśli na karcie pomocy scenariusza znajduje się 3 lub mniej punktów przerażenia)</i> wykonaj następujące:\n- Umieszczaj wskazówki <i>(z puli żetonów)</i> na każdej lokalizacji, aż na każdej z nich będzie 1 [per_investigator] wskazówek.\n- Odwróć każdą lokalizację na jej nie-[[Widmową]] stronę z wyjątkiem lokalizacji Jeana Devereux.\nOdwróć tę tajemnicę z powrotem."
+    },
+    {
+        "code": "90056",
+        "flavor": "Jeśli pomożesz tym duchom, one pomogą tobie.",
+        "name": "Pochowany",
+        "text": "[fast] Albo wyczerp Trąbkę Jima, albo wydajcie, jako grupa, 1 [per_investigator] wskazówek: wybierz wroga, który poruszy się raz w kierunku lokalizacji Jima Culvera.\n[fast] Wydajcie, jako grupa, 1 [per_investigator] wskazówek: odwróć twoją lokalizację. (Limit grupowy raz na rundę na lokalizację).\n<b>Cel</b> – Jeśli w puli zwycięstwa znajdują się 4 kopie Niedokończonych spraw, talia postępuje.",
+        "back_name": "Widmowa burza",
+        "back_flavor": "",
+        "back_text": "<b>Jeżeli ten akt postąpił dzięki zrealizowaniu celu:</b>\n<blockquote><i>„Poczekaj” – mówi Jean, próbując się uspokoić. Jego oczy uciekają w głąb czaszki i pada w twoje ramiona, drżąc. Energia duchowa wokół ciebie zdaje się uspokajać.</i></blockquote>\nZnajdź każdego Żarłocznego ducha w grze i umieść go w puli zwycięstwa. <b>(→Z1)</b>\n<hr><b>W przeciwnym razie:</b>\n<blockquote><i>„To zbyt wiele!” – Jean krzyczy, przykładając dłonie do krwawiących uszu. Kakofoniczny krzyk rozbrzmiewa echem po smaganym wiatrem wzgórzu, gdy oboje uciekacie z miejsca zdarzenia.</i></blockquote>\nJim Culver otrzymuje 1 punkt traumy psychicznej za każdego Heretyka znajdującego się nadal w Zaświatach (minimum 1 punkt traumy psychicznej). Każdy inny ocalały badacz zostaje pokonany i otrzymuje 1 punkt traumy psychicznej. <b>(→Z2)</b>"
+    },
+    {
+        "code": "90057a",
+        "name": "Jean Devereux",
+        "subname": "Szukający ukojenia",
+        "text": "Powściągliwy. Wędrujący (najbliższa lokalizacja z wrogiem Żarłoczny duch pod nią). Nie można wejść z nim w zwarcie.\n[action] Dobierz zakrytą kartę pod lokalizacją Jeana Devereux i wybierz Heretyka dołączonego do Zaświatów: <b>Pertraktacje.</b> Jim Culver dobiera wybranego Heretyka, odwraca go i rozpatruje tekst na jego drugiej stronie.\n<b>Wymuszony</b> – Kiedy Jean Devereux miałby zostać pokonany: zamiast tego wylecz z niego wszystkie obrażenia i odwróć go.",
+        "traits": "Humanoid. Czarnoksiężnik. Elitarny."
+    },
+    {
+        "code": "90057b",
+        "name": "Jean Devereux",
+        "subname": "Opętany",
+        "text": "Łowca. <b>Polowanie</b> – Tylko Jim Culver.\n[action]: <b>Pertraktacje.</b> Wykonaj test [willpower] (3). Ten test dostaje +1 do trudności za każdą kopię Niedokończonych spraw w puli zwycięstwa. Jeśli test zakończy się sukcesem, wylecz wszystkie obrażenia z Jeana Devereux i odwróć go <i>(nie jest już dłużej w zwarciu)</i>.\n<b>Wymuszony</b> – Jeśli Jean Devereux zostanie pokonany: talia aktów postępuje.",
+        "traits": "Humanoid. Czarnoksiężnik. Elitarny."
+    },
+    {
+        "code": "90058",
+        "name": "Żarłoczny duch",
+        "subname": "",
+        "text": "Powściągliwy. Wędrujący (lokalizacja Jeana Devereux). Mściwy.\nŻarłoczny duch dostaje +2 [per_investigator] do wytrzymałości.\n<b>Wymuszony</b> – Kiedy ten wróg wejdzie do lokalizacji: odwróć daną lokalizację na jej [[Widmową]] stronę. Pojedynczo, każdy badacz znajdujący się w tej lokalizacji rozpatruje każdą jej zdolność Nawiedzona.",
+        "traits": "Potwór. Echo duszy. Widmowy. Elitarny."
+    }
+]

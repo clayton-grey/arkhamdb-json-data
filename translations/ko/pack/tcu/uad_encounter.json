@@ -2,8 +2,8 @@
     {
         "code": "05238",
         "name": "합일과 환멸",
-        "text": "Easy / Standard\n[skull]: -2. If this is a skill test during a <b>circle</b> action, reveal another token.\n[cultist]: -3. If you have no damage on you, take 1 damage. If you have no horror on you, take 1 horror.\n[tablet]: -3. If you fail, a [[Spectral]] enemy at your location attacks you <i>(even if it is exhausted).</i>\n[elder_thing]: -3. If this is a skill test during a <b>circle</b> action and you fail, resolve each haunted ability on your location.",
-        "back_text": "Hard / Expert\n[skull]: -3. If this is a skill test during a <b>circle</b> action, reveal another token.\n[cultist]: -4. If you have no damage on you, take 1 damage. If you have no horror on you, take 1 horror.\n[tablet]: -4. If you fail, a [[Spectral]] enemy at your location attacks you <i>(even if it is exhausted).</i>\n[elder_thing]: -4. If this is a skill test during a <b>circle</b> action and you fail, resolve each haunted ability on your location."
+        "text": "쉬움 / 보통\n[skull]: -2. 이번 능력 테스트가 <b>의식</b> 행동을 수행하는 동안 이루어졌다면, 다른 혼돈 토큰을 하나 더 공개합니다.\n[cultist]: -3. 당신이 가진 피해가 하나도 없다면, 피해를 1 받습니다. 당신이 가진 공포가 하나도 없다면, 공포를 1 받습니다.\n[tablet]: -3. 실패하면, 당신이 위치한 장소에 있는 [[혼령계]] 적 하나가 당신을 공격합니다(<i>그 적이 소진 상태이더라도</i>).\n[elder_thing]: -3. 이번 능력 테스트가 <b>의식</b> 행동을 수행하는 동안 이루어졌고 실패했다면, 당신이 위치한 장소의 ‘신들린’ 기능을 모두 해결합니다.",
+        "back_text": "어려움 / 전문가\n[skull]: -3. 이번 능력 테스트가 <b>의식</b> 행동을 수행하는 동안 이루어졌다면, 다른 혼돈 토큰을 하나 더 공개합니다.\n[cultist]: -4. 당신이 가진 피해가 하나도 없다면, 피해를 1 받습니다. 당신이 가진 공포가 하나도 없다면, 공포를 1 받습니다.\n[tablet]: -4. 실패하면, 당신이 위치한 장소에 있는 [[혼령계]] 적 하나가 당신을 공격합니다(<i>그 적이 소진 상태이더라도</i>).</i>\n[elder_thing]: -4. 이번 능력 테스트가 <b>의식</b> 행동을 수행하는 동안 이루어졌고 실패했다면, 당신이 위치한 장소의 ‘신들린’ 기능을 모두 해결합니다."
     },
     {
         "code": "05239",
@@ -161,8 +161,7 @@
         "text": "While The Spectral Watcher is at The Geist-Trap, it gains retaliate.\n[action]: <b>Circle.</b> Test [willpower]+[intellect]+[combat]+[agility] (20) to complete the ritual, or to disrupt it. If you succeed, you may either light or unlight the brazier here.\n<b>Haunted</b> - Take 1 damage and 1 horror.",
         "traits": "숲. 혼령계.",
         "back_flavor": "Above the treetops, the pillar of ghostly mist rises, covering the sky with spectral faces and desperate, clawing hands. You are getting close now…",
-        "back_text": "The path leading to the site of the ritual is hidden by the spectral mist. You cannot enter The Geist-Trap.",
-        "flavor": "Above the treetops, the pillar of ghostly mist rises, covering the sky with spectral faces and desperate, clawing hands. You are getting close now…"
+        "back_text": "The path leading to the site of the ritual is hidden by the spectral mist. You cannot enter The Geist-Trap."
     },
     {
         "code": "05258",
@@ -246,7 +245,7 @@
     },
     {
         "code": "05266",
-        "flavor": "\"It is vowed that the birds are psychopomps lying in wait for the souls of the dying…\"\n – H. P. Lovecraft, \"The Dunwich Horror\"",
+        "flavor": "\"It is vowed that the birds are psychopomps lying in wait for the souls of the dying…\"\n - H. P. Lovecraft, \"The Dunwich Horror\"",
         "name": "쏙독새",
         "text": "Aloof. Hunter.\nEach investigator at Whippoorwill's location gets -1 [willpower], -1 [intellect], -1 [combat], and -1 [agility].",
         "traits": "생물."
@@ -259,7 +258,7 @@
     },
     {
         "code": "05268",
-        "flavor": "If they can catch the fleeing soul when it leaves the body, they instantly flutter away chittering in daemonic laughter…\n – H. P. Lovecraft, \"The Dunwich Horror\"",
+        "flavor": "If they can catch the fleeing soul when it leaves the body, they instantly flutter away chittering in daemonic laughter…\n - H. P. Lovecraft, \"The Dunwich Horror\"",
         "name": "죽음을 열망하다",
         "text": "<b>Revelation</b> - Test [willpower] (2). Increase this skill test's difficulty by 1 for each damage on you. If you fail, take 2 horror.",
         "traits": "징조."

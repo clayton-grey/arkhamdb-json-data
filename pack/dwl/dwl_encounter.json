@@ -5,6 +5,7 @@
         "deck_limit": 1,
         "encounter_code": "armitages_fate",
         "encounter_position": 1,
+        "errata_date": "2018-06-01",
         "faction_code": "neutral",
         "flavor": "Armitage knew he would be meddling with terrible powers, yet saw that there was no other way to annul the deeper and more malign meddling which others had done before him. - H. P. Lovecraft, \"The Dunwich Horror\"",
         "health": 2,
@@ -18,7 +19,7 @@
         "slot": "Ally",
         "skill_wild": 2,
         "subname": "The Head Librarian",
-        "text": "[reaction] After you draw a card, discard that card and exhaust Dr. Henry Armitage: Gain 3 resources.",
+        "text": "[reaction] After you draw a non-weakness card, discard that card and exhaust Dr. Henry Armitage: Gain 3 resources.",
         "traits": "Ally. Miskatonic.",
         "type_code": "asset"
     },
@@ -58,7 +59,7 @@
     {
         "back_flavor": "A cry of fear echoes through the campus, and several students flee from the eastern side of the university, where the Science building can be found. Could this commotion be linked to Professor Rice's disappearance?",
         "back_name": "An Experiment Gone Wrong",
-        "back_text": "If the Dormitories location is not in play, put it into play.\nIf The Experiment is in play, move it 1 location towards the Dormitories.\nIf The Experiment is not in play, spawn it in the Science Building.",
+        "back_text": "If the Dormitories location is not in play, put it into play.\nIf The Experiment is in play, move it 1 location toward the Dormitories.\nIf The Experiment is not in play, spawn it in the Science Building.",
         "code": "02043",
         "doom": 3,
         "double_sided": true,
@@ -131,7 +132,7 @@
         "position": 46,
         "quantity": 1,
         "stage": 2,
-        "text": "[action] Spend 1 clue: Discard the top 5 cards of the encounter deck (top 10 instead if there is only 1 player in the game).\n<b>Forced</b> - If you discard \"Jazz\" Mulligan for any reason, resolve his revelation effect.\n<b>Objective</b> - When you take control of \"Jazz\" Mulligan, advance.",
+        "text": "[action] Spend 1 clue: Discard the top 5 cards of the encounter deck (top 10 instead if there is 1 player in the game).\n<b>Forced</b> - If you discard \"Jazz\" Mulligan for any reason, resolve his revelation effect.\n<b>Objective</b> - When you take control of \"Jazz\" Mulligan, advance.",
         "type_code": "act"
     },
     {
@@ -169,7 +170,7 @@
         "position": 48,
         "quantity": 1,
         "shroud": 3,
-        "text": "[action]: <b>Resign</b>. \"We can't find Rice anywhere...\" You leave the campus, hoping Armitage will forgive you.",
+        "text": "[action]: <b>Resign.</b> \"We can't find Rice anywhere...\" You leave the campus, hoping Armitage will forgive you.",
         "traits": "Miskatonic.",
         "type_code": "location"
     },
@@ -227,12 +228,12 @@
         "position": 51,
         "quantity": 1,
         "shroud": 1,
-        "text": "<b>Forced</b> - After Student Union is revealed: Put the set-aside Dormitories into play.\n[action] [action]: Heal 1 damage and 1 horror.",
+        "text": "<b>Forced</b> - After Student Union is revealed: Put the set-aside Dormitories into play.\n[action][action]: Heal 1 damage and 1 horror.",
         "traits": "Miskatonic.",
         "type_code": "location"
     },
     {
-        "back_flavor": "The red brick form of the west dormitory could be seen through the trees...<br><cite>Graham McNeill, Ghouls of the Miskatonic</cite>",
+        "back_flavor": "The red brick form of the west dormitory could be seen through the trees...\n-Graham McNeill, <i>Ghouls of the Miskatonic</i>",
         "back_text": "The door leading into the Dormitories is locked. You cannot move into the Dormitories.",
         "clues": 3,
         "code": "02052",
@@ -272,6 +273,7 @@
     },
     {
         "back_flavor": "You come to a locked door at the top of the stairs leading to the third floor of the administration building. Through its frosted window, you glimpse a shadow darting across the hall.",
+        "back_subname": "The Night is Still Young",
         "back_text": "The door leading into the Faculty Offices is locked. You cannot move into the Faculty Offices.",
         "clues": 2,
         "code": "02054",
@@ -293,6 +295,7 @@
     },
     {
         "back_flavor": "You come to a locked door at the top of the stairs leading to the third floor of the administration building. Through its frosted window, you glimpse a shadow darting across the hall... or maybe it's just your imagination.",
+        "back_subname": "The Hour is Late",
         "back_text": "The door leading into the Faculty Offices is locked. You cannot move into the Faculty Offices.",
         "clues": 0,
         "code": "02055",
@@ -383,7 +386,7 @@
         "pack_code": "dwl",
         "position": 59,
         "quantity": 1,
-        "text": "[action]: <b>Fight</b>. This attack uses [intellect] instead of [combat]. If used to attack The Experiment, this attack deals +6 damage. If you succeed, remove Alchemical Concoction from the game.",
+        "text": "[action]: <b>Fight.</b> This attack uses [intellect] instead of [combat]. If used to attack The Experiment, this attack deals +6 damage. If you succeed, remove Alchemical Concoction from the game.",
         "traits": "Item. Science.",
         "type_code": "asset"
     },
@@ -402,7 +405,7 @@
         "quantity": 1,
         "sanity": 2,
         "subname": "The Head Janitor",
-        "text": "<b>Revelation</b> - Put \"Jazz\" Mulligan into play at your location.\nWhile \"Jazz\" Mulligan is not controlled by a player, he gains: \"[action]: <b>Parley</b>. Test [intellect] (3). If successful, take control of \"Jazz\" Mulligan.\"\nWhile you control \"Jazz\" Mulligan, you ignore the text on each unrevealed [[Miskatonic]] location.",
+        "text": "<b>Revelation</b> - Put \"Jazz\" Mulligan into play at your location.\nWhile \"Jazz\" Mulligan is not controlled by an investigator, he gains: \"[action]: <b>Parley.</b> Test [intellect] (3). If successful, take control of 'Jazz' Mulligan.\"\nWhile you control \"Jazz\" Mulligan, you ignore the text on each unrevealed [[Miskatonic]] location.",
         "traits": "Ally. Miskatonic.",
         "type_code": "asset"
     },
@@ -459,14 +462,14 @@
         "pack_code": "dwl",
         "position": 63,
         "quantity": 1,
-        "text": "Each [[Criminal]] enemy gains Aloof.\nIf an investigator deals damage to a [[Criminal]] enemy: Immediately advance.",
+        "text": "Each [[Criminal]] enemy gains Aloof.\n<b>Forced</b> - If an investigator deals damage to a [[Criminal]] enemy: Immediately advance.",
         "stage": 1,
         "type_code": "agenda"
     },
     {
         "back_flavor": "You hear a crash from somewhere outside and screams of pain in the lounge. A terrible monstrosity smashes through the entrance to the club, crushing the stairwell and knocking over gangsters and patrons alike.",
         "back_name": "Sudden Chaos",
-        "back_text": "Spawn a random enemy from the set-aside <em>Hideous Abominations</em> encounter set in Clover Club Lounge. Shuffle the rest of that encounter set, the set-aside <em>Striking Fear</em> encounter set, and the encounter discard pile into the encounter deck.\nMove all investigators and unengaged enemies from La Bella Luna to the Clover Club Lounge. Remove La Bella Luna from the game.",
+        "back_text": "Spawn a random enemy from the set-aside <i>Hideous Abominations</i> encounter set in Clover Club Lounge. Shuffle the rest of that encounter set, the set-aside <i>Striking Fear</i> encounter set, and the encounter discard pile into the encounter deck.\nMove all investigators and unengaged enemies from La Bella Luna to the Clover Club Lounge. Remove La Bella Luna from the game.",
         "code": "02064",
         "doom": 3,
         "double_sided": true,
@@ -524,7 +527,7 @@
     },
     {
         "back_name": "Dr. Morgan's Fate",
-        "back_text": "<b>If the players have not yet completed Extracurricular Activity:</b><blockquote><i>You find Dr. Morgan gambling in one of the VIP rooms... but he appears to be playing cards with two unconscious bodies, his pupils dilated as though in a trance. He can't seem to stop laughing, smiling, and chatting with the other \"players.\"</i></blockquote>Put the set-aside Dr. Morgan into play in the VIP Area. Advance to Act 3a - \"All In.\"\n<hr><b>If the players have completed Extracurricular Activity:</b><blockquote><em>The VIP rooms are filled with the mangled and bloody bodies of unfortunate patrons. There doesn't appear to be any trace of Dr. Morgan. You hear screaming and gunfire from the main area of the club.</em></blockquote>Put the set-aside Peter Clover into play in the Clover Club Bar. Search the encounter deck (or out of play) for an [[Abomination]] enemy, and spawn it in the Clover Club Bar. Advance to Act 3a - \"Fold.\"",
+        "back_text": "<b>If the players have not completed Extracurricular Activity:</b>\n<blockquote><i>You find Dr. Morgan gambling in one of the VIP rooms... but he appears to be playing cards with two unconscious bodies, his pupils dilated as though in a trance. He can't seem to stop laughing, smiling, and chatting with the other \"players.\"</i></blockquote>\nPut the set-aside Dr. Morgan into play in the VIP Area. Advance to Act 3a - \"All In.\"\n<hr><b>If the players have completed Extracurricular Activity:</b>\n<blockquote><i>The VIP rooms are filled with the mangled and bloody bodies of unfortunate patrons. There doesn't appear to be any trace of Dr. Morgan. You hear screaming and gunfire from the main area of the club.</i></blockquote>\nPut the set-aside Peter Clover into play in the Clover Club Bar. Search the encounter deck (or out of play) for an [[Abomination]] enemy, and spawn it in the Clover Club Bar. Advance to Act 3a - \"Fold.\"",
         "clues": 2,
         "code": "02067",
         "double_sided": true,
@@ -558,7 +561,7 @@
         "position": 68,
         "quantity": 1,
         "stage": 3,
-        "text": "While Dr. Morgan is not controlled by a player, he gains \"[action]: <b>Parley</b>. Test [willpower] (3) to shake Dr. Morgan out of his daze. If you succeed, place 1 clue from the token bank on him. If there are 1 [per_investigator] clues on Dr. Morgan, take control of him.\"\n<b>Objective</b> - If each undefeated investigator has resigned, advance.",
+        "text": "While Dr. Morgan is not controlled by a player, he gains \"[action]: <b>Parley.</b> Test [willpower] (3) to shake Dr. Morgan out of his daze. If you succeed, place 1 clue from the token bank on him. If there are 1 [per_investigator] clues on Dr. Morgan, take control of him.\"\n<b>Objective</b> - If each undefeated investigator has resigned, advance.",
         "type_code": "act"
     },
     {
@@ -578,7 +581,7 @@
         "position": 69,
         "quantity": 1,
         "stage": 3,
-        "text": "While Peter Clover is not controlled by a player, he gains \"[action]: <b>Parley</b>. Test [willpower] (3) to convince Peter to follow you. If you succeed, place 1 clue from the token bank on him. If there are 1 [per_investigator] clues on Peter Clover, take control of him.\"\n<b>Objective</b> - If each undefeated investigator has resigned, advance.",
+        "text": "While Peter Clover is not controlled by a player, he gains \"[action]: <b>Parley.</b> Test [willpower] (3) to convince Peter to follow you. If you succeed, place 1 clue from the token bank on him. If there are 1 [per_investigator] clues on Peter Clover, take control of him.\"\n<b>Objective</b> - If each undefeated investigator has resigned, advance.",
         "type_code": "act"
     },
     {
@@ -650,7 +653,7 @@
         "position": 73,
         "quantity": 1,
         "shroud": 3,
-        "text": "While it is Act 1, Clover Club Cardroom gains:\n\"[action] Spend 2 resources: Reveal a random chaos token.\nIf it is a [elder_sign] symbol, gain 2 clues and 2 resources from the token bank.\nIf it is an even number, gain 2 clues from the token bank.\nIf it is an odd number or a [skull], [cultist], [tablet], [elder_thing], or [auto_fail] symbol, nothing happens.\"",
+        "text": "While it is Act 1, Clover Club Cardroom gains:\n\"[action] Spend 2 resources: Reveal a random chaos token.\nIf it is a [elder_sign] symbol, gain 2 clues and 2 resources from the token pool.\nIf it is an even number, gain 2 clues from the token pool.\nIf it is an odd number or a [skull], [cultist], [tablet], [elder_thing], or [auto_fail] symbol, nothing happens.\"",
         "traits": "Clover Club.",
         "type_code": "location"
     },
@@ -743,7 +746,7 @@
         "enemy_damage": 2,
         "enemy_evade": 3,
         "enemy_fight": 3,
-        "enemy_horror": 0,
+        "errata_date": "2017-12-27",
         "faction_code": "mythos",
         "health": 4,
         "illustrator": "Bryce Cook",
@@ -752,7 +755,7 @@
         "position": 78,
         "quantity": 1,
         "text": "<b>Prey</b> - Highest [intellect].\nHunter.\n<b>Forced</b> - After an investigator at Clover Club Pit Boss's location gains any number of clues: Clover Club Pit Boss readies, engages that investigator, and makes an immediate attack.",
-        "traits": "Criminal. Elite.",
+        "traits": "Humanoid. Criminal. Elite.",
         "type_code": "enemy",
         "victory": 1
     },
@@ -761,6 +764,7 @@
         "cost": 0,
         "encounter_code": "the_house_always_wins",
         "encounter_position": 18,
+        "errata_date": "2017-12-27",
         "faction_code": "neutral",
         "health": 3,
         "illustrator": "Alexandre Dainche",
@@ -771,8 +775,8 @@
         "quantity": 1,
         "sanity": 2,
         "subname": "Holding All the Cards",
-        "text": "<b>Forced</b> - At the start of the enemy phase, if no investigator controls Peter Clover: Deal 1 damage to him.\n[free]Exhaust Peter Clover: Automatically evade a [[Criminal]] enemy in your location.",
-        "traits": "Human. Criminal.",
+        "text": "<b>Forced</b> - At the start of the enemy phase, if no investigator controls Peter Clover: Deal 1 damage to him.\n[fast] Exhaust Peter Clover: Automatically evade a [[Criminal]] enemy in your location.",
+        "traits": "Humanoid. Criminal.",
         "type_code": "asset"
     },
     {
@@ -861,7 +865,7 @@
         "encounter_code": "bishops_thralls",
         "encounter_position": 1,
         "faction_code": "mythos",
-        "illustrator": "Smirtouille",
+        "illustrator": "Axel Hutt",
         "name": "Light of Aforgomon",
         "pack_code": "dwl",
         "position": 85,
@@ -942,12 +946,11 @@
         "code": "02090",
         "encounter_code": "whippoorwills",
         "encounter_position": 1,
-        "enemy_damage": 0,
         "enemy_evade": 4,
         "enemy_fight": 2,
         "enemy_horror": 1,
         "faction_code": "mythos",
-        "flavor": "\"It is vowed that the birds are psychopomps lying in wait for the souls of the dying...\" <cite>H. P. Lovecraft, \"The Dunwich Horror\"</cite>",
+        "flavor": "It is vowed that the birds are psychopomps lying in wait for the souls of the dying...\n-H. P. Lovecraft, \"The Dunwich Horror\"",
         "health": 1,
         "illustrator": "Maggie Ivy",
         "name": "Whippoorwill",
@@ -963,7 +966,7 @@
         "encounter_code": "whippoorwills",
         "encounter_position": 4,
         "faction_code": "mythos",
-        "flavor": "\"If they can catch the fleeing soul when it leaves the body, they instantly flutter away chittering in daemonic laughter...\" <cite>H. P. Lovecraft, \"The Dunwich Horror\"</cite>",
+        "flavor": "If they can catch the fleeing soul when it leaves the body, they instantly flutter away chittering in daemonic laughter...\n-H. P. Lovecraft, \"The Dunwich Horror\"",
         "illustrator": "Frej Agelii",
         "name": "Eager for Death",
         "pack_code": "dwl",
@@ -1061,7 +1064,7 @@
         "enemy_damage": 2,
         "enemy_evade": 2,
         "enemy_fight": 4,
-        "enemy_horror": 0,
+        "errata_date": "2017-12-27",
         "faction_code": "mythos",
         "flavor": "\"Are we going to have a problem here?\"",
         "health": 2,
@@ -1071,7 +1074,7 @@
         "position": 97,
         "quantity": 2,
         "text": "While O'Bannion's Thug is engaged with you, you cannot gain resources.",
-        "traits": "Human. Criminal. Syndicate.",
+        "traits": "Humanoid. Criminal. Syndicate.",
         "type_code": "enemy"
     },
     {
@@ -1081,7 +1084,7 @@
         "enemy_damage": 1,
         "enemy_evade": 2,
         "enemy_fight": 2,
-        "enemy_horror": 0,
+        "errata_date": "2017-12-27",
         "faction_code": "mythos",
         "flavor": "\"You better scram, pal, unless you're hungry for boot leather and lead.\"",
         "health": 2,
@@ -1091,7 +1094,7 @@
         "position": 98,
         "quantity": 2,
         "text": "Retaliate.\n<b>Forced</b> - After Mobster attacks you: Lose 1 resource.",
-        "traits": "Human. Criminal. Syndicate.",
+        "traits": "Humanoid. Criminal. Syndicate.",
         "type_code": "enemy"
     },
     {
